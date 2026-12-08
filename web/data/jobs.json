@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-08T00:46:59Z",
-  "count": 277,
+  "generated": "2026-12-08T22:38:38Z",
+  "count": 292,
   "sources": [
    "Himalayas",
    "Jobicy",
@@ -1341,57 +1341,6 @@
    }
   },
   {
-   "id": "him:grupobimbo/jobs/business-technology-service-management-analyst",
-   "title": "Business Technology Service Management Analyst",
-   "company": "Bimbo Bakeries USA",
-   "companySlug": "grupobimbo",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$78,600-$102,200/yr",
-   "hourly": 37.79,
-   "posted": "2026-12-06",
-   "expires": "2027-02-04",
-   "applyUrl": "https://himalayas.app/companies/grupobimbo/jobs/business-technology-service-management-analyst?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/grupobimbo/jobs/business-technology-service-management-analyst",
-   "source": "Himalayas",
-   "career": "helpdesk",
-   "summary": "Have you ever enjoyed Arnold\u00ae, Brownberry\u00ae or Oroweat\u00ae bread?",
-   "skills": [
-    "ServiceNow",
-    "NIST",
-    "Customer service",
-    "Scheduling",
-    "Microsoft Office",
-    "Excel",
-    "Sales"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Develop and maintain internal knowledge documentation library",
-     "Work with internal and external support teams to define support processes and the knowledge documentation that supports them",
-     "Responsible for BT Service Management training program (documentation, scheduling, training, FAQs)",
-     "If the answer is yes, then you know Bimbo Bakeries USA !"
-    ],
-    "wants": [
-     "Assist with design requirements for self-service incidents and request forms",
-     "Work with BT partners as required",
-     "Ability to prioritize workload",
-     "Ability to multitask and problem-solve",
-     "Ability to communicate clearly with the internal team and with users at all levels"
-    ],
-    "nice": [
-     "ServiceNow or other ITSM Tool is preferred",
-     "Training experience is preferred",
-     "Fluent in Spanish or Canadian French a plus"
-    ],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
    "id": "him:pearson/jobs/associate-general-support-representative",
    "title": "Associate, General Support Representative",
    "company": "Pearson",
@@ -1479,6 +1428,57 @@
     ],
     "years": 4,
     "degree": false
+   }
+  },
+  {
+   "id": "him:grupobimbo/jobs/business-technology-service-management-analyst",
+   "title": "Business Technology Service Management Analyst",
+   "company": "Bimbo Bakeries USA",
+   "companySlug": "grupobimbo",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$78,600-$102,200/yr",
+   "hourly": 37.79,
+   "posted": "2026-12-06",
+   "expires": "2027-02-04",
+   "applyUrl": "https://himalayas.app/companies/grupobimbo/jobs/business-technology-service-management-analyst?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/grupobimbo/jobs/business-technology-service-management-analyst",
+   "source": "Himalayas",
+   "career": "helpdesk",
+   "summary": "Have you ever enjoyed Arnold\u00ae, Brownberry\u00ae or Oroweat\u00ae bread?",
+   "skills": [
+    "ServiceNow",
+    "NIST",
+    "Customer service",
+    "Scheduling",
+    "Microsoft Office",
+    "Excel",
+    "Sales"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Develop and maintain internal knowledge documentation library",
+     "Work with internal and external support teams to define support processes and the knowledge documentation that supports them",
+     "Responsible for BT Service Management training program (documentation, scheduling, training, FAQs)",
+     "If the answer is yes, then you know Bimbo Bakeries USA !"
+    ],
+    "wants": [
+     "Assist with design requirements for self-service incidents and request forms",
+     "Work with BT partners as required",
+     "Ability to prioritize workload",
+     "Ability to multitask and problem-solve",
+     "Ability to communicate clearly with the internal team and with users at all levels"
+    ],
+    "nice": [
+     "ServiceNow or other ITSM Tool is preferred",
+     "Training experience is preferred",
+     "Fluent in Spanish or Canadian French a plus"
+    ],
+    "years": null,
+    "degree": true
    }
   },
   {
@@ -1615,6 +1615,147 @@
    }
   },
   {
+   "id": "him:teleperformanceusa/jobs/healthcare-customer-service-representative-remote-4477508181",
+   "title": "Healthcare Customer Service Representative - Remote",
+   "company": "Teleperformance",
+   "companySlug": "teleperformanceusa",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/teleperformanceusa/jobs/healthcare-customer-service-representative-remote-4477508181?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/teleperformanceusa/jobs/healthcare-customer-service-representative-remote-4477508181",
+   "source": "Himalayas",
+   "career": "helpdesk",
+   "summary": "Overview As a Healthcare Customer Support Specialist, you will serve as a primary point of contact for our clients, managing inbound and outbound communications with professional excellence.",
+   "skills": [
+    "VPN",
+    "Customer service",
+    "Excel",
+    "Sales"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Connect with customers via phone/email/chat/and or social media to resolve their questions or concerns",
+     "Calmly attempt to resolve and de-escalate any issues",
+     "Respond to requests for assistance and/or possible processing payments",
+     "As a Healthcare Customer Support Specialist, you will serve as a primary point of contact for our clients, managing inbound and outbound communications with professional excellence"
+    ],
+    "wants": [
+     "High School Diploma or equivalent.",
+     "Minimum of 6 months of customer service experience.",
+     "Must be 18 years of age or older.",
+     "Ability to type at least 25 words per minute.",
+     "Comfortable with desktop computer systems and have general knowledge of Windows-based systems."
+    ],
+    "nice": [
+     "Customer service and/or sales experience preferred.",
+     "College degree preferred but not required."
+    ],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "him:teleperformanceusa/jobs/pre-licensed-customer-service-representative-remote-8297340440",
+   "title": "Pre-Licensed Customer Service Representative - Remote",
+   "company": "Teleperformance",
+   "companySlug": "teleperformanceusa",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/teleperformanceusa/jobs/pre-licensed-customer-service-representative-remote-8297340440?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/teleperformanceusa/jobs/pre-licensed-customer-service-representative-remote-8297340440",
+   "source": "Himalayas",
+   "career": "helpdesk",
+   "summary": "Overview As a Pre-License Support Specialist, you will be using excellent decision-making skills and innovation to resolve issues and respond to consumer concerns while adhering to company and departmental guidelines.",
+   "skills": [
+    "VPN",
+    "Customer service",
+    "Excel",
+    "Sales"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Resolve complex consumer issues and advise first level representatives on high level issues.",
+     "Assist policy holders with billing questions and concerns",
+     "As a Pre-License Support Specialist, you will be using excellent decision-making skills and innovation to resolve issues and respond to consumer concerns while adhering to company",
+     "The position is responsible for resolving high level consumers issues in a fast-paced environment."
+    ],
+    "wants": [
+     "High School Diploma or equivalent.",
+     "Minimum of 6 months of customer service experience.",
+     "Must be 18 years of age or older.",
+     "Ability to type at least 25 words per minute.",
+     "Comfortable with desktop computer systems and have general knowledge of Windows-based systems."
+    ],
+    "nice": [
+     "Customer service and/or sales experience preferred.",
+     "College degree preferred but not required."
+    ],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "him:teleperformanceusa/jobs/remote-property-casualty-licensed-insurance-representative-non-sales-1857135420",
+   "title": "Remote Property & Casualty Licensed Insurance Representative - Non-Sales",
+   "company": "Teleperformance",
+   "companySlug": "teleperformanceusa",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/teleperformanceusa/jobs/remote-property-casualty-licensed-insurance-representative-non-sales-1857135420?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/teleperformanceusa/jobs/remote-property-casualty-licensed-insurance-representative-non-sales-1857135420",
+   "source": "Himalayas",
+   "career": "helpdesk",
+   "summary": "Overview As a Licensed Insurance Specialist, you will serve as a primary point of contact for our clients, managing inbound and outbound communications with professional excellence.",
+   "skills": [
+    "VPN",
+    "Customer service",
+    "Excel",
+    "Sales"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Handle and carefully respond to all inbound and outbound customer inquiries",
+     "Aim to resolve issues on the first call by being proactive, patient, empathetic, and understanding",
+     "Identify customers who are comparison-shopping and inquiring about contract terms, assisting the customer with the correct price plan",
+     "Compassionately handle sensitive situations surrounding healthcare needs, education, and prevention planning"
+    ],
+    "wants": [
+     "High School Diploma or equivalent.",
+     "Minimum of 6 months of customer service experience.",
+     "Must be 18 years of age or older.",
+     "Ability to type at least 25 words per minute.",
+     "Comfortable with desktop computer systems and have general knowledge of Windows-based systems."
+    ],
+    "nice": [
+     "Customer service and/or sales experience preferred.",
+     "College degree preferred but not required."
+    ],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
    "id": "him:teleperformanceusa/jobs/remote-automotive-technical-service-representative-835437390",
    "title": "Remote --- Automotive Technical Service Representative",
    "company": "Teleperformance",
@@ -1708,54 +1849,45 @@
    }
   },
   {
-   "id": "him:makpar/jobs/it-specialist-ii",
-   "title": "IT Specialist II",
-   "company": "Makpar",
-   "companySlug": "makpar",
+   "id": "him:paubox/jobs/implementation-specialist-part-time",
+   "title": "Implementation Specialist (part-time)",
+   "company": "Paubox",
+   "companySlug": "paubox",
    "location": "Remote (US)",
    "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-03",
-   "expires": "2027-02-01",
-   "applyUrl": "https://himalayas.app/companies/makpar/jobs/it-specialist-ii?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/makpar/jobs/it-specialist-ii",
+   "pay": "$35/yr",
+   "hourly": 35.0,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/paubox/jobs/implementation-specialist-part-time?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/paubox/jobs/implementation-specialist-part-time",
    "source": "Himalayas",
-   "career": "helpdesk",
-   "summary": "Who we are: Makpar is a comprehensive professional and technical solutions provider for the Federal government.",
+   "career": "support",
+   "summary": "About Paubox Our mission is to become the market leader for HIPAA compliant email security.",
    "skills": [
-    "CompTIA A+",
-    "ITIL",
-    "Active Directory",
-    "Office 365",
-    "VPN",
-    "Ticketing",
-    "Customer service",
-    "Microsoft Office",
-    "Excel"
+    "Google Workspace",
+    "Microsoft 365",
+    "DNS"
    ],
    "flags": [],
-   "type": "Full Time",
+   "type": "Part Time",
    "flagInfo": [],
    "about": {
     "does": [
-     "Owning, tracking, troubleshooting and resolving IT incidents and service requests",
-     "Fulfilling requests and resolving incidents daily to ensure service-related issues are identified and resolved within established Service Level Agreements (SLAs)",
-     "Ownership of the incidents, problems, and requests, focus on managing and resolving issues in alignment with the SLAs",
-     "Establishing and maintaining communication with technology customers to keep them updated with status of their requests"
+     "Assisting customers via email and Zoom with technical setup and questions",
+     "The Paubox Implementation team is seeking a specialist to assist our team in onboarding new customers.",
+     "As an implementation specialist at Paubox , you will work with our new customers via Zoom to change their email routing in Google Workspace or Microsoft 365, and assist them in upd",
+     "You\u2019ll ensure their success with our product by testing their configuration, reviewing their Paubox dashboard, and answering any questions they have during their onboarding process"
     ],
     "wants": [
-     "2+ year of experience participating in an IT Service/Help Desk support environment.",
-     "CompTIA A+ Certification required within 90 business days of hire.",
-     "Public Trust Clearance: Candidates must be a US Citizen or a Legal Permanent Resident (Green Card status) for 3 years and be Federal Tax compliant in order to obtain clearance.",
-     "Microsoft Office Specialist certification for Office 2007 or later.",
-     "One of the following - ITIL v3 Foundations, Help Desk Institute's HDA, CSR, or other IT industry certification."
+     "Bachelor\u2019s degree or equivalent experience",
+     "Natural ability to connect with customers and understand their priorities and issues",
+     "Experience with email routing and DNS management",
+     "Ability to work and thrive remotely",
+     "The Paubox Foundations are: As only the paranoid survive, we know that to ensure future success, we must become an AI-native company."
     ],
-    "nice": [
-     "High school diploma or equivalent required. Bachelor\u2019s Degree preferred.",
-     "Enterprise Ticketing Application (ITSM) Experience \u2013 BMC Remedy Service Management experience preferred."
-    ],
-    "years": 2,
+    "nice": [],
+    "years": null,
     "degree": true
    }
   },
@@ -2122,53 +2254,6 @@
    }
   },
   {
-   "id": "him:interface-systems/jobs/security-systems-technicial-support-tues-sat-11-00-8-00pm-cst",
-   "title": "Security Systems Technicial Support - Tues-Sat 11:00 - 8:00pm CST",
-   "company": "Interface Systems",
-   "companySlug": "interface-systems",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$25-$30/yr",
-   "hourly": 25.0,
-   "posted": "2026-12-07",
-   "expires": "2027-02-05",
-   "applyUrl": "https://himalayas.app/companies/interface-systems/jobs/security-systems-technicial-support-tues-sat-11-00-8-00pm-cst?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/interface-systems/jobs/security-systems-technicial-support-tues-sat-11-00-8-00pm-cst",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Overview The Level 2 Security Technical Support position exists within Interface\u2019s Customer Support Organization centered around Security Lifecycle Support.",
-   "skills": [
-    "Exchange",
-    "NIST",
-    "Excel"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Build and maintain enterprise-level client relationships to instill confidence in our product and life cycle management.",
-     "Maintain contractual Service Level Agreements and on occasion conduct a root cause analysis around outliers to assist in instilling preventative measures with management.",
-     "Manage or assist on assigned projects and program components to deliver services in accordance with established objectives. Coordinate with your support leaders on Microsoft Planne",
-     "Respond to inquiries from staff, administrators, site personnel and outside vendors to provide technical assistance and support."
-    ],
-    "wants": [
-     "Ability to lead and manage practical and highly effective technical communication cycles; both verbal and written.",
-     "Effectively operate within a fast-paced environment and proficiently negotiate demanding client requirements.",
-     "Recognize, identify, and prioritize support incidents in accordance with client business requirements, organizational policies, and operational impact.",
-     "Required to work with cross-functional teams to drive expedient fault isolation diagnosis &amp; resolution. Work with level 1 in the event an incident is escalated. Determine the v",
-     "Maintain a thorough understanding of Security fundamentals, associated platforms, devices, and configurations."
-    ],
-    "nice": [
-     "Experience troubleshooting and repairing CCTV, Video, Two-Way Audio, Fire, Access Control, and Intrusion is a plus",
-     "Working and Practical knowledge of low-voltage installation and support is a plus",
-     "Honeywell, DMP, and Bosch training and/or certification is preferred"
-    ],
-    "years": 1,
-    "degree": false
-   }
-  },
-  {
    "id": "him:vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands",
    "title": "Fan Chat Specialist \u2014 Creator Subscription Platforms (18+)",
    "company": "VBuzz Marketing",
@@ -2194,6 +2279,210 @@
     "does": [],
     "wants": [
      "Some creators post adult (18+) content, so you must be 18 or over and comfortable working with it."
+    ],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:clearesult/jobs/ics-support-specialist",
+   "title": "ICS Support Specialist",
+   "company": "CLEAResult",
+   "companySlug": "clearesult",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$16-$24/yr",
+   "hourly": 16.5,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/clearesult/jobs/ics-support-specialist?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/clearesult/jobs/ics-support-specialist",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "At CLEAResult, we lead the transition to a sustainable, equitable, and carbon-neutral energy-efficient future for our communities and our planet.",
+   "skills": [
+    "AWS",
+    "NIST",
+    "Customer service",
+    "Data entry",
+    "Scheduling"
+   ],
+   "flags": [
+    "Gift cards mentioned"
+   ],
+   "type": "Full Time",
+   "flagInfo": [
+    {
+     "label": "Gift cards mentioned",
+     "why": "No real job asks you to buy or handle gift cards. Gift cards are how scammers get untraceable money.",
+     "level": "red"
+    }
+   ],
+   "about": {
+    "does": [
+     "Accurately document and update customer records in the correct computer system.",
+     "Follow process flows, scripting, FAQs, and procedural documents to ensure accurate information is provided. Become an SME in the programs you support.",
+     "Maintain high performance in all KPIs for your programs. Examples may include: conversion rates, average handle times, total calls handled, quality scores, schedule adherence, and",
+     "Maintain high levels of confidentiality."
+    ],
+    "wants": [
+     "Strong computer skills including basic experience in Microsoft products and an ability to navigate in multiple systems at once.",
+     "High School Diploma or GED required",
+     "Key markers for success in this role include your ability to communicate effectively, a strong passion for customer service, and a keen eye for detail.",
+     "Proficient computer skills are a must.",
+     "Hourly Any offered salary is determined based on internal equity, internal salary ranges, market data/ranges, applicant\u2019s skills and prior relevant experience, certain degrees and"
+    ],
+    "nice": [
+     "Experience in customer service is preferred. Never worked in a contact center? We can teach you!"
+    ],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:rbglobal/jobs/total-loss-customer-care-associate",
+   "title": "Total Loss Customer Care Associate",
+   "company": "RBGlobal",
+   "companySlug": "rbglobal",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/rbglobal/jobs/total-loss-customer-care-associate?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/rbglobal/jobs/total-loss-customer-care-associate",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "The Total Loss Customer Care Specialists are an integral part of our vehicle life cycle process, providing vehicle owners with the information they need to navigate our title procurement process.",
+   "skills": [],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Helping to keep our customers informed, answering questions, and maximizing their expertise to ensure we are consistently delivering best-in-class outcomes and setting realistic ti"
+    ],
+    "wants": [],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:middleby-marshall-inc/jobs/customer-support-project-coordinator",
+   "title": "Customer Support & Project Coordinator",
+   "company": "Middleby Marshall, Inc.",
+   "companySlug": "middleby-marshall-inc",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/middleby-marshall-inc/jobs/customer-support-project-coordinator?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/middleby-marshall-inc/jobs/customer-support-project-coordinator",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "The Middleby Corporation is a global leader in commercial foodservice equipment, serving customers worldwide through a portfolio of industry-leading brands and innovative solutions.",
+   "skills": [
+    "Customer service",
+    "Scheduling",
+    "Microsoft Office",
+    "Excel",
+    "Sales"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Serve as a primary point of contact for customers, vendors, manufacturers, installers, and internal partners.",
+     "Build and maintain strong customer relationships through responsive communication, consistent follow-up, and proactive issue resolution.",
+     "Coordinate order execution across the lifecycle: order entry, acknowledgements, production/shipment confirmation, delivery coordination, installation/service scheduling support, in",
+     "Communicate order status, pricing, shipment updates, and potential delays to customers and internal stakeholders; document key updates in shared systems for visibility."
+    ],
+    "wants": [
+     "Enter, update, and validate equipment and parts orders in the ERP system to ensure accuracy and alignment with customer requirements.",
+     "3+ years of experience in customer support/customer service, order processing, project coordination, inside sales support, or a related operations role.",
+     "Proficiency in Microsoft Office, including Excel and Outlook.",
+     "Ability to work independently while collaborating effectively across multiple departments.",
+     "This position requires the ability to manage multiple priorities simultaneously while providing outstanding customer service and ensuring orders move efficiently from entry through"
+    ],
+    "nice": [
+     "Associate or bachelor\u2019s degree preferred, or an equivalent combination of education and experience.",
+     "ERP experience (e.g., Syteline, SAP, Oracle, Microsoft Dynamics, or similar) preferred.",
+     "Experience with CRM systems and project tracking/project management tools preferred."
+    ],
+    "years": 3,
+    "degree": true
+   }
+  },
+  {
+   "id": "him:hey-contact-heroes/jobs/freelancer-als-kundenberater-m-w-d-eu-non-eu-gesucht-100-remote",
+   "title": "Freelancer als Kundenberater (m/w/d) EU & NON EU gesucht - 100 % Remote",
+   "company": "Hey Contact Heroes",
+   "companySlug": "hey-contact-heroes",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/hey-contact-heroes/jobs/freelancer-als-kundenberater-m-w-d-eu-non-eu-gesucht-100-remote?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/hey-contact-heroes/jobs/freelancer-als-kundenberater-m-w-d-eu-non-eu-gesucht-100-remote",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Du m\u00f6chtest von \u00fcberall auf der Welt arbeiten und dabei flexibel bleiben?",
+   "skills": [],
+   "flags": [],
+   "type": "Contractor",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:intellatriage/jobs/clinical-support-specialist-am-shift-with-rotating-sat-sun",
+   "title": "Clinical Support Specialist AM shift with rotating Sat & Sun",
+   "company": "IntellaTriage",
+   "companySlug": "intellatriage",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$15/yr",
+   "hourly": 15.0,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/intellatriage/jobs/clinical-support-specialist-am-shift-with-rotating-sat-sun?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/intellatriage/jobs/clinical-support-specialist-am-shift-with-rotating-sat-sun",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Do you want to be a part of a team that ensures world class triage to our clients and patients?",
+   "skills": [
+    "NIST",
+    "Customer service",
+    "Scheduling",
+    "Excel",
+    "Teamwork"
+   ],
+   "flags": [],
+   "type": "Part Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Monitor announcements for changes to our customers\u2019 On-Call Schedules and update the system and team accordingly.",
+     "The Clinical Support Specialist will be responsible for timely processing of a work queue that includes scheduling and order fulfillment.",
+     "You will be eligible for a $1 shift differential for overnights and a $1 shift differential for weekends (Saturday &amp; Sunday)."
+    ],
+    "wants": [
+     "**Must be tech savvy, enjoy a fast-paced environment, and have keyboard competence ** Must be willing to work a set 2 week rotation schedule .",
+     "\u00b7 High School Diploma or equivalent.",
+     "\u00b7 Requires a minimum of 1-year experience in an administrative support role \u00b7 Excellent written and oral communication skills \u00b7 The ability to work day, night, weekend, and holiday"
     ],
     "nice": [],
     "years": null,
@@ -2302,150 +2591,22 @@
    }
   },
   {
-   "id": "him:sharp-healthcare/jobs/customer-support-specialist-marketing-consumer-info-services-remote-day-sh",
-   "title": "Customer Support Specialist - Marketing-Consumer Info Services - Remote - Day Sh",
-   "company": "Sharp HealthCare",
-   "companySlug": "sharp-healthcare",
+   "id": "him:abbott/jobs/clinical-specialist-ii",
+   "title": "Clinical Specialist II",
+   "company": "Abbott",
+   "companySlug": "abbott",
    "location": "Remote (US)",
    "remote": "Remote",
-   "pay": "$29-$39/yr",
-   "hourly": 28.73,
-   "posted": "2026-12-07",
-   "expires": "2027-02-05",
-   "applyUrl": "https://himalayas.app/companies/sharp-healthcare/jobs/customer-support-specialist-marketing-consumer-info-services-remote-day-sh?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/sharp-healthcare/jobs/customer-support-specialist-marketing-consumer-info-services-remote-day-sh",
+   "pay": "$61,300-$122,700/yr",
+   "hourly": 29.47,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/abbott/jobs/clinical-specialist-ii?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/abbott/jobs/clinical-specialist-ii",
    "source": "Himalayas",
    "career": "support",
-   "summary": "Hours: Shift Start Time: Shift End Time: AWS Hours Requirement: Additional Shift Information: Weekend Requirements: On-Call Required: NoHourly Pay Range (Minimum - Midpoint - Maximum): $28.",
+   "summary": "Abbott is a global healthcare leader that helps people live more fully at all stages of life.",
    "skills": [
-    "AWS",
-    "Customer service",
-    "Data entry",
-    "Scheduling",
-    "Excel",
-    "Teamwork"
-   ],
-   "flags": [],
-   "type": "Temporary",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "H.S. Diploma or Equivalent",
-     "Less Than 1 Year Experience with handling money transactions, using a windows-based program for data entry, and using MS Word for business documents.",
-     "2 Years Previous experience with handling between 80-100 calls a day and respond in a fast-paced environment.",
-     "Less Than 1 Year Experience monitoring social media channels and using social media tools.",
-     "The actual pay rate and pay grade for this position will be dependent on a variety of factors, including an applicant\u2019s years of experience, unique skills and abilities, education,"
-    ],
-    "nice": [
-     "2 Years Experience serving customers in a service-oriented environment, preferably in a call center, laboratory or medical office."
-    ],
-    "years": 1,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:egis-group/jobs/contracting-specialist",
-   "title": "Contracting Specialist",
-   "company": "Egis Group",
-   "companySlug": "egis-group",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$25-$30/yr",
-   "hourly": 25.0,
-   "posted": "2026-12-07",
-   "expires": "2027-02-05",
-   "applyUrl": "https://himalayas.app/companies/egis-group/jobs/contracting-specialist?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/egis-group/jobs/contracting-specialist",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Egis is looking for a Contracting Specialist that serves as the primary applicant-facing project advisor for the Indiana Energy Saver Program.",
-   "skills": [
-    "AWS",
-    "NIST",
-    "Customer service",
-    "Teamwork",
-    "Sales"
-   ],
-   "flags": [],
-   "type": "Contractor",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Review contract packages and project documentation with applicants.",
-     "Monitor project readiness and coordinate handoff to implementation teams.",
-     "Maintain project records and applicant communications within program systems.",
-     "Coordinate resolution of project barriers and documentation issues."
-    ],
-    "wants": [
-     "Educate applicants regarding project benefits, timelines, program requirements, and next steps.",
-     "Facilitate execution of required agreements and authorizations through program CRM.",
-     "Ensure all required forms and documentation are completed accurately.",
-     "Maintain compliance with program procedures and customer protection requirements.",
-     "Three (3) or more years of experience in customer service, account management, sales support, program administration, or project coordination."
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:acosta/jobs/operator-sales-team",
-   "title": "Operator Sales Team",
-   "company": "Acosta",
-   "companySlug": "acosta",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "2027-02-05",
-   "applyUrl": "https://himalayas.app/companies/acosta/jobs/operator-sales-team?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/acosta/jobs/operator-sales-team",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Sell CORE client\u2019s products to existing and new customers at the operator level in the assigned territory.",
-   "skills": [
-    "Sales"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [
-    {
-     "label": "Very short description",
-     "why": "Real jobs usually explain the duties and requirements. A vague posting can mean a scam or a low-effort repost; ask questions before sharing personal info.",
-     "level": "check"
-    }
-   ],
-   "about": {
-    "does": [
-     "Assist in developing sales plan targets as well as execute assigned sales targets by client."
-    ],
-    "wants": [],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:chemtreat/jobs/field-sales-coordinator",
-   "title": "Field Sales Coordinator",
-   "company": "ChemTreat",
-   "companySlug": "chemtreat",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$26/yr",
-   "hourly": 25.5,
-   "posted": "2026-12-06",
-   "expires": "2027-02-04",
-   "applyUrl": "https://himalayas.app/companies/chemtreat/jobs/field-sales-coordinator?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/chemtreat/jobs/field-sales-coordinator",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "The Field Sales Coordinator will be involved in team and customer communication via email, phone contact, and on-line meetings as the person responsible for the customer\u2019s satisfaction in ChemTreat\u2019s administrative functions.",
-   "skills": [
-    "NIST",
-    "Microsoft Office",
     "Excel",
     "Sales"
    ],
@@ -2454,23 +2615,20 @@
    "flagInfo": [],
    "about": {
     "does": [
-     "You will act as ChemTreat customer liaison and problem solver. You have strong organizational, multi-tasking, and follow-up skills",
-     "Use CT Vista, MS Office, Power BI, tank monitoring software and other tools to generate internal and external reports in support of account management functions.",
-     "The Field Sales Coordinator will be involved in team and customer communication via email, phone contact, and on-line meetings as the person responsible for the customer\u2019s satisfac",
-     "The associate is constantly using hands to finger, handle, feel or operate objects, and computer keyboards."
+     "Assists Training and Education departments with advanced educational seminars, and the preparation of educational materials",
+     "Assists Sales with advanced product demonstrations to visiting physicians and sales personnel.",
+     "Resolves and/or facilitates resolution of problems including identifying causes to prevent re-occurrence",
+     "Performs related functions and responsibilities, on occasion, as assigned."
     ],
     "wants": [
-     "and manage administrative functions associated with account management consistent with requirements as directed by the responsible representatives.",
-     "Minimum two years-based responsibilities as above and at least five years of general business experience",
-     "Ability to work independently with minimal supervision",
-     "Excellent computer skills that include Microsoft Office applications, and proficiency in typing required.",
-     "Ability to construct customer reviews, sales presentations, and customer training in Microsoft PowerPoint. Coordinate with Graphics and Documents to prepare proposals and media."
+     "Tuition reimbursement, the Freedom 2 Save student debt program, and FreeU education benefit - an affordable and convenient path to getting a bachelor\u2019s degree.",
+     "Demonstrates ability to build and sustain credible business relationships with customers and shares product expertise accordingly.",
+     "Remains current on developments in field(s) of expertise, regulatory requirements, and a good working knowledge of company and competitor products, markets, and objectives as well",
+     "Bachelor\u2019s degree in Bio-Medical Engineering, related field or equivalent healthcare experience required.",
+     "Requires ability to become certified on EP products."
     ],
-    "nice": [
-     "Some college education required: Business school or college courses preferred",
-     "The amount and availability of any bonus, commission, benefits, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's"
-    ],
-    "years": null,
+    "nice": [],
+    "years": 2,
     "degree": true
    }
   },
@@ -2568,6 +2726,44 @@
      "Typing speed of 30+ WPM preferred"
     ],
     "years": 1,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:acosta/jobs/operator-sales-team",
+   "title": "Operator Sales Team",
+   "company": "Acosta",
+   "companySlug": "acosta",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-07",
+   "expires": "2027-02-05",
+   "applyUrl": "https://himalayas.app/companies/acosta/jobs/operator-sales-team?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/acosta/jobs/operator-sales-team",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Sell CORE client\u2019s products to existing and new customers at the operator level in the assigned territory.",
+   "skills": [
+    "Sales"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [
+    {
+     "label": "Very short description",
+     "why": "Real jobs usually explain the duties and requirements. A vague posting can mean a scam or a low-effort repost; ask questions before sharing personal info.",
+     "level": "check"
+    }
+   ],
+   "about": {
+    "does": [
+     "Assist in developing sales plan targets as well as execute assigned sales targets by client."
+    ],
+    "wants": [],
+    "nice": [],
+    "years": null,
     "degree": false
    }
   },
@@ -2830,45 +3026,92 @@
    }
   },
   {
-   "id": "him:affirm/jobs/customer-advocacy-associate-ii",
-   "title": "Customer Advocacy Associate II",
-   "company": "Affirm",
-   "companySlug": "affirm",
+   "id": "jcy:167972",
+   "title": "Customer Support Representative",
+   "company": "Skimmer",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$50,000/yr",
+   "hourly": 24.04,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/167972-customer-support-representative-8",
+   "sourceUrl": "https://jobicy.com/jobs/167972-customer-support-representative-8",
+   "source": "Jobicy",
+   "career": "support",
+   "summary": "About Skimmer At Skimmer, we\u2019re on a mission to modernize the pool and spa service and construction industry. More than 7,000 pool pros rely on our platform to manage and grow their businesses \u2014 and we\u2019re just getting started. We\u2019re a private equity\u2013backed, fast-growing SaaS comp",
+   "type": "Full-Time",
+   "skills": [],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Provide warm, expert assistance across phone, email, and chat channels",
+     "Educate our pros on software capabilities, effective troubleshooting, and optimal workflows",
+     "Notion: For knowledge sharing and documentation."
+    ],
+    "wants": [
+     "An ability to communicate with clarity, confidence, and warmth",
+     "Proven background in delivering top-tier customer and technical support",
+     "Understanding of billing workflows, reconciliation, accounting, and/or tools like QuickBooks Online (a major plus!)",
+     "Flexible PTO (MINIMUM of 10 days required every year)",
+     "We also acknowledge that there is no \u201cperfect\u201d candidate - if you fulfill the majority of these requirements, believe this is a role you would be excited about on a daily basis, an"
+    ],
+    "nice": [
+     "Bilingual (Spanish/English) proficiency is a plus",
+     "Competitive base pay + bonus potential",
+     "Experience with these is a plus (but not required \u2014 we\u2019ll train you up!): Our support team utilizes a range of tools to ensure efficient operations and seamless customer interactio"
+    ],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:opentello/jobs/junior-cybersecurity-analyst-ibm",
+   "title": "Junior Cybersecurity Analyst - IBM",
+   "company": "Opentello",
+   "companySlug": "opentello",
    "location": "Remote (US)",
    "remote": "Remote",
-   "pay": "$53,000-$80,000/yr",
-   "hourly": 25.48,
-   "posted": "2026-12-06",
-   "expires": "2027-02-04",
-   "applyUrl": "https://himalayas.app/companies/affirm/jobs/customer-advocacy-associate-ii?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/affirm/jobs/customer-advocacy-associate-ii",
+   "pay": "$65,000-$80,000/yr",
+   "hourly": 31.25,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/opentello/jobs/junior-cybersecurity-analyst-ibm?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/opentello/jobs/junior-cybersecurity-analyst-ibm",
    "source": "Himalayas",
-   "career": "support",
-   "summary": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.",
+   "career": "security",
+   "summary": "Client: IBM | Location: Remote \u2013 Raleigh, NC | Work type: Remote | Employment: Full-time | Salary: $65,000 \u2013 $80,000 About the Role Our client, IBM, is hiring a Junior Cybersecurity Analyst to join its security operations team remotely.",
    "skills": [
-    "Customer service",
-    "Excel"
+    "Security+",
+    "CySA+",
+    "Linux",
+    "PowerShell",
+    "Python",
+    "SIEM",
+    "TCP/IP",
+    "VPN"
    ],
    "flags": [],
    "type": "Full Time",
    "flagInfo": [],
    "about": {
     "does": [
-     "Review, respond and investigate complaints received from Executives and other Internal Teams such as Investor Relations or Press as well as Bank Partners",
-     "We drive efficiency, resolve issues quickly, and scale operations as the business grows.",
-     "Our goal is to deliver seamless support while maintaining high standards and reducing risk.",
-     "As a Customer Advocacy Associate II, you'll be empowered as the Voice of Affirm to use exceptional empathy and product expertise to solve highly complex complaints filed with Bank"
+     "Monitor security alerts in SIEM tools such as IBM QRadar and triage potential incidents",
+     "Document incidents and follow established response playbooks",
+     "You will help monitor, detect, and respond to security threats, learning enterprise security tools from experienced analysts."
     ],
     "wants": [
-     "Become a subject matter expert on current and emerging products as well as consumer finance policies and servicing processes, and regulatory requirements",
-     "Minimum 1 year experience in operations, customer support, social media management, communications or related fields",
-     "Resiliency with ability to bounce back from challenging interactions and manage through complexity and uncertainty",
-     "Team player with the ability to collaborate and be sensitive of others",
-     "Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you."
+     "Bachelor's degree in Cybersecurity, Information Technology, Computer Science, or a related field",
+     "Understanding of networking fundamentals (TCP/IP, firewalls, VPNs) and common attack types",
+     "Familiarity with Windows and Linux operating systems",
+     "0\u20132 years of professional experience (internships, co-ops, and academic projects count)",
+     "CompTIA Security+, CySA+, or similar certification"
     ],
     "nice": [],
-    "years": 1,
-    "degree": false
+    "years": 2,
+    "degree": true
    }
   },
   {
@@ -3443,52 +3686,6 @@
    }
   },
   {
-   "id": "him:alignerr/jobs/cybersecurity-defense-expert",
-   "title": "Cybersecurity Defense Expert",
-   "company": "Alignerr",
-   "companySlug": "alignerr",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-03",
-   "expires": "2027-02-01",
-   "applyUrl": "https://himalayas.app/companies/alignerr/jobs/cybersecurity-defense-expert?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/alignerr/jobs/cybersecurity-defense-expert",
-   "source": "Himalayas",
-   "career": "security",
-   "summary": "Cybersecurity Defense Expert (AI Training) About the Role What if your cybersecurity knowledge could directly shape how AI understands, detects, and responds to the threats facing millions of organizations worldwide?",
-   "skills": [
-    "Security+",
-    "CySA+",
-    "Azure",
-    "AWS",
-    "SIEM",
-    "NIST",
-    "Vulnerability management",
-    "Incident response"
-   ],
-   "flags": [],
-   "type": "Contractor",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Experience writing security documentation, runbooks, or technical advisories",
-     "What if your cybersecurity knowledge could directly shape how AI understands, detects, and responds to the threats facing millions of organizations worldwide?"
-    ],
-    "wants": [
-     "Hands-on experience in one or more areas of cybersecurity defense \u2014 network security, endpoint protection, SIEM/SOC operations, incident response, vulnerability management, cloud s",
-     "Solid understanding of common attack frameworks (MITRE ATT&amp;CK, kill chain methodology) and how defenders counter them",
-     "Ability to critically evaluate technical security recommendations and spot errors that could lead to real harm",
-     "No prior AI, machine learning, or data science experience required",
-     "Industry certifications such as CISSP, CISM, CEH, CompTIA Security+, CySA+, GIAC, or equivalent"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
    "id": "him:spry-methods/jobs/information-system-security-officer-isso",
    "title": "Information System Security Officer (ISSO)",
    "company": "Spry Methods",
@@ -3658,97 +3855,6 @@
      "Associate's or Bachelor's degree in cybersecurity, information technology, maritime studies, or a related field preferred."
     ],
     "years": null,
-    "degree": true
-   }
-  },
-  {
-   "id": "him:healthcare-systems-of-america/jobs/clinical-analyst-provider-applications",
-   "title": "Clinical Analyst, Provider Applications",
-   "company": "Healthcare Systems of America",
-   "companySlug": "healthcare-systems-of-america",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-06",
-   "expires": "2027-02-04",
-   "applyUrl": "https://himalayas.app/companies/healthcare-systems-of-america/jobs/clinical-analyst-provider-applications?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/healthcare-systems-of-america/jobs/clinical-analyst-provider-applications",
-   "source": "Himalayas",
-   "career": "security",
-   "summary": "WE ARE HEALTHCARE SYSTEMS OF AMERICA. Our mission is to elevate healthcare standards, improve patient outcomes, and create value for communities across the United States.",
-   "skills": [
-    "NIST",
-    "Excel"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Meaningful Work - Every day, you'll contribute to patient care, cutting-edge medical solutions, and life-changing treatments and technologies.",
-     "Provide technical support, troubleshooting, and system enhancements for the MEDITECH clinicalmodules.",
-     "Assist with configuration, implementation, and optimization of the organizational structure for future state acquisitions.",
-     "Utilizing an issue tracking system, the Clinical Analyst will monitor incoming issues and requests and address themin a timely manner."
-    ],
-    "wants": [
-     "Other duties as required/assigned to the position",
-     "2+ years of experience building and supporting MEDITECH clinical modules.",
-     "Knowledge of MEDITECH Expanse platform",
-     "Ability to analyze complex data, identify trends, and develop actionable solutions to support decision-making.",
-     "Ability to collaborate across departments and communicate technical solutions effectively."
-    ],
-    "nice": [
-     "Bachelor's degree in IT, Healthcare Informatics, or a related field (Preferred)"
-    ],
-    "years": 2,
-    "degree": true
-   }
-  },
-  {
-   "id": "him:southern-new-hampshire-university/jobs/information-security-governance-analyst",
-   "title": "Information Security Governance Analyst",
-   "company": "Southern New Hampshire University",
-   "companySlug": "southern-new-hampshire-university",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$60,209-$96,352/yr",
-   "hourly": 28.95,
-   "posted": "2026-12-06",
-   "expires": "2027-02-04",
-   "applyUrl": "https://himalayas.app/companies/southern-new-hampshire-university/jobs/information-security-governance-analyst?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/southern-new-hampshire-university/jobs/information-security-governance-analyst",
-   "source": "Himalayas",
-   "career": "security",
-   "summary": "Southern New Hampshire University is a team of innovators.",
-   "skills": [
-    "AWS",
-    "Microsoft 365",
-    "NIST",
-    "Scheduling"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Coordinate partner review and approval activities following our established governance process, tracking feedback, documenting decisions, and following up on outstanding actions.",
-     "Publish approved governance documents and maintain an accurate, accessible repository of our current policies, standards, and procedures.",
-     "Review governance documentation for clarity, consistency, completeness, and formatting, and identify gaps, inconsistencies, or outdated content; refer recommendations to the approp",
-     "Develop or coordinate supporting procedures that describe how approved policies and standards are implemented, based on input from responsible operational teams."
-    ],
-    "wants": [
-     "Draft and revise information security policies, standards, and procedures based on requirements and direction provided by authorized subject matter experts and partners.",
-     "Track required review dates and coordinate the annual review and update of governance documentation, and interim updates guided by changes in laws, regulations, contractual obligat",
-     "Support communications, awareness, and training activities that promote understanding of our approved information security policies, standards, and procedures.",
-     "3+ years of experience in information security governance, risk, compliance, or a related field.",
-     "Completion of a Bachelor's Degree or working toward a degree in a related field; or equivalent experience in lieu of degree."
-    ],
-    "nice": [
-     "Experience in higher education or another regulated industry preferred.",
-     "Proficiency with Microsoft 365 and document collaboration platforms; familiarity with Adobe InDesign or similar publishing tools a plus."
-    ],
-    "years": 3,
     "degree": true
    }
   },
@@ -5133,54 +5239,6 @@
    }
   },
   {
-   "id": "him:opendor-media/jobs/jr-data-analyst-temporary-mat-leave-coverage",
-   "title": "Jr. Data Analyst (Temporary-Mat Leave Coverage)",
-   "company": "OpenDor Media",
-   "companySlug": "opendor-media",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$65,000-$70,000/yr",
-   "hourly": 31.25,
-   "posted": "2026-11-11",
-   "expires": "2027-01-10",
-   "applyUrl": "https://himalayas.app/companies/opendor-media/jobs/jr-data-analyst-temporary-mat-leave-coverage?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/opendor-media/jobs/jr-data-analyst-temporary-mat-leave-coverage",
-   "source": "Himalayas",
-   "career": "python",
-   "summary": "Description OpenDor Media is searching for a Jr. Data Analyst to cover a 6-month maternity leave, with the option to stay on long term, and keep the numbers our teams and funders rely on accurate, current and easy to use.",
-   "skills": [
-    "Salesforce",
-    "Python",
-    "SQL",
-    "Excel",
-    "Teamwork",
-    "Sales"
-   ],
-   "flags": [],
-   "type": "Temporary",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Reporting and analysis. Answer data requests from fundraising, department heads and leadership, prepare the analysis behind organization-wide and grant reporting, and turn recurrin",
-     "Dashboards. Build and improve the Looker Studio dashboards teams use to track their own performance, including cross-divisional KPI views, and help colleagues find answers on their",
-     "You already use AI tools like Claude in your day-to-day analytical work.",
-     "You will answer data requests, build Looker Studio dashboards for fundraising, Unpacked for Educators, ConnectED and Amplified, and make sure the data in our BigQuery warehouse mat"
-    ],
-    "wants": [
-     "You have 3-5 years in data analytics, business intelligence or a related role.",
-     "You have a bachelor's degree in data analytics, statistics, mathematics, computer science, economics or a related field, or equivalent practical experience.",
-     "You're comfortable writing SQL in BigQuery or a similar cloud warehouse, including validating data across sources and schema design.",
-     "You're available full time for a 6-month maternity cover, with the option to continue long term, working remotely with no travel required.",
-     "Quick to get up to speed. You're comfortable picking up existing dashboards and processes and running with them from the first weeks."
-    ],
-    "nice": [
-     "You work confidently in Looker Studio or similar BI tools, advanced Excel, and a CRM, ideally Salesforce."
-    ],
-    "years": 3,
-    "degree": true
-   }
-  },
-  {
    "id": "him:talenttekpro/jobs/junior-full-stack-enineer",
    "title": "Junior Full stack enineer",
    "company": "TalentTekPro",
@@ -6103,42 +6161,92 @@
    }
   },
   {
-   "id": "jcy:159374",
-   "title": "SDK Engineer - Python",
-   "company": "Supabase",
+   "id": "jcy:159591",
+   "title": "Software Engineer - Python/Golang - Kubernetes",
+   "company": "Canonical",
    "companySlug": "",
-   "location": "Remote (Anywhere)",
+   "location": "Remote (EMEA,  LATAM,  Canada,  USA)",
    "remote": "Remote",
    "pay": "",
    "hourly": null,
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/159374-sdk-engineer-python",
-   "sourceUrl": "https://jobicy.com/jobs/159374-sdk-engineer-python",
+   "applyUrl": "https://jobicy.com/jobs/159591-software-engineer-python-golang-kubernetes",
+   "sourceUrl": "https://jobicy.com/jobs/159591-software-engineer-python-golang-kubernetes",
    "source": "Jobicy",
    "career": "python",
-   "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. ",
    "type": "Full-Time",
    "skills": [
-    "Python"
+    "Linux",
+    "Python",
+    "Excel"
    ],
    "flags": [],
    "flagInfo": [],
    "about": {
     "does": [
-     "Have authored or maintained a published library with a public API and users outside your own company. You know what it costs to change something people depend on.",
-     "Know the maintainer side of open source. Issue triage at volume, reviewing outside PRs, release automation, changelogs and semver, security reports, and saying no to a feature requ",
-     ". Use this budget to set up your ideal work environment\u2014laptop, monitor, headphones, or whatever helps you do your best work.",
-     "You'll work closely with the rest of the SDK team, our Auth, Realtime, Storage, PostgREST, Functions, CLI and Docs teams, and the open-source community, helping us make the Python"
+     "Employee Assistance Programme",
+     "As a member of that team, you will build the operators and addons; the former, offering complete lifecycle management of mission-critical components, and the latter, a zero-ops exp",
+     "You will collaborate with industry peers and partners to bring the right solutions to our customers."
     ],
     "wants": [
-     "Have experience in async or globally distributed teams",
-     "Are comfortable navigating ambiguity and moving quickly"
+     "Go or Python is required. Experience in both is even better",
+     "You have a Bachelor\u2019s or equivalent in Computer Science, STEM or similar degree",
+     "You will gain familiarity with the latest features in Kubernetes and look to incorporate the best of open-source to bring functionality to our end-users."
     ],
     "nice": [
-     "Bonus points if you: have run a major-version migration for a public package, know your way around JWT/OAuth, have built integrations for AI agent frameworks, or have generated idi"
+     "Kubernetes experience is preferred but not strictly required",
+     "In addition to base pay, we offer a performance-driven annual bonus."
     ],
     "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "him:interface-systems/jobs/security-systems-technicial-support-tues-sat-11-00-8-00pm-cst",
+   "title": "Security Systems Technicial Support - Tues-Sat 11:00 - 8:00pm CST",
+   "company": "Interface Systems",
+   "companySlug": "interface-systems",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$25-$30/yr",
+   "hourly": 25.0,
+   "posted": "2026-12-07",
+   "expires": "2027-02-05",
+   "applyUrl": "https://himalayas.app/companies/interface-systems/jobs/security-systems-technicial-support-tues-sat-11-00-8-00pm-cst?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/interface-systems/jobs/security-systems-technicial-support-tues-sat-11-00-8-00pm-cst",
+   "source": "Himalayas",
+   "career": "network",
+   "summary": "Overview The Level 2 Security Technical Support position exists within Interface\u2019s Customer Support Organization centered around Security Lifecycle Support.",
+   "skills": [
+    "Exchange",
+    "NIST",
+    "Excel"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Build and maintain enterprise-level client relationships to instill confidence in our product and life cycle management.",
+     "Maintain contractual Service Level Agreements and on occasion conduct a root cause analysis around outliers to assist in instilling preventative measures with management.",
+     "Manage or assist on assigned projects and program components to deliver services in accordance with established objectives. Coordinate with your support leaders on Microsoft Planne",
+     "Respond to inquiries from staff, administrators, site personnel and outside vendors to provide technical assistance and support."
+    ],
+    "wants": [
+     "Ability to lead and manage practical and highly effective technical communication cycles; both verbal and written.",
+     "Effectively operate within a fast-paced environment and proficiently negotiate demanding client requirements.",
+     "Recognize, identify, and prioritize support incidents in accordance with client business requirements, organizational policies, and operational impact.",
+     "Required to work with cross-functional teams to drive expedient fault isolation diagnosis &amp; resolution. Work with level 1 in the event an incident is escalated. Determine the v",
+     "Maintain a thorough understanding of Security fundamentals, associated platforms, devices, and configurations."
+    ],
+    "nice": [
+     "Experience troubleshooting and repairing CCTV, Video, Two-Way Audio, Fire, Access Control, and Intrusion is a plus",
+     "Working and Practical knowledge of low-voltage installation and support is a plus",
+     "Honeywell, DMP, and Bosch training and/or certification is preferred"
+    ],
+    "years": 1,
     "degree": false
    }
   },
@@ -7796,6 +7904,53 @@
    }
   },
   {
+   "id": "him:teleperformanceusa/jobs/property-casualty-licensed-insurance-representative-remote-3848014194",
+   "title": "Property & Casualty Licensed Insurance Representative -- Remote",
+   "company": "Teleperformance",
+   "companySlug": "teleperformanceusa",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/teleperformanceusa/jobs/property-casualty-licensed-insurance-representative-remote-3848014194?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/teleperformanceusa/jobs/property-casualty-licensed-insurance-representative-remote-3848014194",
+   "source": "Himalayas",
+   "career": "callcenter",
+   "summary": "Overview As a Licensed Insurance Specialist, you will serve as a primary point of contact for our clients, managing inbound and outbound communications with professional excellence.",
+   "skills": [
+    "VPN",
+    "Customer service",
+    "Excel",
+    "Sales"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Handle and carefully respond to all inbound and outbound customer inquiries",
+     "Aim to resolve issues on the first call by being proactive, patient, empathetic, and understanding",
+     "Identify customers who are comparison-shopping and inquiring about contract terms, assisting the customer with the correct price plan",
+     "Compassionately handle sensitive situations surrounding healthcare needs, education, and prevention planning"
+    ],
+    "wants": [
+     "High School Diploma or equivalent.",
+     "Minimum of 6 months of customer service experience.",
+     "Must be 18 years of age or older.",
+     "Ability to type at least 25 words per minute.",
+     "Comfortable with desktop computer systems and have general knowledge of Windows-based systems."
+    ],
+    "nice": [
+     "Customer service and/or sales experience preferred.",
+     "College degree preferred but not required."
+    ],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
    "id": "him:chenmed/jobs/service-team-coordinator-remote-call-center-saturdays",
    "title": "Service Team Coordinator; Remote, Call Center, Saturdays",
    "company": "ChenMed",
@@ -7968,6 +8123,49 @@
    }
   },
   {
+   "id": "him:sharp-healthcare/jobs/customer-support-specialist-marketing-consumer-info-services-remote-day-sh",
+   "title": "Customer Support Specialist - Marketing-Consumer Info Services - Remote - Day Sh",
+   "company": "Sharp HealthCare",
+   "companySlug": "sharp-healthcare",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$29-$39/yr",
+   "hourly": 28.73,
+   "posted": "2026-12-07",
+   "expires": "2027-02-05",
+   "applyUrl": "https://himalayas.app/companies/sharp-healthcare/jobs/customer-support-specialist-marketing-consumer-info-services-remote-day-sh?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/sharp-healthcare/jobs/customer-support-specialist-marketing-consumer-info-services-remote-day-sh",
+   "source": "Himalayas",
+   "career": "callcenter",
+   "summary": "Hours: Shift Start Time: Shift End Time: AWS Hours Requirement: Additional Shift Information: Weekend Requirements: On-Call Required: NoHourly Pay Range (Minimum - Midpoint - Maximum): $28.",
+   "skills": [
+    "AWS",
+    "Customer service",
+    "Data entry",
+    "Scheduling",
+    "Excel",
+    "Teamwork"
+   ],
+   "flags": [],
+   "type": "Temporary",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [
+     "H.S. Diploma or Equivalent",
+     "Less Than 1 Year Experience with handling money transactions, using a windows-based program for data entry, and using MS Word for business documents.",
+     "2 Years Previous experience with handling between 80-100 calls a day and respond in a fast-paced environment.",
+     "Less Than 1 Year Experience monitoring social media channels and using social media tools.",
+     "The actual pay rate and pay grade for this position will be dependent on a variety of factors, including an applicant\u2019s years of experience, unique skills and abilities, education,"
+    ],
+    "nice": [
+     "2 Years Experience serving customers in a service-oriented environment, preferably in a call center, laboratory or medical office."
+    ],
+    "years": 1,
+    "degree": false
+   }
+  },
+  {
    "id": "him:uw-health/jobs/patient-relations-representative",
    "title": "Patient Relations Representative",
    "company": "UW Health",
@@ -8097,92 +8295,6 @@
      "Knowledge of medical terminology and spelling is a plus."
     ],
     "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:alegria-travel-services/jobs/client-growth-specialist-2055283700",
-   "title": "Client Growth Specialist",
-   "company": "Alegr\u00eda Travel Services",
-   "companySlug": "alegria-travel-services",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "2027-02-05",
-   "applyUrl": "https://himalayas.app/companies/alegria-travel-services/jobs/client-growth-specialist-2055283700?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/alegria-travel-services/jobs/client-growth-specialist-2055283700",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Client Growth Specialist Job Type: Remote Schedule: Flexible Full-Time Location: Remote \u2014 USA & LATAM About the Role We are looking for a personable and motivated Client Growth Specialist to help expand our client base and develop meaningful relationships with prospective and exi",
-   "skills": [
-    "Customer service",
-    "Scheduling",
-    "Excel",
-    "Sales"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Maintain organized client and prospect records"
-    ],
-    "wants": [
-     "Comfortable communicating with people online and by phone",
-     "Self-motivated and able to work independently",
-     "Previous experience in sales, customer service, marketing, recruiting, or client relations is beneficial but not required"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:avelo-airlines-inc/jobs/customer-solutions-crew-pt",
-   "title": "Customer Solutions Crew - PT",
-   "company": "Avelo Airlines, Inc.",
-   "companySlug": "avelo-airlines-inc",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "2027-02-05",
-   "applyUrl": "https://himalayas.app/companies/avelo-airlines-inc/jobs/customer-solutions-crew-pt?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/avelo-airlines-inc/jobs/customer-solutions-crew-pt",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "On April 28, 2021, Avelo took flight as America\u2019s first new airline in nearly 15 years \u2013 ushering in a new era of affordable, convenient, and reliable air travel.",
-   "skills": [
-    "Jira",
-    "Customer service",
-    "Microsoft Office",
-    "Excel",
-    "Sales"
-   ],
-   "flags": [],
-   "type": "Part Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Maintain KPI performance standards as defined by the CSC",
-     "Potential need to work flexible hours and be available to respond on short notice",
-     "The Customer Support Crew is responsible for assisting and supporting inbound/outbound customer interactions into the Avelo Customer Support Center (CSC).",
-     "May perform other responsibilities as assigned."
-    ],
-    "wants": [
-     "High School Diploma or General Education Development (GED) Diploma",
-     "One (1) year of customer service or sales experience",
-     "Ability to multitask by answering continuous calls and digital messages (i.e., email, etc.)",
-     "Ability to navigate through complex processes while interacting with a customer",
-     "Upon Completion of new hire training, show proficiency in navigating through concurrent digital interactions with more than one customer at a time."
-    ],
-    "nice": [
-     "Previous sales and call center experience is preferred"
-    ],
-    "years": 15,
     "degree": false
    }
   },
@@ -8636,93 +8748,6 @@
    }
   },
   {
-   "id": "him:cuore/jobs/remote-contact-center-agent",
-   "title": "Remote Contact Center Agent",
-   "company": "Cuore",
-   "companySlug": "cuore",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$15-$18/yr",
-   "hourly": 15.0,
-   "posted": "2026-12-06",
-   "expires": "2027-02-04",
-   "applyUrl": "https://himalayas.app/companies/cuore/jobs/remote-contact-center-agent?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/cuore/jobs/remote-contact-center-agent",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "REMOTE CONTACT CENTER AGENT Independent Contractor (1099) | Work From Home | $15\u2013$18/hour + Commission Choose available work hours that fit your schedule while supporting customer service, sales, and email projects.",
-   "skills": [
-    "Customer service",
-    "Scheduling",
-    "Sales"
-   ],
-   "flags": [],
-   "type": "Contractor",
-   "flagInfo": [
-    {
-     "label": "Contractor (1099), not employee",
-     "why": "No taxes are taken out, so you owe them yourself (set aside about 25-30%). Usually no benefits or overtime.",
-     "level": "check"
-    }
-   ],
-   "about": {
-    "does": [
-     "Handle inbound sales inquiries and help customers complete purchases.",
-     "Answer customer questions, resolve concerns, and process emails.",
-     "Document interactions accurately and follow project quality guidelines.",
-     "Contractors are responsible for applicable taxes, insurance, equipment, and business expenses and generally do not receive employee benefits unless specified in a project agreement"
-    ],
-    "wants": [
-     "Ability to work independently, stay organized, and use computers, email, and web-based applications.",
-     "Each contractor must provide, Reliable high-speed internet; desktop or laptop meeting project requirements; quiet workspace; quality headset with microphone; and basic computer ski",
-     "Additional equipment requirements may vary by project."
-    ],
-    "nice": [
-     "Call center, customer service, telemarketing, or sales experience is a plus, but not required."
-    ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:clera/jobs/founding-sales-representative-2491432010",
-   "title": "Founding Sales Representative",
-   "company": "Clera",
-   "companySlug": "clera",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$60,000-$70,000/yr",
-   "hourly": 28.85,
-   "posted": "2026-12-06",
-   "expires": "2027-02-04",
-   "applyUrl": "https://himalayas.app/companies/clera/jobs/founding-sales-representative-2491432010?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/clera/jobs/founding-sales-representative-2491432010",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "About the Role Join an early-stage AI recruiting and talent services company as a Founding Sales Representative.",
-   "skills": [
-    "Sales"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "You will work closely with the founders to introduce recruiting services to startup leaders and turn outbound conversations into qualified client meetings."
-    ],
-    "wants": [
-     "Early-career individual contributor with experience in a customer-facing role involving frequent daily conversations, such as sales development, appointment setting, inside sales,",
-     "Outbound calling experience and familiarity with CRMs, sales dialers, or outreach sequences are helpful.",
-     "Must be based in the United States and not currently in a sales management or director role."
-    ],
-    "nice": [
-     "Experience selling to founders, hiring leaders, or small-business owners, or exposure to recruiting or staffing sales, is a plus."
-    ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
    "id": "rem:2091171",
    "title": "Customer Service Representative",
    "company": "ShyftOff",
@@ -8767,6 +8792,45 @@
      "Healthcare Program \u2014 $14\u2013$20 per hour plus incentives + $200 certification bonus Compassionate, detail-oriented agents support a healthcare campaign, where your role is vital in pr"
     ],
     "years": 3,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:snowbird-agility/jobs/sba-inbox",
+   "title": "SBA Inbox",
+   "company": "Snowbird Agility",
+   "companySlug": "snowbird-agility",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/snowbird-agility/jobs/sba-inbox?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/snowbird-agility/jobs/sba-inbox",
+   "source": "Himalayas",
+   "career": "office",
+   "summary": "Future Opportunities at Snowbird Agility We're building our next team before we need to hire.",
+   "skills": [
+    "NIST",
+    "Data entry",
+    "Scheduling"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Administrative Assistants",
+     "Solve problems. You don't need every answer before you start looking for one.",
+     "Bring ideas. We're not interested in hiring people just to maintain the status quo.",
+     "Your information will be handled in accordance with Snowbird Agility 's applicable privacy practices."
+    ],
+    "wants": [
+     "You may choose to withdraw from the talent community or request that your information be removed, subject to applicable legal and record-retention requirements."
+    ],
+    "nice": [],
+    "years": null,
     "degree": false
    }
   },
@@ -9552,51 +9616,6 @@
    }
   },
   {
-   "id": "him:profitcoach/jobs/executive-administrative-assissistant",
-   "title": "Executive Administrative Assissistant",
-   "company": "ProfitCoach",
-   "companySlug": "profitcoach",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-04",
-   "expires": "2027-02-02",
-   "applyUrl": "https://himalayas.app/companies/profitcoach/jobs/executive-administrative-assissistant?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/profitcoach/jobs/executive-administrative-assissistant",
-   "source": "Himalayas",
-   "career": "office",
-   "summary": "JOB DUTIES AND RESPONSIBILITIES Email Management \u2022 Monitor and organize inboxes daily, flagging priority items and handling routine correspondence directly \u2022 Draft, proofread, and send emails on behalf of executives when appropriately necessary \u2022 Maintain an organized inbox syste",
-   "skills": [
-    "Google Workspace",
-    "Microsoft 365",
-    "NIST",
-    "Scheduling",
-    "Excel"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Monitor and organize inboxes daily, flagging priority items and handling routine correspondence directly",
-     "Maintain an organized inbox system so nothing important falls through the cracks",
-     "Monitor relevant Slack channels and DMs",
-     "Maintain calendars, resolving conflicts and prioritizing based on business impact"
-    ],
-    "wants": [
-     "Respond to or redirect messages that don't require executive attention",
-     "3+ years of experience as an Executive Assistant, Virtual Assistant, or similar role supporting senior leaders",
-     "Highly flexible and calm under last-minute changes; able to reprioritize quickly without getting rattled",
-     "Trustworthy and discreet \u2014 comfortable handling sensitive business and personal information",
-     "Tech-savvy and comfortable with Slack, Google Workspace/Microsoft 365, Claude project management and automation tools"
-    ],
-    "nice": [],
-    "years": 3,
-    "degree": false
-   }
-  },
-  {
    "id": "him:job-duck/jobs/v104-legal-intake-and-client-support-representative",
    "title": "V104- Legal Intake and Client Support Representative",
    "company": "Job Duck",
@@ -9736,49 +9755,6 @@
     "nice": [
      "A backup power solution is strongly preferred to help ensure uninterrupted productivity during power outages."
     ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:guideway-care/jobs/medical-customer-service-representative",
-   "title": "Medical Customer Service Representative",
-   "company": "Guideway Care",
-   "companySlug": "guideway-care",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$14-$15/yr",
-   "hourly": 14.0,
-   "posted": "2026-12-03",
-   "expires": "2027-02-01",
-   "applyUrl": "https://himalayas.app/companies/guideway-care/jobs/medical-customer-service-representative?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/guideway-care/jobs/medical-customer-service-representative",
-   "source": "Himalayas",
-   "career": "office",
-   "summary": "About Guideway Care* Guideway Care is The Patient Activation Company\u2122.",
-   "skills": [
-    "Customer service",
-    "Scheduling",
-    "Excel"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Answer telephone calls promptly and in a polite, professional manner.",
-     "Answer patient questions and provide information as requested to deliver patient-focused service and create a positive impression of the organization.",
-     "Direct calls to other departments as needed to ensure patients receive appropriate assistance.",
-     "Meet and exceed established call volume standards while maintaining professionalism, accuracy, and service quality."
-    ],
-    "wants": [
-     "Recognize when calls require escalation to a physician, practice manager, or triage nurse.",
-     "Adhere to all HIPAA requirements and Sequence Health policies and procedures.",
-     "Handle a high volume of telephone calls, with a minimum of six hours of phone-based work per shift.",
-     "Develop familiarity with healthcare terminology, scheduling workflows, EMR systems, and patient support processes.",
-     "Approximately 12\u201318 months of experience in customer service, call center operations, appointment scheduling, or healthcare support."
-    ],
-    "nice": [],
     "years": null,
     "degree": false
    }
@@ -10477,23 +10453,120 @@
    }
   },
   {
-   "id": "him:guidewell/jobs/claims-examiner-i-2418463159",
-   "title": "Claims Examiner I",
-   "company": "GuideWell",
-   "companySlug": "guidewell",
+   "id": "him:navitus-health-solutions/jobs/specialist-claims-operations-archimedes",
+   "title": "Specialist, Claims Operations - Archimedes",
+   "company": "Navitus Health Solutions",
+   "companySlug": "navitus-health-solutions",
    "location": "Remote (US)",
    "remote": "Remote",
    "pay": "",
    "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "2027-02-05",
-   "applyUrl": "https://himalayas.app/companies/guidewell/jobs/claims-examiner-i-2418463159?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/guidewell/jobs/claims-examiner-i-2418463159",
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/navitus-health-solutions/jobs/specialist-claims-operations-archimedes?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/navitus-health-solutions/jobs/specialist-claims-operations-archimedes",
    "source": "Himalayas",
    "career": "office",
-   "summary": "Get To Know Us! WebTPA, a GuideWell Company, is a healthcare third-party administrator with over 30+ years of experience building unique benefit solutions and managing customized health plans.",
+   "summary": "Company ArchimedesAbout Us Archimedes - Transforming the Specialty Drug Benefit - Archimedes is the industry leader in specialty drug management solutions.",
+   "skills": [
+    "Jira",
+    "SQL",
+    "NIST",
+    "Ticketing",
+    "Customer service",
+    "Data entry"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Process and manage assigned copay assistance, claims operations, electronic service delivery, and related Jira tickets from intake through resolution, including documenting researc",
+     "Resolve pharmacy-related requests within established service-level agreements, including validating request details, identifying processing or data issues, communicating status, an",
+     "Perform accurate data entry, file review, reconciliation, and other recurring claims operations activities in accordance with documented controls and quality standards.",
+     "Create and maintain clear procedural documentation, job aids, ticket notes, and knowledge articles that describe operational processes, escalation paths, and approved resolution st"
+    ],
+    "wants": [
+     "Identify whether an issue can be resolved through an established operational procedure or requires benefit configuration, product configuration, code changes, vendor intervention,",
+     "Support client readiness and operational change activities by completing assigned testing, reviewing operational impacts, updating procedures, and confirming required documentation",
+     "Communicate clearly with internal partners regarding ticket status, required information, resolution steps, and escalations while maintaining appropriate ownership through closure.",
+     "Ability to follow documented procedures, manage multiple work items, meet service-level expectations, and escalate exceptions appropriately required.",
+     "The ability to consistently interact cooperatively and respectfully with other employees."
+    ],
+    "nice": [
+     "High school diploma or GED required. Associate\u2019s degree in business, healthcare administration, information systems, or a related field preferred.",
+     "1+ year of experience in claims processing, healthcare operations, pharmacy benefit management, customer service operations, or a related transaction-processing environment preferr",
+     "Experience researching and resolving work items through a ticketing or case management system preferred."
+    ],
+    "years": 1,
+    "degree": true
+   }
+  },
+  {
+   "id": "him:ethic-tech/jobs/plant-maintenance-gfebs-data-entry-clerk",
+   "title": "Plant Maintenance GFEBS Data Entry Clerk",
+   "company": "Ethic Tech",
+   "companySlug": "ethic-tech",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/ethic-tech/jobs/plant-maintenance-gfebs-data-entry-clerk?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ethic-tech/jobs/plant-maintenance-gfebs-data-entry-clerk",
+   "source": "Himalayas",
+   "career": "office",
+   "summary": "Position Summary Ethic Tech, LLC is seeking a detail-oriented General Fund Enterprise Business System (GFEBS) Plant Maintenance Data Entry Clerk to join our team.",
    "skills": [
     "AWS",
+    "Office 365",
+    "Inventory",
+    "Data entry",
+    "Microsoft Office",
+    "Excel"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "In this role, you will be responsible for the accurate input, tracking, and management of facility and equipment maintenance records utilizing the U.S.",
+     "You will work closely with maintenance technicians, maintenance supervisors, logistics personnel, and project managers to ensure all work orders, preventative maintenance schedules",
+     "Additionally, support includes providing resolutions to the Public Works in the areas of PP&amp;E functionality which includes Installed Building Equipment Accountability, Plant Ma"
+    ],
+    "wants": [
+     "High School Diploma or equivalent is required.",
+     "Candidate must have at least 3-5 years of relevant execution experience.",
+     "Outstanding verbal and written communication skills, with the ability to clearly communicate with all levels of an organization to include senior military and government civilian p",
+     "Excellent organizational and time management skills, including ability to prioritize work and meet deadlines.",
+     "Strong analytical skills with the ability to collect, organize, analyze, and disseminate significant amounts of information with attention to detail and accuracy."
+    ],
+    "nice": [
+     "Knowledge of Excel reporting; Power BI and Power Query reporting desired",
+     "Current NACI or Secret Clearance is a plus."
+    ],
+    "years": 3,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:healthmark-group/jobs/data-entry-audit-intake-specialist",
+   "title": "Data Entry-Audit Intake Specialist",
+   "company": "HealthMark Group",
+   "companySlug": "healthmark-group",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$15-$16/yr",
+   "hourly": 15.0,
+   "posted": "2026-12-08",
+   "expires": "2027-02-06",
+   "applyUrl": "https://himalayas.app/companies/healthmark-group/jobs/data-entry-audit-intake-specialist?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/healthmark-group/jobs/data-entry-audit-intake-specialist",
+   "source": "Himalayas",
+   "career": "office",
+   "summary": "HealthMark Group is a leading provider of health IT solutions for healthcare providers across the country.",
+   "skills": [
     "NIST",
     "Data entry",
     "Excel"
@@ -10503,22 +10576,20 @@
    "flagInfo": [],
    "about": {
     "does": [
-     "Day-to-day processing of claims for accounts: Responsible for processing of claims (medical, dental, vision, and mental health claims)",
-     "Investigation and overpayment administration: Facilitate claims investigation, negotiate settlements, interpret medical records, respond to Department of Insurance complaints, and",
-     "Other responsibilities include resolving claims appeals, researching benefits, verifying correct plan loading.",
-     "As a Claim Examiner, you will handle processing and adjudication for healthcare claims."
+     "Preparing and sorting documents for data entry.",
+     "Resolving discrepancies in information and obtaining further information for incomplete documents.",
+     "Our Data Entry-Audit Intake Specialist role involves entering data from various sources into the company computer system for processing and management.",
+     "Entry level job duties include but are not limited to: ."
     ],
     "wants": [
-     "2+ years related work experience.",
-     "High school diploma or GED",
-     "Knowledge of CPT and ICD-9 coding required.",
-     "Knowledge of COBRA, HIPAA, pre-existing conditions, and coordination of benefits required.",
-     "Must possess proven judgment, decision-making skills and the ability to analyze."
+     "Computer literacy and familiarity with various computer programs such as MS Office (formal computer training may be advantageous in progressing in this career)",
+     "A candidate working as a Data Entry-Audit Intake Specialist must be able to efficiently manage a large amount of information that is often sensitive or confidential.",
+     "Note: This job description is intended to provide a general overview of the position and does not encompass all job-related responsibilities and requirements.",
+     "This role does or may require regular access to Protected Health Information (PHI) and/or confidential client data.",
+     "The incumbent must demonstrate a strong understanding of confidentiality requirements, adhere to all HIPAA regulations and organizational privacy and security policies, and report"
     ],
-    "nice": [
-     "Some college courses in related fields are a plus."
-    ],
-    "years": 2,
+    "nice": [],
+    "years": null,
     "degree": false
    }
   },
@@ -10565,52 +10636,6 @@
     ],
     "years": null,
     "degree": true
-   }
-  },
-  {
-   "id": "him:web-tpa-inc/jobs/claims-examiner-i-7463446170",
-   "title": "Claims Examiner I",
-   "company": "WEB-TPA, Inc.",
-   "companySlug": "web-tpa-inc",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "2027-02-04",
-   "applyUrl": "https://himalayas.app/companies/web-tpa-inc/jobs/claims-examiner-i-7463446170?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/web-tpa-inc/jobs/claims-examiner-i-7463446170",
-   "source": "Himalayas",
-   "career": "office",
-   "summary": "Get To Know Us! WebTPA, a GuideWell Company, is a healthcare third-party administrator with over 30+ years of experience building unique benefit solutions and managing customized health plans.",
-   "skills": [
-    "AWS",
-    "NIST",
-    "Data entry",
-    "Excel"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Day-to-day processing of claims for accounts: Responsible for processing of claims (medical, dental, vision, and mental health claims)",
-     "Investigation and overpayment administration: Facilitate claims investigation, negotiate settlements, interpret medical records, respond to Department of Insurance complaints, and",
-     "Other responsibilities include resolving claims appeals, researching benefits, verifying correct plan loading.",
-     "As a Claim Examiner, you will handle processing and adjudication for healthcare claims."
-    ],
-    "wants": [
-     "2+ years related work experience.",
-     "High school diploma or GED",
-     "Knowledge of CPT and ICD-9 coding required.",
-     "Knowledge of COBRA, HIPAA, pre-existing conditions, and coordination of benefits required.",
-     "Must possess proven judgment, decision-making skills and the ability to analyze."
-    ],
-    "nice": [
-     "Some college courses in related fields are a plus."
-    ],
-    "years": 2,
-    "degree": false
    }
   },
   {
@@ -10840,89 +10865,6 @@
    }
   },
   {
-   "id": "him:jerseystem/jobs/stem901-jerseystem-member-remote-virtual-role",
-   "title": "STEM901: JerseySTEM Member - Remote/Virtual Role",
-   "company": "JerseySTEM",
-   "companySlug": "jerseystem",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-06",
-   "expires": "2027-02-04",
-   "applyUrl": "https://himalayas.app/companies/jerseystem/jobs/stem901-jerseystem-member-remote-virtual-role?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/jerseystem/jobs/stem901-jerseystem-member-remote-virtual-role",
-   "source": "Himalayas",
-   "career": "office",
-   "summary": "About JerseySTEM All JerseySTEM roles are pro-bono (unpaid) positions.",
-   "skills": [
-    "NIST",
-    "Data entry"
-   ],
-   "flags": [],
-   "type": "Volunteer",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Assist in organizing and participating in outreach events to promote STEM education",
-     "Provide administrative support, such as data entry and documentation.",
-     "Assist in program planning and execution, including logistics and coordination."
-    ],
-    "wants": [
-     "Ability to work collaboratively as part of a team, as an individual contributor or as a team lead.",
-     "Members contribute their professional skills and leverage their networks in service of the organization\u2019s gender-equity agenda.Membership is a minimum six-month commitment of appro"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:first-call/jobs/customer-service-representative",
-   "title": "Customer Service Representative",
-   "company": "First Call",
-   "companySlug": "first-call",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$15/yr",
-   "hourly": 15.0,
-   "posted": "2026-12-05",
-   "expires": "2027-02-03",
-   "applyUrl": "https://himalayas.app/companies/first-call/jobs/customer-service-representative?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/first-call/jobs/customer-service-representative",
-   "source": "Himalayas",
-   "career": "office",
-   "summary": "Company Overview: First Call Claims Solutions, a QRM Company Quality Resource Management, LLC (QRM), doing business as First Call Claims Solutions, is a trusted inbound call center with over 25 years of experience serving more than 1,000 companies nationwide.",
-   "skills": [
-    "VPN",
-    "Customer service",
-    "Data entry",
-    "Microsoft Office",
-    "Excel"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Collect and document all claim details accurately",
-     "Identify and resolve customer issues according to client-specific instructions",
-     "Adhere to break and lunch schedules to maintain productivity and coverage",
-     "Medical, FSA, Dependent Care &amp; Employee Assistance Program (EAP): Eligible on the 1st day of the month following hire"
-    ],
-    "wants": [
-     "Location Requirement: Must reside in an approved state: AL, AR, FL, GA, ID, IA, KS, KY, LA, MS, NE, NC, OK, SC, SD, TN, TX, UT, VA, WI",
-     "Speed test required upon hire (www.speedtest.net)",
-     "Logins must occur within the U.S.",
-     "Strong ability to read and interpret documents such as police and accident reports",
-     "Clear, professional telephone presence with the ability to provide constructive feedback both verbally and in writing"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
    "id": "rem:2091168",
    "title": "US Remote Patient Care Advocate (Customer Service)",
    "company": "VXI Global Solutions",
@@ -10963,6 +10905,47 @@
      "Experience in healthcare, insurance or customer service required (experience with prescription assistance programs is a plus)"
     ],
     "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:168078",
+   "title": "Medical Assistant (\u201cCare Counselor\u201d)",
+   "company": "Flagler Health",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$20/yr",
+   "hourly": 20.0,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/168078-medical-assistant-care-counselor",
+   "sourceUrl": "https://jobicy.com/jobs/168078-medical-assistant-care-counselor",
+   "source": "Jobicy",
+   "career": "care",
+   "summary": "Flagler Health is building the clinical operating system for modern musculoskeletal care. We partner with MSK provider groups and specialty clinics to help them grow, operate more efficiently, and deliver better longitudinal care across patient acquisition, clinical workflows, an",
+   "type": "Contract",
+   "skills": [
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "\u25cf Facilitate the enrollment of patients into our RTM (Remote Therapeutic Monitoring) using Flagler\u2019s portal.",
+     "\u25cf Make daily calls and text messages to patients to document patient health status and keep them engaged.",
+     "\u25cf Assist in the collection and documentation of patient health information, including histories, health status and new symptoms.",
+     "\u25cf Maintain strict confidentiality in handling patient information, adhering to HIPAA regulations and company policies."
+    ],
+    "wants": [
+     "\u25cf Certification as a Medical Assistant (CMA (AAMA) Exam) - nationally certified.",
+     "\u25cf 2+ years of experience working as an MA in office or remote \u25cf Proficiency with technology such as Zoom, Slack, and online enrollment platforms.",
+     "\u25cf Strong organizational skills and the ability to manage multiple tasks efficiently.",
+     "\u25cf Ability to work independently in a remote setting, showing initiative and self-motivation.",
+     "\u25cf Familiarity with HIPAA regulations and a commitment to maintaining patient privacy."
+    ],
+    "nice": [],
+    "years": 2,
     "degree": false
    }
   },
@@ -11275,37 +11258,6 @@
    }
   },
   {
-   "id": "him:spieldenner-financial-group/jobs/entry-level-sales-wfh-9198129115",
-   "title": "Entry Level Sales | WFH",
-   "company": "Spieldenner Financial Group",
-   "companySlug": "spieldenner-financial-group",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-02",
-   "expires": "2027-01-31",
-   "applyUrl": "https://himalayas.app/companies/spieldenner-financial-group/jobs/entry-level-sales-wfh-9198129115?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/spieldenner-financial-group/jobs/entry-level-sales-wfh-9198129115",
-   "source": "Himalayas",
-   "career": "other",
-   "summary": "Spieldenner Financial Group is hiring motivated individuals to help families protect their income through mortgage protection coverage.",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "Comfortable working independently",
-     "Your level of success will depend on factors including your effort, ability to follow training and systems, engagement with leads, and client needs in your area."
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
    "id": "him:rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer",
    "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
    "company": "Rise Data Labs",
@@ -11533,6 +11485,47 @@
     "nice": [
      "Our financial consultants are paid in various ways, depending on the licenses obtained (Residuals, renewals, commissions, Assets Under Management (AUM), monthly - quarterly bonuses"
     ],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:inv/jobs/entry-level-specialist-us-ai-trainer",
+   "title": "Entry Level Specialist (US) - AI Trainer",
+   "company": "Invisible Technologies",
+   "companySlug": "inv",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$20/yr",
+   "hourly": 20.0,
+   "posted": "2026-11-29",
+   "expires": "2027-01-28",
+   "applyUrl": "https://himalayas.app/companies/inv/jobs/entry-level-specialist-us-ai-trainer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/inv/jobs/entry-level-specialist-us-ai-trainer",
+   "source": "Himalayas",
+   "career": "other",
+   "summary": "AI Generalist (No Experience Required) We are offering a project-based opportunity for independent contributors who are curious about artificial intelligence and excited to learn how advanced AI models are built, evaluated, and improved.",
+   "skills": [],
+   "flags": [],
+   "type": "Contractor",
+   "flagInfo": [
+    {
+     "label": "Contractor (1099), not employee",
+     "why": "No taxes are taken out, so you owe them yourself (set aside about 25-30%). Usually no benefits or overtime.",
+     "level": "check"
+    }
+   ],
+   "about": {
+    "does": [
+     "In this project, you will interact directly with AI systems, review model outputs, follow clear task guidelines, and contribute to the creation of high-quality training data.",
+     "All tasks are well-defined, and you will receive task guidance and examples to help you succeed."
+    ],
+    "wants": [
+     "You should be comfortable working independently, paying close attention to detail, and communicating clearly about what you observe.",
+     "Contractors who require visa sponsorship are not eligible to be engaged in projects with Meridial Marketplace.",
+     "Project Title: AI Generalist (No Experience Required) Contract Type: Freelance / Contract ."
+    ],
+    "nice": [],
     "years": null,
     "degree": false
    }
@@ -11834,585 +11827,35 @@
    }
   },
   {
-   "id": "jcy:167961",
-   "title": "Field Flex Agent - 1099 Independent Contractor",
-   "company": "Mainstay Labs Inc.",
+   "id": "jcy:168098",
+   "title": "Freight Agent | Remote | Entrepreneurial Opportunity!",
+   "company": "Distro",
    "companySlug": "",
    "location": "Remote (USA)",
    "remote": "Remote",
    "pay": "",
    "hourly": null,
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/167961-field-flex-agent-1099-independent-contractor",
-   "sourceUrl": "https://jobicy.com/jobs/167961-field-flex-agent-1099-independent-contractor",
+   "applyUrl": "https://jobicy.com/jobs/168098-freight-agent-remote-entrepreneurial-opportunity",
+   "sourceUrl": "https://jobicy.com/jobs/168098-freight-agent-remote-entrepreneurial-opportunity",
    "source": "Jobicy",
    "career": "other",
-   "summary": "About Mainstay Mainstay is the leading market intelligence platform purpose built for buying, managing, and selling homes in the single family rental industry. As an AI native company, we turn complex data into clarity that helps the industry move forward with confidence. Founded",
-   "type": "Contract",
+   "summary": "Ready to grow your book of business with the support of a nationwide logistics platform? We're partnering with a rapidly growing logistics organization seeking experienced Freight Agents who want the flexibility to run their business their way while leveraging strong operational ",
+   "type": "Full-Time",
    "skills": [
-    "AWS",
-    "Salesforce",
-    "macOS",
-    "NIST",
     "Sales"
    ],
    "flags": [],
    "flagInfo": [
     {
-     "label": "Contractor (1099), not employee",
-     "why": "No taxes are taken out, so you owe them yourself (set aside about 25-30%). Usually no benefits or overtime.",
+     "label": "'Unlimited earning potential'",
+     "why": "Usually means commission or MLM-style pay. Ask what a normal new hire actually earns.",
      "level": "check"
     }
    ],
    "about": {
-    "does": [
-     "Reliable transportation (for property-related tasks such as Home Check-Ins and Lockbox Installs)",
-     "Access to a smartphone and computer for task completion, documentation, and communication",
-     "As a contractor, you will complete specific field tasks on behalf of Mainstay customers, earning compensation based on the work performed.",
-     "Mainstay\u2019s Field Flex Agent Program allows you to leverage your expertise in real estate while maintaining full independence, choosing the tasks that best fit your schedule."
-    ],
-    "wants": [
-     "Are licensed real estate agents \u2013 You must hold an active real estate license in the state you are doing tasks in.",
-     "Ability to complete assigned field tasks on time and with attention to detail",
-     "Strong organizational skills and ability to handle multiple listings, and diligent documentation.",
-     "Strong technical skills: Salesforce or a similar CRM, G-Suite, Slack, MacOS, and the ability to work in multiple systems simultaneously",
-     "You must live in proximity to one of the following metro areas: ."
-    ],
-    "nice": [
-     "Experience in real estate transactions (traditional sales, iBuying, or transaction coordination preferred)"
-    ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:167960",
-   "title": "Cloud Database Administrator",
-   "company": "Quest Analytics",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/167960-cloud-database-administrator",
-   "sourceUrl": "https://jobicy.com/jobs/167960-cloud-database-administrator",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "For more than 20 years, Quest Analytics has been healthcare\u2019s trusted enterprise-level provider network management solution, helping payers, regulators, and health systems create compliant and compelling provider networks that improve access to quality healthcare for more than 30",
-   "type": "Full-Time",
-   "skills": [
-    "Azure",
-    "PowerShell",
-    "Python",
-    "SQL",
-    "Bash",
-    "NIST",
-    "Incident response"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Manage Snowflake virtual warehouses, resource monitors, role-based access, performance tuning, and cost.",
-     "Troubleshoot production incidents, lead root cause analysis, and put preventive measures in place.",
-     "Build monitoring, alerting, and automation that raise availability and reduce manual administration.",
-     "Set and maintain security standards, access controls, and governance practices across our cloud data platforms."
-    ],
-    "wants": [
-     "Bachelor\u2019s degree in Computer Science, Information Systems, Engineering, or a related field, or equivalent work experience.",
-     "7+ years of database administration experience, including 3+ years administering cloud data platforms in production.",
-     "Experience with database security, access management, and data governance.",
-     "Proficiency with Python, PowerShell, or Bash.",
-     "Experience with Azure DevOps, GitHub, or similar tools."
-    ],
-    "nice": [
-     "Expertise administering Databricks, preferably Azure Databricks, including cluster policies, SQL warehouses, Unity Catalog, and Delta Lake.",
-     "Experience with Infrastructure as Code, preferably Terraform."
-    ],
-    "years": 3,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:167918",
-   "title": "Summer 2027: Marketing Intern",
-   "company": "Amplify",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$25/yr",
-   "hourly": 25.0,
-   "posted": "2026-12-07",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/167918-summer-2027-marketing-intern",
-   "sourceUrl": "https://jobicy.com/jobs/167918-summer-2027-marketing-intern",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "About Amplify Amplify helps teachers bring delight and rigor to students every day. We have become a leader in K\u201312 literacy, biliteracy, math, and science by building inspiring teaching and learning experiences based on research. The Amplify Classroom platform combines curriculu",
-   "type": "Internship",
-   "skills": [
-    "AWS",
-    "Excel",
-    "Sales"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Assist with the creation and management of marketing content including blog posts, email campaigns, social media content, case studies, product one-pagers, landing pages, and event"
-    ],
-    "wants": [
-     "Participate in marketing team meetings, product demonstrations, and cross-functional planning sessions to build knowledge of Amplify's brand, competitive landscape, and go-to-marke",
-     "Education: Current enrollment in an undergraduate degree program, returning to school in Fall 2027",
-     "Ability to synthesize information, identify themes, and communicate insights clearly",
-     "Knowledge of and interest in the K\u201312 education technology field",
-     "Working knowledge of marketing automation and email platforms such as HubSpot, Marketo, Pardot, or Mailchimp for campaign execution, audience segmentation, and performance reportin"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:167913",
-   "title": "Summer 2027: IT Services Intern",
-   "company": "Amplify",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$30/yr",
-   "hourly": 30.0,
-   "posted": "2026-12-07",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/167913-summer-2027-it-services-intern",
-   "sourceUrl": "https://jobicy.com/jobs/167913-summer-2027-it-services-intern",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "About Amplify Amplify helps teachers bring delight and rigor to students every day. We have become a leader in K\u201312 literacy, biliteracy, math, and science by building inspiring teaching and learning experiences based on research. The Amplify Classroom platform combines curriculu",
-   "type": "Internship",
-   "skills": [
-    "Active Directory",
-    "AWS",
-    "Google Workspace",
-    "Microsoft 365",
-    "ServiceNow",
-    "Zendesk",
-    "Jira",
-    "macOS",
-    "Linux",
-    "NIST",
-    "Inventory",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Support the day-to-day operations of IT service delivery, including help desk ticket management, troubleshooting, and resolution across hardware, software, and network issues",
-     "Partner with cross-functional teams to assist with device provisioning, software deployment, user account management, and onboarding/offboarding workflows",
-     "Contribute to IT documentation, knowledge base articles, standard operating procedures, and internal service guides",
-     "Amplify is seeking a resourceful and technically minded IT Services Intern to join our team this summer and help us maintain, optimize, and support the technology infrastructure th"
-    ],
-    "wants": [
-     "Education: Current enrollment in an undergraduate degree program, returning to school in Fall 2027",
-     "Ability to synthesize information, identify themes, and communicate insights clearly",
-     "Knowledge of and interest in the K\u201312 education technology field",
-     "Working knowledge of IT service management (ITSM) platforms such as ServiceNow, Jira Service Management, or Zendesk",
-     "Background in IT support, help desk operations, or technical troubleshooting through coursework, personal projects, or prior experience"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:167882",
-   "title": "Threat Intelligence Analyst, All Source",
-   "company": "TRM Labs",
-   "companySlug": "",
-   "location": "Remote (UK,  USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/167882-threat-intelligence-analyst-all-source",
-   "sourceUrl": "https://jobicy.com/jobs/167882-threat-intelligence-analyst-all-source",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. L",
-   "type": "Full-Time",
-   "skills": [
-    "AWS",
-    "Python",
-    "SQL"
-   ],
-   "flags": [
-    "Crypto payments mentioned"
-   ],
-   "flagInfo": [
-    {
-     "label": "Crypto payments mentioned",
-     "why": "Being paid in, or asked to move, crypto is a common scam and money-laundering setup for entry-level 'jobs'.",
-     "level": "red"
-    }
-   ],
-   "about": {
-    "does": [
-     "Enrich every lead. Take a wallet, a handle, a company or a name and build out the identity, accounts, infrastructure, associates and locations behind it: lead \u2192 identifiers \u2192 accou",
-     "Resolve who is who. Decide whether two accounts, names or companies are the same actor, say how sure you are, and what would change your mind.",
-     "Build defensible outputs. Every lead, assessment and answer you produce should hold up when tested by government and law enforcement partners.",
-     "Build the request function. Set up how requests come in, get triaged, answered, quality-checked and tracked, and make sure answers go out fast, consistent and with confidence state"
-    ],
-    "wants": [
-     "You are an operator. 3 to 5+ years as an all-source or open-source analyst or investigator in government, law enforcement, corporate intelligence, platform trust and safety, or thr",
-     "Relentless curiosity and AI fluency (required). You bring a bias for building and improving how you work using every method available, AI included. You use AI in your own work ever",
-     "Spanish, or a degree of fluency in it, is a genuine benefit for working sources, though not essential. Mandarin, Portuguese or Russian also help.",
-     "Operating with a high degree of ambiguity",
-     "Before applying, review the job description carefully and highlight the experience and impact that best demonstrate the required qualifications."
-    ],
-    "nice": [
-     "Genuine interest in the mission. Some exposure to organised crime, counter-terrorism or other serious harm work is a plus. We will teach you the ecosystem specifics. We are looking",
-     "Fully remote, US or UK based, with a preference for US East Coast. Expect occasional travel."
-    ],
-    "years": 5,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:167860",
-   "title": "Consulting Engineer",
-   "company": "Neo4j",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/167860-consulting-engineer",
-   "sourceUrl": "https://jobicy.com/jobs/167860-consulting-engineer",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "About Neo4j: Neo4j is the graph intelligence platform that transforms data into knowledge to power the next generation of intelligent applications and AI systems. It includes enterprise-ready knowledge graphs for accurate, explainable, and governed AI; the most comprehensive, tru",
-   "type": "Full-Time",
-   "skills": [
-    "Azure",
-    "Linux",
-    "Python",
-    "SQL",
-    "JavaScript",
-    "Excel",
-    "Sales"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Job Title: Consulting Engineer Role Overview: As a Consulting Engineer at Neo4j, you will work closely with enterprise customers to implement graph-powered solutions, contributing",
-     "Partnering with customer engineering teams and Neo4j Principal/Senior Consulting Engineers, you will design graph data models, and help deliver successful Neo4j implementations fro",
-     "You will act as a trusted technical advisor during consulting engagements, working hands-on with Neo4j technology while helping customers adopt best practices for graph data modeli",
-     "You will also help customers solve complex data and analytics challenges by applying graph technology to deliver practical, production-ready solutions."
-    ],
-    "wants": [
-     "Architect and build solutions that meet both functional and non-functional requirements using Neo4j",
-     "Develop solution architectures that address the technical requirements of customer projects",
-     "Travel may be required depending on customer engagement needs",
-     "3+ years of experience designing and developing enterprise-class applications, with a focus on data-driven or analytics-focused systems",
-     "Strong experience in data modelling and designing data structures for complex applications, with familiarity across relational, NoSQL, or graph databases"
-    ],
-    "nice": [
-     "Bachelor's degree in Computer Science, Information Technology, or a related field (Master's degree is a plus)."
-    ],
-    "years": 2,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:167829",
-   "title": "Marketing CRM Ops Technical Specialist",
-   "company": "Zip Co Limited",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$70,000-$80,000/yr",
-   "hourly": 33.65,
-   "posted": "2026-12-07",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/167829-marketing-crm-ops-technical-specialist",
-   "sourceUrl": "https://jobicy.com/jobs/167829-marketing-crm-ops-technical-specialist",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Customer-focused marketers who are energized by experimentation, continuous improvement, and data-driven decision making thrive at Zip. Our CRM Operations team works collaboratively across Marketing, Product, Data, and CRM to deliver personalized customer experiences at scale whi",
-   "type": "Full-Time",
-   "skills": [
-    "Salesforce",
-    "Sales"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Execute assigned campaign operations from audience segmentation, setup, QA, deployment, monitoring, through reporting",
-     "Partner cross-functionally with Marketing, Product, Data, and CRM stakeholders to translate approved campaign goals into documented execution steps, timelines, audience criteria, a",
-     "Monitor campaign performance through A/B testing, personalization strategies, device optimization, and engagement analysis and recommend next-step improvements for review",
-     "Support CRM operational processes including journey management, business rules, campaign troubleshooting, and workflow documentation"
-    ],
-    "wants": [
-     "2+ years of experience in CRM, lifecycle marketing, digital campaign operations, or marketing automation roles",
-     "Familiarity with customer segmentation, targeting strategies, audience management, and lifecycle marketing principles",
-     "High attention to detail with the ability to manage multiple campaigns, timelines, and priorities in a fast-paced environment",
-     "Ability to collaborate effectively across technical and non-technical stakeholder groups to drive campaign execution and operational success"
-    ],
-    "nice": [
-     "Bachelor\u2019s degree or equivalent practical experience in Marketing, Communications, Business, Analytics, or a related field preferred",
-     "Subject to those same considerations, the total compensation package for this position may also include other elements, including a bonus and/or commission awards, in addition to a"
-    ],
-    "years": 2,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:167816",
-   "title": "Growth Associate (Intern)",
-   "company": "Melotech",
-   "companySlug": "",
-   "location": "Remote (Germany,  UK,  USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/167816-growth-associate-intern",
-   "sourceUrl": "https://jobicy.com/jobs/167816-growth-associate-intern",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Who we are Melotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide. Founded by entrepreneur and investor Soheil Mirpour, Melotech ",
-   "type": "Internship",
-   "skills": [
-    "Python",
-    "SQL"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Measurement: knowing which number answers which question, for example what saves and shares tell you that views do not, and what each view really costs",
-     "Once you begin our process, you can progress from start to offer within a week, depending on how quickly you can move through each stage: Note: As we are still in stealth, you will",
-     "By the end of the Founder interview, you will have a full grasp of our business and the details of your role."
-    ],
-    "wants": [
-     "Academics: pursuing or recently graduated with a degree at a top-tier university, with an outstanding academic record: grades, scholarships or awards to show for it"
-    ],
-    "nice": [
-     "Analytical: you are comfortable with numbers and spreadsheets; SQL, Python or AI tools are a plus"
-    ],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:167792",
-   "title": "Backend Engineer",
-   "company": "Melotech",
-   "companySlug": "",
-   "location": "Remote (Germany,  UK,  USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/167792-backend-engineer-5",
-   "sourceUrl": "https://jobicy.com/jobs/167792-backend-engineer-5",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Who we are Melotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide. Founded by entrepreneur and investor Soheil Mirpour, Melotech ",
-   "type": "Full-Time",
-   "skills": [
-    "Python",
-    "JavaScript"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Monitoring and reliability: building the monitoring and alerting (Datadog or similar) that keeps our services and integrations healthy, and the checks on freshness, volume, schema",
-     "Simplification: consolidating what grew fast into one documented system, and removing what is no longer needed",
-     "External data: you have kept third party data integrations reliable in production, and you know how to handle rate limits, retries and changes without notice",
-     "Data reliability and monitoring: your systems report their own problems through freshness, volume, schema and value checks, and you use Datadog or an equivalent to keep services an"
-    ],
-    "wants": [
-     "Experience: 3 to 10 years of hands-on engineering, most of it in small or fast-growing companies where you owned production systems yourself rather than handing them to a platform"
-    ],
-    "nice": [
-     "Infrastructure and security: you are comfortable with Docker, Terraform, CI/CD and cloud, and ideally you have run an access review and set up role-based access and secrets managem"
-    ],
-    "years": 10,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:159380",
-   "title": "OrioleDB Deployment Engineer",
-   "company": "Supabase",
-   "companySlug": "",
-   "location": "Remote (Anywhere)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/159380-orioledb-deployment-engineer",
-   "sourceUrl": "https://jobicy.com/jobs/159380-orioledb-deployment-engineer",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
-   "type": "Full-Time",
-   "skills": [
-    "AWS",
-    "macOS",
-    "Linux",
-    "SQL",
-    "JavaScript"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Resolve production issues by proactively identifying and fixing problems in customer deployments.",
-     "Maintain best practices and tests to ensure enhanced stability and decreased deployment risks.",
-     "Are willing to mentor , taking on responsibility for teaching the engineering team to use and contribute to our Nix-based work.",
-     ". Use this budget to set up your ideal work environment\u2014laptop, monitor, headphones, or whatever helps you do your best work."
-    ],
-    "wants": [
-     "Have 3+ years of experience with PostgreSQL and its ecosystem, including extensions and performance optimization.",
-     "Are an Infrastructure Expert with proven experience in management, tooling, and optimization.",
-     "Are proficient in the Nix package management system (including flakes) alongside Ansible, Packer, Docker, QEMU/KVM, AWS, and Kubernetes.",
-     "Are comfortable with polyglot environments , including builds for C/C++, Go, JavaScript, and Rust-based projects.",
-     "Have experience in async or globally distributed teams and value independent, proactive problem-solving."
-    ],
-    "nice": [],
-    "years": 3,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:159366",
-   "title": "Platform Engineer, Edge & Networking",
-   "company": "Supabase",
-   "companySlug": "",
-   "location": "Remote (Anywhere)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking",
-   "sourceUrl": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking a p",
-   "type": "Full-Time",
-   "skills": [
-    "Azure",
-    "AWS",
-    "Incident response",
-    "TCP/IP",
-    "DNS"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Help build and maintain the Supabase Cloud offering;",
-     "Resolve escalated support issues, while also identifying and resolving systemic issues across the platform.",
-     "Strong debugging and troubleshooting skills across distributed systems;",
-     ". Use this budget to set up your ideal work environment\u2014laptop, monitor, headphones, or whatever helps you do your best work."
-    ],
-    "wants": [
-     "5+ years experience in SRE/DevOps/Cloud Infrastructure;",
-     "4+ years experience building and operating high-scale networking or edge infrastructure;",
-     "Strong experience with HTTP, TCP/IP, TLS certificate management, CDN internals, load balancing, and global routing;",
-     "Proficiency with traffic proxies / routers (e.g., Envoy, NGINX, HAProxy, Traefik, or building your own);",
-     "Knowledge of IPv6, BGP, Anycast, or advanced routing protocols;"
-    ],
-    "nice": [
-     "Experience with Infrastructure as Code tools (Pulumi preferred, Terraform/CDK etc also acceptable);"
-    ],
-    "years": 4,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:159370",
-   "title": "FinOps Engineer",
-   "company": "Supabase",
-   "companySlug": "",
-   "location": "Remote (Anywhere)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/159370-finops-engineer",
-   "sourceUrl": "https://jobicy.com/jobs/159370-finops-engineer",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Abo",
-   "type": "Full-Time",
-   "skills": [
-    "AWS",
-    "Python",
-    "Bash"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Build and maintain cost attribution: Tagging policies, cost allocation, and chargeback/showback so engineering teams can see and own their own spend. This is foundational work othe",
-     ". Use this budget to set up your ideal work environment\u2014laptop, monitor, headphones, or whatever helps you do your best work.",
-     "You'll work cross-functionally with Engineering, Finance, and Product to find and ship savings, build the tooling necessary to maximize efficiency of every dollar spent in the clou",
-     "You'll do the schlep work other teams don't have time for, digging into a bucket's access pattern, writing the Terraform or Lambda that ships the fix, working on a product feature"
-    ],
-    "wants": [
-     "Are comfortable with cost/billing tooling: AWS Cost Explorer, Cost &amp; Usage Reports, GCP Billing Reports, and BI/dashboarding (we use Hex).",
-     "Have experience with, or are comfortable picking up, Linear and Notion as the system of record for tracking and documenting FinOps work.",
-     "Have prior experience in a FinOps, cloud cost management, or cloud governance role."
-    ],
-    "nice": [
-     "Experience with a dedicated cloud cost management platform (e.g. CloudZero, Vantage, or similar) is a plus, not required."
-    ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:159369",
-   "title": "Submit your Interest!",
-   "company": "Garner Health",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-07",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/159369-submit-your-interest",
-   "sourceUrl": "https://jobicy.com/jobs/159369-submit-your-interest",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "What you\u2019ll be part of Garner is on a mission to transform the U.S. healthcare system \u2014 and we\u2019re the only proven player doing exactly that. We partner with employers to redesign how healthcare works: applying 550+ proprietary clinical metrics across 80+ specialties to a dataset ",
-   "type": "Full-Time",
-   "skills": [],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "If you need assistance or an accommodation due to a disability, you may contact us at talent@garnerhealth.com ."
-    ],
+    "does": [],
     "wants": [],
     "nice": [],
     "years": null,
@@ -12420,48 +11863,1147 @@
    }
   },
   {
-   "id": "jcy:159327",
-   "title": "Bilingual Customer Experience T3 Specialist (Spanish)",
-   "company": "Instacart",
+   "id": "jcy:168090",
+   "title": "Metro Field Engineer",
+   "company": "ChargePoint",
    "companySlug": "",
    "location": "Remote (USA)",
    "remote": "Remote",
-   "pay": "$17-$20/yr",
-   "hourly": 17.0,
-   "posted": "2026-12-07",
+   "pay": "$37-$50/yr",
+   "hourly": 37.0,
+   "posted": "2026-12-08",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/159327-bilingual-customer-experience-t3-specialist-spanish",
-   "sourceUrl": "https://jobicy.com/jobs/159327-bilingual-customer-experience-t3-specialist-spanish",
+   "applyUrl": "https://jobicy.com/jobs/168090-metro-field-engineer",
+   "sourceUrl": "https://jobicy.com/jobs/168090-metro-field-engineer",
    "source": "Jobicy",
    "career": "other",
-   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting compl",
+   "summary": "About Us With electric vehicles expected to be nearly 30% of new vehicle sales by 2025 and more than 50% by 2040, electric mobility is becoming a reality. ChargePoint (NYSE: CHPT) is at the center of this revolution, powering one of the world\u2019s leading EV charging networks and a ",
    "type": "Full-Time",
    "skills": [
+    "Zendesk",
     "Salesforce",
+    "NIST",
     "Customer service",
+    "Inventory",
+    "Microsoft Office",
     "Excel",
-    "Phone etiquette",
     "Sales"
    ],
    "flags": [],
    "flagInfo": [],
    "about": {
     "does": [
-     "From assisting with inquiries about Fresh Funds under our Instacart Health initiative to supporting Rx customers with prescription delivery and related questions, we provide empath",
-     "Whether resolving app issues or troubleshooting delivery concerns, our team is committed to advocating on behalf of our users and creating exceptional support experiences that cont"
+     "Field Operations &amp; Troubleshooting: Execute assigned Workorders involving advanced troubleshooting, root cause analysis, repair, and maintenance of EVSE hardware and firmware.",
+     "Systems Expertise: Develop and maintain fluency in ChargePoint's Network Operating System (NOS) and software tools. Serve as a knowledgeable resource for network, hardware, and sof",
+     "Administration &amp; Communication: Provide customers and stakeholders with regular and timely updates. Document all activities accurately using supplied CRM and assist in managing",
+     "Remote Support &amp; Diagnostics: When not actively in the field, assist with Engineering tickets (PQEs) and provide remote diagnostic support, technical assistance, and phone/chat"
     ],
     "wants": [
-     "1+ years of experience in customer service or call center support, with a proven ability to handle high-pressure scenarios.",
-     "Comfort and proficiency with technology, from navigating web-based support platforms to using and troubleshooting smartphone apps (iPhone/Android).",
-     "A proven ability to multitask, prioritize, and problem-solve in a fast-paced, constantly changing environment.",
-     "Experience in delivery-focused customer support, particularly within delivery apps",
-     "Familiarity with handling inbound customer service calls and/or working within HIPAA-compliant environments."
+     "Safety &amp; Compliance: Perform all tasks in full compliance with ChargePoint's safety standards, local/national codes, and customer site requirements",
+     "Physical Demands: Ability to lift up to 50 pounds, push, pull, reach above shoulder, stand, walk, twist, turn, stoop, bend, and squat.",
+     "Company Vehicle &amp; Charging: Operate a Company-provided vehicle. Storage and vehicle charging capability at or near the employee's residence is required. (ChargePoint will provi",
+     "Ability to successfully complete OSHA 10, NFPA 70E, CPR/AED/First Aid, Aerial Lift and other required certifications/training within 30 days of hire (Company provided).",
+     "1\u20133 years of hands-on experience with power/electrical systems, EVSE, power electronics, software, or controls."
     ],
     "nice": [
-     "Minimum Qualifications Preferred Qualifications Work Schedule: For Bilingual only: The working hours for this role are Monday - Friday 9:00 AM - 6:00 PM ET or Friday - Tuesday 9:00"
+     "High School Diploma or equivalent required; Associate degree or trade-school in mechanical, electrical, engineering, or a related discipline is preferred.",
+     "Electrical Journeyman license is highly preferred.",
+     "EVITP and SAE certifications are highly preferred."
     ],
-    "years": 1,
+    "years": 3,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:168085",
+   "title": "Freelance Question Reviewers (Anesthesia )",
+   "company": "AMBOSS",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/168085-freelance-question-reviewers-anesthesia",
+   "sourceUrl": "https://jobicy.com/jobs/168085-freelance-question-reviewers-anesthesia",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Hi! We are AMBOSS, and we are looking for a board-certified, US-trained, practicing anesthesiologist to support our specialty content expansion. This will involve consultancy during the discovery phase of a new specialty board exam Qbank, and during the rollout phase, supporting ",
+   "type": "Contract",
+   "skills": [],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Review LLM-generated draft questions (stem, answer choices, and explanations) for clinical accuracy, board-exam relevance, and item quality",
+     "Clinical education: Sharing your specialty knowledge to help non-specialists and an AI-assisted content pipeline understand the nuances of anesthesia practice",
+     "In this role, you will apply your clinical expertise to help us refine and validate market data, consult us on scope of practice, common pain points, and do hands-on work on the an"
+    ],
+    "wants": [
+     "Validate market research and consulting on e.g., practice patterns, study patterns, pain points, certification pathways.",
+     "Medical degree (MD/DO) with completed US anesthesiology residency training (ABA certification required) .",
+     "Current or recent clinical practice in anesthesiology in the US (within the last 2 years)",
+     "Familiarity with the ABA exam content outline, with the current exam style and format, and current US clinical guidelines/evidence-based practice",
+     "Ability to efficiently collaborate asynchronously with fast turnaround"
+    ],
+    "nice": [],
+    "years": 2,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:168084",
+   "title": "LPN / LVN - Remote Nurse (FT)",
+   "company": "Flagler Health",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$22-$24/yr",
+   "hourly": 22.0,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/168084-lpn-lvn-remote-nurse-ft",
+   "sourceUrl": "https://jobicy.com/jobs/168084-lpn-lvn-remote-nurse-ft",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Flagler Health is building the clinical operating system for modern musculoskeletal care. We partner with MSK provider groups and specialty clinics to help them grow, operate more efficiently, and deliver better longitudinal care across patient acquisition, clinical workflows, an",
+   "type": "Contract",
+   "skills": [
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "These services provide a personalized mobility for the patients outside the clinic and help to better document their health.",
+     "You will be conversing with the patients to ensure that they are improving every single day.",
+     "Responsibilities: \u25cf Facilitate patient enrollment into our RTM (Remote Therapeutic Monitoring) or Chronic Care Management (CCM) programs using Flagler\u2019s portal.",
+     "\u25cf Make daily calls and text messages to patients to document patient health status and keep them engaged."
+    ],
+    "wants": [
+     "Requirements: \u25cf Certification as an LPN \u25cf 3+ years of experience working in office or remote \u25cf Proficiency with technology such as Zoom, Slack, and online enrollment platforms.",
+     "\u25cf Strong organizational skills and the ability to manage multiple tasks efficiently.",
+     "\u25cf Ability to work independently in a remote setting, showing initiative and self-motivation.",
+     "\u25cf Familiarity with HIPAA regulations and a commitment to maintaining patient privacy."
+    ],
+    "nice": [
+     "Preferred Medical Specialty: \u25cf Neurology \u25cf Orthopedics \u25cf Physical &amp; Rehabilitation Medicine \u25cf Sports Medicine What We Offer: \u25cf A fully remote work environment, allowing for fle"
+    ],
+    "years": 3,
     "degree": false
+   }
+  },
+  {
+   "id": "jcy:168036",
+   "title": "Deployment Strategist - AppSec",
+   "company": "Harness",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/168036-deployment-strategist-appsec",
+   "sourceUrl": "https://jobicy.com/jobs/168036-deployment-strategist-appsec",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding and is valued at $5.5B, backed by leading investors including Goldman S",
+   "type": "Full-Time",
+   "skills": [
+    "Jira",
+    "Salesforce",
+    "Vulnerability management",
+    "Sales"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Harness brings AI and automation to this \u201couter loop,\u201d helping teams ship software faster while maintaining security and governance throughout the entire software delivery lifecycl",
+     "As a Deployment Strategist - Application Security, you will lead the post-sale journey for a portfolio of large enterprise customers, turning their investment in Harness shift-left",
+     "You will guide implementations, build adoption, and earn the trust of security and executive leaders along the way."
+    ],
+    "wants": [
+     "7+ years in Customer Success, Technical Account Management, Program Management, or Professional Services in a SaaS environment, including experience with security products or progr",
+     "Working knowledge of modern security practices, such as secure software development, CI/CD, runtime security and vulnerability management.",
+     "Familiarity with CRM, customer success, and project tools such as Salesforce, Gainsight, and Jira.",
+     "A degree in Computer Science, Engineering, or a related field, or equivalent experience.",
+     "A program management or security certification, such as PMP, CISSP, or CSSLP."
+    ],
+    "nice": [],
+    "years": 7,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:168028",
+   "title": "Prescription Experience Specialist",
+   "company": "Generator Health",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$23/yr",
+   "hourly": 23.0,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/168028-prescription-experience-specialist",
+   "sourceUrl": "https://jobicy.com/jobs/168028-prescription-experience-specialist",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "This is a remote full-time hourly role, 9am-5pm (Pacific Time)/12pm-8pm (Eastern), including Saturdays. We are currently able to employ team members who live in: Alabama, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, In",
+   "type": "Full-Time",
+   "skills": [
+    "NIST"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Proactively catch and resolve issues before they become delays, working directly with plans, pharmacies, and providers as needed",
+     "Maintain a high level of accuracy in every case; given the stakes involved, the expectation is 100% accuracy",
+     "Know how to de-escalate a tense conversation and leave someone feeling genuinely taken care of, not just \u201chandled\u201d",
+     "The Prescription Experience Specialist sits inside that mission on two fronts: you'll personally own a portfolio of newly onboarded provider practices and shepherd their very first"
+    ],
+    "wants": [
+     "Communicate with providers and patients across phone, email, and text, bringing expert-level knowledge of our systems so every interaction reflects a 5-star experience",
+     "Collaborate cross-functionally, coordinating with other teams whenever a patient or provider issue requires it",
+     "Have experience in a role that required analytical problem-solving, operational rigor, and real ownership of outcomes, not just completion of assigned tasks",
+     "Have client-facing experience and are as comfortable on the phone as you are on text or email, and would rather pick up the phone to resolve something than wait for it to resolve i",
+     "Bring some degree of medical or healthcare background (medical assistant, pre-med, healthcare support experience, or similar) \u2014 this provides a real head start on the prescription"
+    ],
+    "nice": [],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:168026",
+   "title": "Operations Engineer II",
+   "company": "AWeber",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/168026-operations-engineer-ii",
+   "sourceUrl": "https://jobicy.com/jobs/168026-operations-engineer-ii",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "We're currently hiring for remote team members in the following states: DC, DE, GA, MA, MD, NC, NH, NJ, OH, PA, SC, UT, and VA. We're AWeber, a remote\u2011first company that helps small businesses around the world form meaningful connections with their customers and grow their busine",
+   "type": "Full-Time",
+   "skills": [
+    "AWS",
+    "Linux",
+    "Python",
+    "Incident response",
+    "DNS",
+    "VPN"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Are self\u2011motivated to adopt AI\u2011assisted development practices rather than waiting to be told to.",
+     "Strong analytical and troubleshooting skills \u2014 you fix root causes, not just symptoms \u2014 paired with the communication skills to translate technical issues for different audiences.",
+     "Comfort with shell scripting and Python, and experience configuring monitoring and alerting with tools like Grafana, Prometheus, PagerDuty, or Sentry.",
+     "As an Operations Engineer II, you'll spend most of your time designing and building solutions for AI agents to implement, reviewing agent\u2011generated configuration and code for quali"
+    ],
+    "wants": [
+     "Are comfortable working autonomously on small\u2011to\u2011medium projects, while staying highly collaborative with the rest of the team.",
+     "Bachelor's degree in a STEM\u2011related field or equivalent work experience, plus 2+ years in a platform engineering or systems/operations role.",
+     "Working knowledge of AI development tools and coding assistants, with comfort using them in day\u2011to\u2011day implementation work.",
+     "Experience in a 24x7 on\u2011call rotation (incident response, mitigation, root cause analysis), troubleshooting across Linux and Mac\u2011based environments, and using Git or Mercurial for",
+     "Experience with containerized, cloud\u2011based infrastructure \u2014 Kubernetes, Docker, and infrastructure\u2011as\u2011code tools like Terraform or CloudFormation on AWS, GCP, or similar."
+    ],
+    "nice": [],
+    "years": 2,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:168021",
+   "title": "Operations Specialist",
+   "company": "Generator Health",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$21/yr",
+   "hourly": 21.0,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/168021-operations-specialist-3",
+   "sourceUrl": "https://jobicy.com/jobs/168021-operations-specialist-3",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "About the role This is a remote full-time hourly position. We are currently able to employ team members who live in the following states: Alabama, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, District of Columbia, Florida, Georgia, Hawaii, Idaho, Illinois, Indi",
+   "type": "Full-Time",
+   "skills": [
+    "NIST"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Become an expert in the complex world of medication access &amp; affordability. You will work with doctors' offices, insurance companies, affordability programs, and pharmacies to",
+     "Know how to deal with ambiguous problems and resolve them effectively",
+     "You will also regularly engage in real-world, intricate scenarios around prescription access and coordination."
+    ],
+    "wants": [
+     "Build an understanding of how AI is applied to workflows across healthcare",
+     "Have experience in a role that requires analytical problem-solving, operational rigor, and outcome ownership",
+     "Are able to master new, complex technology tools quickly and work with data",
+     "This is a role that requires quickly learning and applying complex operational processes.",
+     "You will tackle operational hurdles within the healthcare space, gaining the specialized knowledge required to drive efficiency and quality."
+    ],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:168002",
+   "title": "Commissioning II",
+   "company": "CannonDesign",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$72,675-$85,500/yr",
+   "hourly": 34.94,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/168002-commissioning-ii",
+   "sourceUrl": "https://jobicy.com/jobs/168002-commissioning-ii",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. This role is remote within the U.S., with a preference for candidates located in or near: Boston, MA; Buffalo, NY; Chicago, IL; Dallas, TX; Denver, CO; Houston",
+   "type": "Full-Time",
+   "skills": [
+    "Microsoft Office",
+    "Excel",
+    "Teamwork"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Support development and implementation of the commissioning plan, schedule, and project-specific documentation (checklists, test forms, meeting notes, and reports).",
+     "Witness and/or support system start-up, controls point-to-point verification, TAB verification, and integrated testing; document results and follow up on corrective actions.",
+     "Maintain an accurate issues log; track deficiencies to closure; verify corrective actions and support re-testing as needed.",
+     "Manage and maintain commissioning documentation and deliverables, including meeting notes, test records, training verification, and final commissioning reports."
+    ],
+    "wants": [
+     "A minimum of 4 years of experience in commissioning, HVAC system design, or building automation design, or closely related field work.",
+     "Working knowledge of HVAC systems and terminology, including a basic understanding of controls/BAS sequences and how systems operate in the field.",
+     "Ability to read and interpret construction documents (plans, specs, control sequences) and translate them into test procedures and clear field documentation.",
+     "Excellent verbal and written communication skills; strong teamwork and organizational skills; ability to effectively handle multiple projects, priorities, and deadlines with attent",
+     "Commitment to safety and quality; ability to follow site safety requirements and work effectively in active construction environments."
+    ],
+    "nice": [
+     "Associate's degree in engineering or related field required, Bachelor or master\u2019s in engineering from an ABET program preferred.",
+     "Proficiency with Microsoft Office (Word, Excel, Outlook) and common documentation platforms; familiarity with commissioning software platforms is a plus.",
+     "This role is remote within the U.S., with a preference for candidates located in or near: Boston, MA; Buffalo, NY; Chicago, IL; Dallas, TX; Denver, CO; Houston, TX; Minneapolis, MN"
+    ],
+    "years": 4,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:168000",
+   "title": "Process Safety Engineers",
+   "company": "AcuTech Group, Inc.",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/168000-process-safety-engineers",
+   "sourceUrl": "https://jobicy.com/jobs/168000-process-safety-engineers",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Who We Are: AcuTech Group, Inc. is a premier provider of process safety, risk management, chemical security, industrial fire protection engineering, and emergency management services. We have deep expertise in Process Safety Management (PSM), Training, Implementation, Auditing, P",
+   "type": "Full-Time",
+   "skills": [
+    "AWS",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "As part of our esteemed team of industry-leading PSM experts, you'll work on exciting and impactful projects for some of the world\u2019s largest corporations.",
+     "What You\u2019ll Do: As part of AcuTech\u2019s US PSM team, you will work directly with clients on projects spanning all aspects of process safety and risk management."
+    ],
+    "wants": [
+     "Managers: 10-15+ years\u2019 experience required; ability to develop and lead cross-functional teams, manage client relationships, develop business and utilize strong project and people",
+     "Engineers / Consultants: 5-10+ years\u2019 experience; self-motivated, independent, organized, able work effectively under direction of senior engineers, handle multiple work assignment",
+     "BS/MS in related engineering field (chemical, electrical, mechanical, fire protection, safety) or associated science degree.",
+     "Relevant experience in process safety management, health, safety and environment (HSE), related experience in process or engineering design environment, manufacturing operations, a",
+     "Ability to develop consulting business, including developing proposals and making presentations"
+    ],
+    "nice": [
+     "We provide competitive salaries, performance-based bonuses, and comprehensive benefits tailored to experience and role."
+    ],
+    "years": 10,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:167996",
+   "title": "Process Safety Engineer - Quantitative Risk",
+   "company": "AcuTech Group, Inc.",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/167996-process-safety-engineer-quantitative-risk",
+   "sourceUrl": "https://jobicy.com/jobs/167996-process-safety-engineer-quantitative-risk",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Who We Are: AcuTech Group, Inc. is a premier provider of process safety, risk management, chemical security, industrial fire protection engineering, and emergency management services. We have deep expertise in Process Safety Management (PSM), Training, Implementation, Auditing, P",
+   "type": "Full-Time",
+   "skills": [
+    "AWS",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [
+     "Minimum 5+ years professional experience",
+     "Project experience in consequence modeling (fire/explosion/toxic), QRA and facility siting",
+     "Experience with consequence modeling and risk integration tools, DNV Phast and Safeti or similar",
+     "Experience with application of the API RPs 752/753/756 for facility siting, and the AIChE CCPS Guidelines for Chemical Process Quantitative Risk Analysis",
+     "Experience in the operations of oil and gas, chemical, LNG, petrochemical, renewables, hydrogen, and other industries"
+    ],
+    "nice": [],
+    "years": 5,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:167981",
+   "title": "Producer Commission Analyst",
+   "company": "Signers National",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/167981-producer-commission-analyst",
+   "sourceUrl": "https://jobicy.com/jobs/167981-producer-commission-analyst",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Signers National is a leading insurance platform that provides a range of brokerage and underwriting services to organizations of all sizes. Starting in 2008 as a small retail broker focused on nonprofit &amp; human service organizations, Signers has since expanded its portfolio ",
+   "type": "Full-Time",
+   "skills": [
+    "AWS",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Individual will be responsible for the accurate and timely calculation, reconciliation, reporting, and analysis of producer commissions across the company and its member agencies.",
+     "- Develop and maintain commission models and reports to support forecasting, budgeting, and strategic initiatives, including analysis of new or proposed compensation plans."
+    ],
+    "wants": [
+     "- Maintain commission schedules, rate tables, and producer splits; ensure compliance with internal controls and audit requirements.",
+     "- Understanding of insurance commission structures (new vs.",
+     "- Strong written and verbal communication skills; - Ability to work in a fast-paced environment and manage multiple deadlines, including month-end close."
+    ],
+    "nice": [
+     "- Calculate, review, and process monthly &amp; quarterly producer commissions, overrides, and bonuses in accordance with commission agreements and company policy.",
+     "- Bachelor\u2019s degree in Finance, Accounting or related field - 2-5 years\u2019 experience in commissions, finance, accounting, or payroll, preferably within an insurance agency, brokerag",
+     "agency bill, splits) strongly preferred."
+    ],
+    "years": 2,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:167975",
+   "title": "HR Operations & Recruiting Specialist Part Time",
+   "company": "FS Studio",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/167975-hr-operations-recruiting-specialist-part-time",
+   "sourceUrl": "https://jobicy.com/jobs/167975-hr-operations-recruiting-specialist-part-time",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "About the Role We are looking for a hands-on HR Operations &amp; Recruiting Specialist based in the San Francisco Bay Area to support our expanding robotics and AI data collection project. In this dual-impact role, you will be the backbone of our local workforce. You will lead in",
+   "type": "Part-Time",
+   "skills": [
+    "NIST"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Maintain an active candidate pipeline in the ATS, coordinate interview calendars, and extend conditional offers.",
+     "Serve as the main point of contact for day-to-day employee questions regarding attendance policies, benefits eligibility, and workplace guidelines.",
+     "Maintain organized, compliant digital personnel files and track probationary/90-day milestone evaluations.",
+     "Facilitate offboarding workflows, final pay calculations, and exit documentation in compliance with California labor standards."
+    ],
+    "wants": [
+     "Experience: 2\u20134 years of combined experience in HR Operations, People Operations, or Technical/Operational Recruiting.",
+     "California Labor Literacy: Solid understanding of California wage-and-hour rules (meal/rest breaks, overtime calculation, paid sick leave, and final pay rules).",
+     "Work Authorization Familiarity: Practical experience with I-9 compliance and E-Verify processes (OPT, STEM OPT, H-1B, and student work authorizations).",
+     "Communication &amp; Organization: Clear, proactive communication skills with the ability to maintain meticulous documentation across fast-moving shift teams.",
+     "Location: Based in the San Francisco Bay Area with the ability to travel locally to project facilities (Peninsula / South Bay) as operational needs require."
+    ],
+    "nice": [
+     "Manage bonus program tracking (performance and attendance incentives) and submit clean payroll files to the accounting/payroll team on schedule."
+    ],
+    "years": 4,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:167973",
+   "title": "Talent Agent - US",
+   "company": "Dulcedo Management",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/167973-talent-agent-us",
+   "sourceUrl": "https://jobicy.com/jobs/167973-talent-agent-us",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "As a 360 Talent Management Agency and with over 350 creators, alongside athletes, entertainers, and models, we believe talent deserves long-term career strategy, not transactional management. We empower our teams to think like entrepreneurs while providing the infrastructure, too",
+   "type": "Full-Time",
+   "skills": [
+    "Sales"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Backed by an experienced, collaborative team that's deeply connected across the creator economy, you'll have the support, resources, and expertise to turn your dream creators into"
+    ],
+    "wants": [
+     "3+ years of experience in influencer marketing, talent management, creator partnerships, PR, brand partnerships, or a related field.",
+     "A deep understanding of the creator economy and digital culture",
+     "Should you require any accommodations during the application process, please write to talentacquisition@dulcedo.com and we will adjust the process to your needs."
+    ],
+    "nice": [
+     "Ideally, you have: Don't meet every qualification or you\u2019re coming from a different industry ?"
+    ],
+    "years": 3,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:167971",
+   "title": "Insurance Processor",
+   "company": "Signers National",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/167971-insurance-processor",
+   "sourceUrl": "https://jobicy.com/jobs/167971-insurance-processor",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Signers National is a leading insurance platform that provides a range of brokerage and underwriting services to organizations of all sizes. Starting in 2008 as a small retail broker focused on nonprofit &amp; human service organizations, Signers has since expanded its portfolio ",
+   "type": "Full-Time",
+   "skills": [
+    "AWS",
+    "Data entry",
+    "Microsoft Office",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Maintain accurate policy records, documentation, and activities in Applied EPIC in accordance with OTech standards.",
+     "Follow established documentation standards, naming conventions, and attachment protocols (\u201cEPIC is the file\u201d).",
+     "Participate in workflow documentation updates and operational enablement initiatives as assigned.",
+     "Meet established quality &amp; production standards, maintaining high levels of data accuracy and documentation integrity."
+    ],
+    "wants": [
+     "Issue Certificates of Insurance, Evidence of Property (EOPs), and Auto ID cards using CSR24 and EPIC.",
+     "Commercial insurance experience is not required; prior insurance experience may be considered for candidates transitioning into Operations.",
+     "Proficiency in Microsoft Office (Outlook, Excel, Word).",
+     "Strong technical aptitude and ability to learn Applied EPIC and internal workflow systems.",
+     "Ability to follow structured processes and maintain high data accuracy."
+    ],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:164670",
+   "title": "Developer Advocate",
+   "company": "Elevenlabs",
+   "companySlug": "",
+   "location": "Remote (Europe,  USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/164670-developer-advocate-3",
+   "sourceUrl": "https://jobicy.com/jobs/164670-developer-advocate-3",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to larg",
+   "type": "Full-Time",
+   "skills": [
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and",
+     "Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.",
+     "In this role, you\u2019ll play a core part in improving our developer experience, particularly our documentation and example projects."
+    ],
+    "wants": [
+     "You're able to tailor messaging for different audiences and build strong networks with developers, startup accelerators, and VCs alike.",
+     "The ability to come up with great ideas for tutorials, build working demos, and create high-quality blog posts, videos and talks."
+    ],
+    "nice": [
+     "If you prefer, you can work from our offices in Bangalore, Dublin, London, New York, San Francisco, Tokyo, and Warsaw."
+    ],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:159646",
+   "title": "1-on-1 Math Tutor (U.S. Online)",
+   "company": "Think Academy US",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$25/yr",
+   "hourly": 25.0,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/159646-1-on-1-math-tutor-u-s-online",
+   "sourceUrl": "https://jobicy.com/jobs/159646-1-on-1-math-tutor-u-s-online",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Location: Remote (U.S. based candidates only) Job Type: Remote, Part-Time (flexible scheduling, W2) Compensation: $25/hour Join Think Academy as a part-time 1-on-1 Math Tutor. Provide personalized, one-on-one support to help students strengthen their understanding of concepts fro",
+   "type": "Part-Time",
+   "skills": [
+    "Scheduling"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [
+     "Bachelor's degree or higher from an accredited college or university",
+     "Provide personalized, one-on-one support to help students strengthen their understanding of concepts from their long-term Think Academy classes on a schedule that works for you."
+    ],
+    "nice": [
+     "Strong math foundation; Math, STEM-related, or Education majors preferred",
+     "Tutoring, mentoring, coaching, or classroom teaching experience is a plus",
+     "Math competition background (e.g., AMC, Math Kangaroo) is a plus"
+    ],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:159636",
+   "title": "German Music Localization Specialist",
+   "company": "Welo Global",
+   "companySlug": "",
+   "location": "Remote (Germany,  USA)",
+   "remote": "Remote",
+   "pay": "$30-$35/yr",
+   "hourly": 30.0,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/159636-german-music-localization-specialist",
+   "sourceUrl": "https://jobicy.com/jobs/159636-german-music-localization-specialist",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation services in translation, localization, and a",
+   "type": "Full-Time",
+   "skills": [],
+   "flags": [
+    "Interview over WhatsApp"
+   ],
+   "flagInfo": [
+    {
+     "label": "Interview over WhatsApp",
+     "why": "Real companies interview by phone or video. WhatsApp-only hiring is a common scam pattern.",
+     "level": "red"
+    }
+   ],
+   "about": {
+    "does": [],
+    "wants": [
+     "Familiarity with contemporary music terminology, trends, and industry conventions.",
+     "Ability to tailor tone and style to suit different musical contexts and audiences.",
+     "Sharp awareness of pop culture, with a keen understanding of language, trends, and references commonly used in mainstream and ultra-popular contexts.",
+     "Ability to avoid overly formal or stiff tones to maintain relevance and authenticity.",
+     "Deep understanding of music genres: Pop/Rock // Hip-Hop // K-Pop."
+    ],
+    "nice": [
+     "Awareness of cultural influences and regional preferences in music content."
+    ],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:159615",
+   "title": "English to Polish Patent Freelance Linguists",
+   "company": "Welo Global",
+   "companySlug": "",
+   "location": "Remote (Canada,  Germany,  Lithuania,  Poland,  USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/159615-english-to-polish-patent-freelance-linguists",
+   "sourceUrl": "https://jobicy.com/jobs/159615-english-to-polish-patent-freelance-linguists",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation services in translation, localization, and a",
+   "type": "Contract",
+   "skills": [
+    "Jira"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "work with multicultural, international team with a great variety of documents and content types ..."
+    ],
+    "wants": [
+     "Minimum two years' experience translating and reviewing content in the patent field of \"Chemistry\",\"Computer Science\",\"Electricity\" ;",
+     "Degree in linguistics, translation or equivalent experience.",
+     "www.welocalize.com To perform this job successfully, an individual must be able to perform each essential duty satisfactorily.",
+     "The requirements listed below are representative of the knowledge, skill, and/or ability required.",
+     "We are looking for translators with experience in translating patents from English into Polish with immediate availability for our patent translation projects."
+    ],
+    "nice": [],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:159598",
+   "title": "Telco Cloud Field Engineer",
+   "company": "Canonical",
+   "companySlug": "",
+   "location": "Remote (EMEA,  LATAM,  Canada,  USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/159598-telco-cloud-field-engineer",
+   "sourceUrl": "https://jobicy.com/jobs/159598-telco-cloud-field-engineer",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "The role of a Telecommunications Field Engineer at Canonical The telco industry is moving to software-defined services. This transformation is driven by open source software, cloud computing and the move to VNF / CNF approaches. Canonical Ubuntu is a key platform for telco innova",
+   "type": "Full-Time",
+   "skills": [
+    "Linux",
+    "Python",
+    "Excel",
+    "Sales"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Employee Assistance Programme",
+     "As part of the Canonical Field Engineering organization, you will lead customers through the design and delivery of OpenStack, Kubernetes, and software-defined networking solutions"
+    ],
+    "wants": [
+     "Translate Service Provider requirements into practical telco cloud platform architectures, enabling VNF/CNF, NFV, and MEC workloads at scale",
+     "A thorough technical understanding of the telco NFVi (VIM), NFVO, VNFM and MEC space and key telco cloud infrastructure technologies like CPU Pinning, NUMA, SR-IOV, DPDK, etc",
+     "Familiarity with telco architecture and industry standards",
+     "Working knowledge of at least one of the following domains : Mobile Packet Core (4G/5G), Private Network, Radio Access Network (RAN), Voice, IP Backbone, VAS or OSS/BSS",
+     "Working knowledge of Linux, Networking, OpenStack and Kubernetes"
+    ],
+    "nice": [
+     "Exposure to frameworks such as 3GPP, TM Forum ODA, eTOM, ETSI NFV, ONAP, O-RAN, or similar is a plus",
+     "In addition to the benefits above, certain roles are also eligible for additional benefits and rewards including annual bonuses and sales incentives based on revenue or utilisation"
+    ],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:159590",
+   "title": "Software Engineer - OpenStack",
+   "company": "Canonical",
+   "companySlug": "",
+   "location": "Remote (EMEA,  LATAM,  Canada,  USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/159590-software-engineer-openstack",
+   "sourceUrl": "https://jobicy.com/jobs/159590-software-engineer-openstack",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+   "type": "Full-Time",
+   "skills": [
+    "Linux",
+    "Python",
+    "SQL",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Canonical is a globally distributed team of engineers who share that passion, and you will need to work well in that context."
+    ],
+    "wants": [
+     "You have a Bachelor\u2019s or equivalent in Computer Science, STEM or similar degree",
+     "You have experience with Python",
+     "You have interest and experience with two or more of the following:Ubuntu Linux - kernel or userspace, Kubernetes, OpenStack, Ceph, AI/ML, QEMU/KVM, LXC/LXD, Python, Go, C, Postgre",
+     "You have experience with non-x86 architectures, including s390, arm64, power and others",
+     "You have experience with OpenStack, OVN, Openvswitch and other related cloud technologies"
+    ],
+    "nice": [],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:159587",
+   "title": "Software Engineer, Ceph & Distributed Storage",
+   "company": "Canonical",
+   "companySlug": "",
+   "location": "Remote (EMEA,  LATAM,  Canada,  USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/159587-software-engineer-ceph-distributed-storage-2",
+   "sourceUrl": "https://jobicy.com/jobs/159587-software-engineer-ceph-distributed-storage-2",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+   "type": "Full-Time",
+   "skills": [
+    "Linux",
+    "Python",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Contribute to technical documentation that define best practices for authoring high quality operators",
+     "Develop and maintain software for delivery, operations and life-cycle management of Ceph storage",
+     "Employee Assistance Programme",
+     "Canonical is a globally distributed team of engineers who share that passion, and you will need to work well in that context."
+    ],
+    "wants": [
+     "You have a Bachelor\u2019s or equivalent in Computer Science, STEM or similar degree",
+     "You have experience with writing modern, maintainable Python",
+     "You have experience with Ceph storage",
+     "You have interest and experience with two or more of the following: Linux, Kubernetes, Public cloud, OpenStack, LXC/LXD, Python, Go, Debian packaging",
+     "Experience with open source distributed storage such as Gluster, Minio, Mayastor or similar"
+    ],
+    "nice": [
+     "An exceptional academic track record from both high school and preferably university",
+     "In addition to base pay, we offer a performance-driven annual bonus."
+    ],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:159583",
+   "title": "Software Developer in Observability",
+   "company": "Canonical",
+   "companySlug": "",
+   "location": "Remote (EMEA,  Canada,  USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/159583-software-developer-in-observability",
+   "sourceUrl": "https://jobicy.com/jobs/159583-software-developer-in-observability",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+   "type": "Full-Time",
+   "skills": [
+    "Linux",
+    "Python",
+    "NIST",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Write, test and document high quality code to create new features",
+     "Team Member Assistance Program &amp; Wellness Platform",
+     "As part of the Observability team, you will develop a cloud-native monitoring stack that composes best-in-class open-source monitoring tools.",
+     "The monitoring stack will monitor applications running on a mix of cloud technologies such as Kubernetes and OpenStack, as well as bare-metal, virtual machines and containers."
+    ],
+    "wants": [
+     "You have a Bachelor\u2019s or equivalent in Computer Science, STEM or similar degree",
+     "You have a working knowledge of Go",
+     "You have interest and experience with two or more of the following: Ubuntu Linux, container images, Debian packaging, snap, distributed systems."
+    ],
+    "nice": [
+     "You are a skilled Python developer, preferably with a track record in open source",
+     "In addition to base pay, we offer a performance-driven annual bonus or commission."
+    ],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:159575",
+   "title": "Mixteco Bajo Interpreter",
+   "company": "Language Services Associates",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/159575-mixteco-bajo-interpreter",
+   "sourceUrl": "https://jobicy.com/jobs/159575-mixteco-bajo-interpreter",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Overview: As a telephonic interpreter for Mixteco Bajo in LSA\u2019s network of Independently Contracted Interpreters, you are responsible for handling telephone calls on demand and facilitating language communication for the Limited English Proficient (LEP) community in a variety of ",
+   "type": "Contract",
+   "skills": [
+    "Customer service",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "As a telephonic interpreter for Mixteco Bajo in LSA\u2019s network of Independently Contracted Interpreters, you are responsible for handling telephone calls on demand and facilitating",
+     "\u00b7 Provide effective telephonic remote interpreting \u00b7 Answer inbound calls in a timely manner \u00b7 Provide superior customer service \u00b7 Adhere to Code of Professional Conduct, including"
+    ],
+    "wants": [],
+    "nice": [],
+    "years": 1,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:159571",
+   "title": "Mien Interpreter",
+   "company": "Language Services Associates",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/159571-mien-interpreter",
+   "sourceUrl": "https://jobicy.com/jobs/159571-mien-interpreter",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Overview: As a telephonic interpreter for Mien in LSA\u2019s network of Independently Contracted Interpreters, you are responsible for handling telephone calls on demand and facilitating language communication for the Limited English Proficient (LEP) community in a variety of settings",
+   "type": "Contract",
+   "skills": [
+    "Customer service",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "As a telephonic interpreter for Mien in LSA\u2019s network of Independently Contracted Interpreters, you are responsible for handling telephone calls on demand and facilitating language",
+     "\u00b7 Provide effective telephonic remote interpreting \u00b7 Answer inbound calls in a timely manner \u00b7 Provide superior customer service \u00b7 Adhere to Code of Professional Conduct, including"
+    ],
+    "wants": [],
+    "nice": [],
+    "years": 1,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:159566",
+   "title": "Marshallese Interpreter",
+   "company": "Language Services Associates",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/159566-marshallese-interpreter",
+   "sourceUrl": "https://jobicy.com/jobs/159566-marshallese-interpreter",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Overview: As a US based or International telephonic interpreter for Marshallese in LSA\u2019s network of Independently Contracted Interpreters, you are responsible for handling telephone calls on demand and facilitating language communication for the Limited English Proficient (LEP) c",
+   "type": "Contract",
+   "skills": [
+    "Customer service",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Overview : As a US based or International telephonic interpreter for Marshallese in LSA\u2019s network of Independently Contracted Interpreters, you are responsible for handling telepho"
+    ],
+    "wants": [],
+    "nice": [],
+    "years": 1,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:159559",
+   "title": "Fur Interpreter",
+   "company": "Language Services Associates",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/159559-fur-interpreter",
+   "sourceUrl": "https://jobicy.com/jobs/159559-fur-interpreter",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Overview: As a telephonic interpreter for Fur in LSA\u2019s network of Independently Contracted Interpreters, you are responsible for handling telephone calls on demand and facilitating language communication for the Limited English Proficient (LEP) community in a variety of settings.",
+   "type": "Contract",
+   "skills": [
+    "Customer service",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "As a telephonic interpreter for Fur in LSA\u2019s network of Independently Contracted Interpreters, you are responsible for handling telephone calls on demand and facilitating language",
+     "\u00b7 Provide effective telephonic remote interpreting \u00b7 Answer inbound calls in a timely manner \u00b7 Provide superior customer service \u00b7 Adhere to Code of Professional Conduct, including"
+    ],
+    "wants": [],
+    "nice": [],
+    "years": 1,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:159546",
+   "title": "International Audio/Video Remote Korean Interpreter",
+   "company": "Language Services Associates",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/159546-international-audio-video-remote-korean-interpreter-2",
+   "sourceUrl": "https://jobicy.com/jobs/159546-international-audio-video-remote-korean-interpreter-2",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Overview: As an audio/video interpreter for Korean in LSA\u2019s network of Independently Contracted Interpreters, you are responsible for handling audio and video calls on demand and facilitating language communication for the Limited English Proficient (LEP) community in a variety o",
+   "type": "Contract",
+   "skills": [
+    "Customer service",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "As an audio/video interpreter for Korean in LSA\u2019s network of Independently Contracted Interpreters, you are responsible for handling audio and video calls on demand and facilitatin",
+     "\u00b7 Provide effective audio and video interpreting through a web based platform \u00b7 Answer inbound calls in a timely manner \u00b7 Provide superior customer service \u00b7 Adhere to Code of Prof"
+    ],
+    "wants": [],
+    "nice": [],
+    "years": 1,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:159507",
+   "title": "Account Partner, Large Pro Partnerships",
+   "company": "ANGI",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$90,000-$120,000/yr",
+   "hourly": 43.27,
+   "posted": "2026-12-08",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/159507-account-partner-large-pro-partnerships",
+   "sourceUrl": "https://jobicy.com/jobs/159507-account-partner-large-pro-partnerships",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "For over 30 years, Angi has powered the future of the home services industry, creating an environment where homeowners and pros benefit from more jobs done well. For homeowners, our platform is a reliable way to find skilled pros. For pros, we're a reliable business partner who h",
+   "type": "Full-Time",
+   "skills": [
+    "Salesforce",
+    "Sales"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Serve as the primary escalation point for partner issues, driving cross-functional resolution and maintaining transparent communication throughout",
+     "Build and maintain forecasts across key account metrics including funnel performance, seasonal trends, and spend pacing",
+     "This is a high-visibility, high-impact team responsible for millions of dollars in revenue and a pivotal role in the company's growth.",
+     "You will serve as the primary strategic advisor and executive-level point of contact for your partners - helping them maximize their outcomes on the Angi platform through business"
+    ],
+    "wants": [
+     "2+ years of experience in strategic account management, customer success, category management, partnerships, or similar, with direct ownership of a revenue objective - retention, g",
+     "Proven ability to hold both GRR and NRR accountability \u2014 you can articulate how you've sequenced retention and growth motions within the same account",
+     "Demonstrated ability to own outcomes end-to-end with limited oversight \u2014 you see issues through to resolution regardless of where the fault sits",
+     "Comfortable operating in ambiguous environments and building structure where none exists",
+     "Bachelor's degree or equivalent experience"
+    ],
+    "nice": [
+     "Strong analytical fluency - you build action plans from data, not just summaries; experience with BI tools (Looker, Tableau) and CRM (Salesforce, HubSpot) preferred",
+     "Experience in home services, marketplace, SaaS, or platform-based businesses is a plus"
+    ],
+    "years": 2,
+    "degree": true
    }
   }
  ]
