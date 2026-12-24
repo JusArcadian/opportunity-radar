@@ -101,7 +101,7 @@
  },
  "him:job-duck/jobs/v102-receptionist-bilingual-legal-receptionist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:aviso-edge-inc/jobs/technical-support-agent-bilingual-job-id-mcgra1116": {
   "status": "Open",
@@ -321,7 +321,7 @@
  },
  "him:molina-healthcare/jobs/data-analytics-internship-summer-2027-undergraduate": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:molina-healthcare/jobs/cybersecurity-internship-summer-2027-undergraduate": {
   "status": "Open",
@@ -336,12 +336,12 @@
   "lastSeen": "2026-12-23"
  },
  "him:pmat-inc/jobs/pmat-internship-opportunities-4089840717": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-23"
  },
  "him:doyensec/jobs/application-security-internship-remote-us-based": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:vets2pm/jobs/dod-skillbridge-rapidascent-cybersecurity-job-readiness-training": {
   "status": "Open",
@@ -381,11 +381,11 @@
  },
  "him:aptiv/jobs/linux-software-development-intern": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:clouddfn/jobs/cyber-threat-intelligence-research-intern": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:applied-systems/jobs/junior-data-analyst-entry-level": {
   "status": "Open",
@@ -417,7 +417,7 @@
  },
  "him:info-resume-edge/jobs/full-stack-software-engineer-new-graduates-united-states-3547250624": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:edgeq-technologies-private-limited/jobs/junior-data-engineer": {
   "status": "Closed",
@@ -477,7 +477,7 @@
  },
  "him:mimidentalclinic/jobs/junior-software-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:caci-international-inc/jobs/software-test-engineer-intern-spring-2027": {
   "status": "Closed",
@@ -501,7 +501,7 @@
  },
  "him:emetlab/jobs/junior-software-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:jobs-for-humanity/jobs/systems-engineer-new-college-grad-2026-latam": {
   "status": "Removed",
@@ -509,7 +509,7 @@
  },
  "him:supersourcing/jobs/junior-rpa-developer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:caretria/jobs/jr-software-engineer-2026-8079": {
   "status": "Closed",
@@ -533,7 +533,7 @@
  },
  "him:ngo-consulting-partners/jobs/junior-software-engineer-qa-automation": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:rivet-tax/jobs/full-stack-engineering-intern": {
   "status": "Closed",
@@ -589,7 +589,7 @@
  },
  "him:transaction-network-services/jobs/noc-support-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:decisionpoint-corporation/jobs/tier-1-2-service-desk-analyst-journeyman": {
   "status": "Open",
@@ -633,19 +633,19 @@
  },
  "him:global-channel-management-inc/jobs/cpe-network-trouble-shooter": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:military-veterans-and-diverse-job-seekers/jobs/noc-technician-100-remote": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:mibura-inc/jobs/noc-triage-technician": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:mibura-inc/jobs/network-support-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:vc3/jobs/noc-analyst-ii-weekends-fri-mon": {
   "status": "Closed",
@@ -665,15 +665,15 @@
  },
  "him:net-at-work-llc/jobs/associate-systems-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:support-tech-llc/jobs/inside-sales-professional": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:koniag-government-services/jobs/help-desk-tier-i-support-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:general-dynamics-mission-systems/jobs/advanced-customer-support-technician-2nd-shift": {
   "status": "Closed",
@@ -693,7 +693,7 @@
  },
  "him:the-ce-shop/jobs/business-intelligence-analyst": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:canonical/jobs/associate-linux-support-engineer": {
   "status": "Open",
@@ -713,7 +713,7 @@
  },
  "him:upwind-security/jobs/technical-support-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:goingclear-interactive/jobs/it-specialist": {
   "status": "Open",
@@ -837,11 +837,11 @@
  },
  "him:legion-health/jobs/remote-patient-access-intake-medical-virtual-assistant-backed-by-y-combinator": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:ays-inc/jobs/remote-receptionist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:harmonycares/jobs/patient-advocate-11-30a-to-8p-est": {
   "status": "Open",
@@ -861,7 +861,7 @@
  },
  "him:getixhealth/jobs/patient-access-specialist-remote": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:carenet-health/jobs/bilingual-medical-receptionist-remote-8894629844": {
   "status": "Open",
@@ -869,11 +869,11 @@
  },
  "him:care-vma-health/jobs/front-desk-medical-virtual-assistant-gynecology-and-infertility-management": {
   "status": "Open",
-  "lastSeen": "2026-11-11"
+  "lastSeen": "2026-12-24"
  },
  "him:care-vma-health/jobs/virtual-medical-assistant-front-desk-specialist": {
   "status": "Open",
-  "lastSeen": "2026-11-06"
+  "lastSeen": "2026-12-24"
  },
  "him:care-vma-health/jobs/vma-allergy-and-immunology-specialist": {
   "status": "Open",
@@ -993,15 +993,15 @@
  },
  "him:canonical/jobs/junior-ubuntu-software-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:logical-paradigm/jobs/junior-level-quality-assurance-analyst": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:pavago/jobs/technical-support-specialist-8328599365": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:openlane/jobs/account-coordinator-contact-center-9am-6pm-est": {
   "status": "Open",
@@ -1213,7 +1213,7 @@
  },
  "him:go-lean-health/jobs/bilingual-virtual-assistant-english-spanish-receptionist-3635601621": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:parsons-corporation/jobs/pc-associate-part-time": {
   "status": "Open",
@@ -1485,7 +1485,7 @@
  },
  "him:wing-assistant/jobs/customer-service-representative-us": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:pavago/jobs/customer-service-representative-658744950": {
   "status": "Open",
@@ -1665,7 +1665,7 @@
  },
  "him:remote-raven/jobs/medical-patient-representative": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:online-river/jobs/data-typist-operator": {
   "status": "Open",
@@ -1821,7 +1821,7 @@
  },
  "rem:1185979": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "rem:2091166": {
   "status": "Open",
@@ -1829,11 +1829,11 @@
  },
  "rem:1749306": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "rem:2091165": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "rem:2091161": {
   "status": "Open",
@@ -1845,7 +1845,7 @@
  },
  "rem:2086540": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:159343": {
   "status": "Open",
@@ -2373,7 +2373,7 @@
  },
  "rem:2091168": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "muse:18981676": {
   "status": "Open",
@@ -3209,7 +3209,7 @@
  },
  "him:ajaia/jobs/junior-ai-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:convergint-federal-solutions/jobs/banking-specialist-1": {
   "status": "Open",
@@ -3361,7 +3361,7 @@
  },
  "him:connection/jobs/microsoft-solutions-associate": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:carlehealth/jobs/it-business-sys-analyst-beacon-onco": {
   "status": "Open",
@@ -3501,7 +3501,7 @@
  },
  "him:opendor-media/jobs/jr-data-analyst-temporary-mat-leave-coverage": {
   "status": "Open",
-  "lastSeen": "2026-12-19"
+  "lastSeen": "2026-12-24"
  },
  "him:technimates/jobs/entry-level-qa": {
   "status": "Open",
@@ -3861,7 +3861,7 @@
  },
  "him:lockheed-martin-corporation/jobs/junior-automation-openshift-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:bakertilly/jobs/associate-data-engineer": {
   "status": "Open",
@@ -3921,7 +3921,7 @@
  },
  "him:go-lean-health/jobs/ophthalmology-inbound-calls-appointment-scheduling-1918093973": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:marketsource/jobs/sales-associate-172155123": {
   "status": "Open",
@@ -3933,7 +3933,7 @@
  },
  "rem:2091171": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:161518": {
   "status": "Open",
@@ -4201,11 +4201,11 @@
  },
  "him:navitus-health-solutions/jobs/specialist-ii-pharmacy-relations-9935462104": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:navitus-health-solutions/jobs/specialist-pharmacy-relations": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:heartbeat-health/jobs/patient-experience-coordinator-pacific-time": {
   "status": "Open",
@@ -4433,7 +4433,7 @@
  },
  "him:tantalus-systems/jobs/advanced-application-support-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:danaher/jobs/field-applications-specialist-chicago-il": {
   "status": "Open",
@@ -4473,7 +4473,7 @@
  },
  "him:american-oncology-network/jobs/pharmacy-adherence-technician-4552258411": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:devoted-health/jobs/member-flex-guide-2975714448": {
   "status": "Open",
@@ -4549,15 +4549,15 @@
  },
  "him:lightcast/jobs/economic-research-analyst-junior-data-scientist-1089": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:global-channel-management-inc/jobs/data-entry-claims-processor": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:third-way-health/jobs/patient-care-representative": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:162143": {
   "status": "Open",
@@ -4853,15 +4853,15 @@
  },
  "him:aretum/jobs/junior-web-developer-engineer-contingent": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:micro1/jobs/junior-machine-learning-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-19"
+  "lastSeen": "2026-12-24"
  },
  "him:lyric-inc/jobs/software-engineering-internship": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:piedmont-healthcare/jobs/customer-service-patient-liability-rep-i-5496394444": {
   "status": "Open",
@@ -5173,11 +5173,11 @@
  },
  "him:bask-health/jobs/junior-applied-ai-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:bask-health/jobs/junior-full-stack-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:adams-telephone-co-operative/jobs/tier-ii-technician": {
   "status": "Closed",
@@ -5405,7 +5405,7 @@
  },
  "him:certik/jobs/blockchain-security-expert-intern-ai-track": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:anavation/jobs/computer-science-internship-summer-2027-6225405403": {
   "status": "Removed",
@@ -5729,7 +5729,7 @@
  },
  "him:my-amazon-guy/jobs/security-administrator-intern": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:compassx-group/jobs/security-analyst-cyber-risk-grc": {
   "status": "Closed",
@@ -5753,7 +5753,7 @@
  },
  "him:zact/jobs/software-development-engineer-in-test-sdet-us-recent-grad": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:guidewell/jobs/bundled-payment-program-associate": {
   "status": "Open",
@@ -6149,11 +6149,11 @@
  },
  "him:lifelancer/jobs/information-technology-development-program-internship": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:leidos/jobs/network-migration-engineer-jr": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:vori-health/jobs/jr-devops-engineer-100-remote": {
   "status": "Open",
@@ -6173,7 +6173,7 @@
  },
  "him:smile-digital-health/jobs/associate-cloud-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:navitus-health-solutions/jobs/remote-clinic-administered-medication-coordinator": {
   "status": "Open",
@@ -6341,7 +6341,7 @@
  },
  "him:bridgepoint-works/jobs/technical-support-representative": {
   "status": "Open",
-  "lastSeen": "2026-12-14"
+  "lastSeen": "2026-12-24"
  },
  "him:bd/jobs/technical-support-specialist-3": {
   "status": "Closed",
@@ -6513,7 +6513,7 @@
  },
  "him:bask-health/jobs/junior-implementation-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:copeland/jobs/field-service-specialist-ii-9149217223": {
   "status": "Open",
@@ -6521,7 +6521,7 @@
  },
  "him:atmosera/jobs/cloud-support-technician": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:globelifeinsurance/jobs/outbound-sales-specialist": {
   "status": "Open",
@@ -6797,7 +6797,7 @@
  },
  "him:bridgepoint-works/jobs/it-technician": {
   "status": "Open",
-  "lastSeen": "2026-12-14"
+  "lastSeen": "2026-12-24"
  },
  "him:shiperp/jobs/it-support-specialist": {
   "status": "Closed",
@@ -6913,7 +6913,7 @@
  },
  "him:bnsf-railway/jobs/bnsf-tech-summer-intern-2027-remote-us-remote-us-us-76131": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:151013": {
   "status": "Open",
@@ -6921,11 +6921,11 @@
  },
  "him:american-oncology-network/jobs/trainer-pharmacy-operations-transitions": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:miller-tanner-associates/jobs/proposals-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:hilton-grand-vacations/jobs/marketing-representative-pre-arrival-1740667802": {
   "status": "Open",
@@ -7005,7 +7005,7 @@
  },
  "him:job-duck/jobs/v104-legal-intake-coordinator": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:gray-hawk-land-solutions/jobs/document-specialist": {
   "status": "Closed",
@@ -7397,7 +7397,7 @@
  },
  "him:salvo-health/jobs/medical-assistant-remote": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:job-duck/jobs/v105c-bilingual-family-law-legal-assistant": {
   "status": "Closed",
@@ -7637,7 +7637,7 @@
  },
  "him:redtech-recruitment-ltd/jobs/cybersecurity-operations-engineer-graduate-considered-2660299936": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:164021": {
   "status": "Open",
@@ -7653,7 +7653,7 @@
  },
  "him:job-duck/jobs/v104-intake-and-scheduling-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:davita-kidney-care/jobs/administrative-assistant": {
   "status": "Open",
@@ -7812,7 +7812,7 @@
   "lastSeen": "2026-11-25"
  },
  "him:vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-23"
  },
  "him:carringtonwholesale/jobs/specialist-dispute-correspondence-support": {
@@ -8073,11 +8073,11 @@
  },
  "him:centurylink/jobs/operations-technician-ii-remote-us": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:sosi/jobs/help-desk-representative": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:labcorp/jobs/cust-svc-support-rep-client-remote-m-th-9-6pm-est-and-fri-8-5pm-est": {
   "status": "Closed",
@@ -8157,7 +8157,7 @@
  },
  "rem:2091179": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:164293": {
   "status": "Open",
@@ -8709,7 +8709,7 @@
  },
  "him:leidos/jobs/access-management-infrastructure-engineer-junior": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:pavago/jobs/licensed-insurance-virtual-assistant-p-c": {
   "status": "Closed",
@@ -8781,7 +8781,7 @@
  },
  "him:commonspirit-health/jobs/patient-access-specialist-i": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:cotiviti/jobs/clinical-abstractor-hedis": {
   "status": "Closed",
@@ -9541,7 +9541,7 @@
  },
  "him:virtual-service-operations/jobs/skillbridge-program": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:connected-logistics/jobs/candidates-with-dla-experience": {
   "status": "Open",
@@ -9597,7 +9597,7 @@
  },
  "him:ptc/jobs/cloud-services-ops-associate-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:acosta-group/jobs/platform-support-engineer-6627482125": {
   "status": "Open",
@@ -10029,7 +10029,7 @@
  },
  "him:vets2pm/jobs/dod-skillbridge-it-cybersecurity-skillbridge-internship": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:154377": {
   "status": "Open",
@@ -10292,7 +10292,7 @@
   "lastSeen": "2026-12-05"
  },
  "him:honolulu-freight-service/jobs/help-desk-support": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-06"
  },
  "him:alpaca/jobs/it-operations-specialist-6722795801": {
@@ -10312,7 +10312,7 @@
   "lastSeen": "2026-12-06"
  },
  "him:nextech-systems/jobs/associate-software-support-representative-remote-us": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-04"
  },
  "him:upwind-security/jobs/technical-support-engineer": {
@@ -10320,7 +10320,7 @@
   "lastSeen": "2026-12-04"
  },
  "him:bayer/jobs/technical-support-enablement-specialist": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-04"
  },
  "him:pearson/jobs/specialist-customer-success-2485954062": {
@@ -10332,7 +10332,7 @@
   "lastSeen": "2026-12-04"
  },
  "him:evercommerce/jobs/everhealth-technical-support-specialist-remote-us-9430937620": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-04"
  },
  "him:volga-partners/jobs/ai-evaluators-t1-finance-insurance-sme-customer-service-reps": {
@@ -10340,11 +10340,11 @@
   "lastSeen": "2026-12-04"
  },
  "him:braze/jobs/email-deliverability-consultant-1866154312": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-04"
  },
  "him:gemini-legal/jobs/request-processing-specialist": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-04"
  },
  "him:lifelancer/jobs/product-expert-link-key-people-2015683534": {
@@ -10352,7 +10352,7 @@
   "lastSeen": "2026-12-05"
  },
  "him:foundever/jobs/customer-resolution-specialist-remote-any-location-us": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-04"
  },
  "him:sartorius/jobs/technical-sales-specialist-cell-therapy": {
@@ -10364,23 +10364,23 @@
   "lastSeen": "2026-12-04"
  },
  "him:staples-canada/jobs/account-print-specialist": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-04"
  },
  "him:zillow-group/jobs/customer-experience-consultant": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-04"
  },
  "him:medical-solutions/jobs/billing-client-care-specialist": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-04"
  },
  "him:wm/jobs/specialist-logistics-solutions": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-04"
  },
  "him:caresource/jobs/2027-summer-internship-program-markets-and-products": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-04"
  },
  "him:amerilife/jobs/term-specialist": {
@@ -10388,7 +10388,7 @@
   "lastSeen": "2026-12-04"
  },
  "him:nationwide/jobs/retention-agent-personal-lines": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-04"
  },
  "him:capital-bank/jobs/post-sba-relationship-liaison": {
@@ -10408,7 +10408,7 @@
   "lastSeen": "2026-12-04"
  },
  "him:crowdstrike/jobs/analyst-i-falcon-complete-1407588311": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-06"
  },
  "him:antigen-security/jobs/soc-analyst-i": {
@@ -10420,15 +10420,15 @@
   "lastSeen": "2026-12-08"
  },
  "him:symetra/jobs/it-risk-analyst-internship": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-10"
  },
  "him:ai2io/jobs/associate-governance-risk-and-compliance-grc-analyst": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-06"
  },
  "him:phoenix-cyber/jobs/cybersecurity-analyst-job-id-20261201az": {
-  "status": "Open",
+  "status": "Closed",
   "lastSeen": "2026-12-18"
  },
  "him:alignerr/jobs/cybersecurity-defense-expert": {
@@ -10465,7 +10465,7 @@
  },
  "him:kgs-technology-group-inc/jobs/junior-software-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:web-tpa-inc/jobs/customer-service-rep-i-part-time-8893148398": {
   "status": "Open",
@@ -10969,7 +10969,7 @@
  },
  "him:resolv-global/jobs/remote-patient-scheduling-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:planet-depos/jobs/client-services-specialist": {
   "status": "Open",
@@ -11061,7 +11061,7 @@
  },
  "him:talenttekpro/jobs/junior-full-stack-enineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:lockheed-martin-corporation/jobs/a-ai-machine-learning-engineering-junior-career-1212397507": {
   "status": "Open",
@@ -11501,11 +11501,11 @@
  },
  "him:proarch/jobs/cybersecurity-intern-security-consulting": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:electric-power-engineers/jobs/cybersecurity-intern": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:dlh-corporation/jobs/ai-technology-support-intern-job-1552": {
   "status": "Open",
@@ -11765,7 +11765,7 @@
  },
  "him:leidos/jobs/technical-intern": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:tiger-resourcing-group/jobs/video-solutions-engineer": {
   "status": "Open",
@@ -11777,7 +11777,7 @@
  },
  "him:aspire-technology-partners-llc/jobs/intern-noc-analyst": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:experity/jobs/solutions-center-specialist-full-time-remote": {
   "status": "Open",
@@ -11789,7 +11789,7 @@
  },
  "him:leidos/jobs/maintenance-system-agent-scheduler": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:teleperformanceusa/jobs/remote-automotive-technical-service-representative-835437390": {
   "status": "Open",
@@ -11833,7 +11833,7 @@
  },
  "him:interface-systems/jobs/security-systems-technicial-support-tues-sat-11-00-8-00pm-cst": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:reserv/jobs/claims-customer-experience-specialist": {
   "status": "Open",
@@ -11925,7 +11925,7 @@
  },
  "him:fisher-agencies-american-income/jobs/leadership-development-representative-entry-level-remote-6987658767": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:uw-health/jobs/patient-relations-representative": {
   "status": "Open",
@@ -12549,7 +12549,7 @@
  },
  "him:spieldenner-financial-group/jobs/entry-level-sales-2214119707": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:surfline-wavetrak-inc/jobs/surfline-internships": {
   "status": "Open",
@@ -12557,7 +12557,7 @@
  },
  "him:fisher-agencies-american-income/jobs/leadership-development-entry-level": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:168219": {
   "status": "Open",
@@ -12589,7 +12589,7 @@
  },
  "him:endsight-com/jobs/it-help-desk-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:privia-health/jobs/platform-associate-2867019277": {
   "status": "Open",
@@ -12701,7 +12701,7 @@
  },
  "him:caci-international-inc/jobs/intelligence-analyst-intern-summer-2027": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:caci-international-inc/jobs/attack-surface-testing-engineer": {
   "status": "Open",
@@ -12717,7 +12717,7 @@
  },
  "him:honeywell-international-inc/jobs/cyber-security-intern-identity-access-management-iam": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:personify-health/jobs/cybersecurity-analyst-ii": {
   "status": "Open",
@@ -12741,7 +12741,7 @@
  },
  "him:sealaska-woocheen-family-of-businesses/jobs/cyber-security-intern-sealaska-summer-2027": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:danaher/jobs/field-service-engineer-ii-digital-pathology-chicago-il": {
   "status": "Open",
@@ -12817,7 +12817,7 @@
  },
  "him:advancecare-health-services/jobs/executive-assistant-entry-level": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:onesource-virtual/jobs/managed-payroll-specialist": {
   "status": "Open",
@@ -12833,7 +12833,7 @@
  },
  "him:spieldenner-financial-group/jobs/entry-level-sales-wfh": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:168380": {
   "status": "Open",
@@ -13105,7 +13105,7 @@
  },
  "him:national-general-management-corp/jobs/arity-customer-success-implementation-intern": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:168497": {
   "status": "Open",
@@ -13137,7 +13137,7 @@
  },
  "him:jerry/jobs/remote-sales-associate-retail-service-backgrounds-welcome-6985019510": {
   "status": "Open",
-  "lastSeen": "2026-12-14"
+  "lastSeen": "2026-12-24"
  },
  "him:jerry/jobs/insurance-sales-service-associate-remote-tech-startup-4626871659": {
   "status": "Open",
@@ -13481,11 +13481,11 @@
  },
  "him:glint-tech-solutions-llc/jobs/cyber-security-analyst-grc": {
   "status": "Open",
-  "lastSeen": "2026-12-14"
+  "lastSeen": "2026-12-24"
  },
  "him:alphasense/jobs/security-operations-analyst-ii-1505876876": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:relatient/jobs/information-security-analyst": {
   "status": "Open",
@@ -13513,11 +13513,11 @@
  },
  "him:rockwell-automation/jobs/consulting-analyst-intern-lcs-7364686243": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:american-oncology-network/jobs/compliance-and-accreditation-technician": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:tic-solutions/jobs/audiovisual-field-specialist": {
   "status": "Open",
@@ -13561,7 +13561,7 @@
  },
  "him:fisher-agencies-american-income/jobs/entry-level-management-leadership-and-development-track-1113905242": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:mercury-insurance/jobs/policy-service-agent-i-remote": {
   "status": "Open",
@@ -13637,7 +13637,7 @@
  },
  "him:the-christ-hospital-health-network/jobs/call-center-specialist-msk-navigation-center-jsc-full-time-days": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:aom-infusion/jobs/insurance-coordinator": {
   "status": "Open",
@@ -13749,7 +13749,7 @@
  },
  "him:darkhorse-tech/jobs/tier-1-help-desk-technician-hawaii-standard-time-shift": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:concept-care-solutions/jobs/help-desk-support-specialist": {
   "status": "Open",
@@ -14005,7 +14005,7 @@
  },
  "him:eastman/jobs/reception-telephone-switchboard-experienced-job-nationwide-us": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:corrohealth/jobs/health-information-specialist": {
   "status": "Open",
@@ -14013,7 +14013,7 @@
  },
  "him:davina-group-industrial-supply/jobs/data-processing-specialist-entry-level-davina": {
   "status": "Open",
-  "lastSeen": "2026-12-14"
+  "lastSeen": "2026-12-24"
  },
  "him:phil/jobs/partner-operations-specialist": {
   "status": "Open",
@@ -14061,7 +14061,7 @@
  },
  "him:fisher-agencies-american-income/jobs/remote-sales-with-entry-level-leadership-5367848839": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:168790": {
   "status": "Open",
@@ -14161,7 +14161,7 @@
  },
  "him:keeper-security-inc/jobs/communications-intern": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:sonsio-llc/jobs/claims-specialist-l1": {
   "status": "Open",
@@ -14265,11 +14265,11 @@
  },
  "him:iren/jobs/change-enablement-analyst": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:lemon-io/jobs/infrastructure-security-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:itnova/jobs/threat-hunter": {
   "status": "Open",
@@ -14389,7 +14389,7 @@
  },
  "him:chenega-corporation/jobs/help-desk-technician-tier-3-web-developer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:spotter-labs/jobs/handyman-camera-installer-channahon-il": {
   "status": "Open",
@@ -14397,7 +14397,7 @@
  },
  "him:sourcepass/jobs/service-desk-technician": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:crescendo-ai/jobs/engineering-support-specialist-us": {
   "status": "Open",
@@ -14561,11 +14561,11 @@
  },
  "him:cybersheath/jobs/helpdesk-technician-i-direct-to-tech": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:cybersheath/jobs/helpdesk-technician-ii": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:copilotiq/jobs/it-engineer": {
   "status": "Open",
@@ -14689,7 +14689,7 @@
  },
  "him:vibrant-emotional-health/jobs/technical-support-specialist-i": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:lively/jobs/member-support-associate": {
   "status": "Open",
@@ -14701,7 +14701,7 @@
  },
  "him:american-income-life-insurance-company/jobs/entry-level-management-trainee-remote": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:united-biosource-corporation/jobs/patient-services-coordinator-ii-76647125": {
   "status": "Open",
@@ -14769,11 +14769,11 @@
  },
  "him:ivy-rehab-network/jobs/patient-coordinator": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:ognomy-sleep/jobs/patient-access-representative": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:centra-health/jobs/medical-office-associate-ft-cmg-nationwide": {
   "status": "Open",
@@ -14809,7 +14809,7 @@
  },
  "him:fisher-agencies-american-income/jobs/leadership-development-representative-remote-entry-level": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:169614": {
   "status": "Open",
@@ -14837,11 +14837,11 @@
  },
  "him:qwoted/jobs/customer-support-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:dmi/jobs/training-developer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:nationwide-it-services/jobs/information-management-support-data-analysis-research-and-reporting": {
   "status": "Open",
@@ -14849,7 +14849,7 @@
  },
  "him:matrix-global/jobs/desktop-support-technician": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:guidepoint-security-llc/jobs/sales-operations-specialist-northeast-2291460263": {
   "status": "Open",
@@ -14921,7 +14921,7 @@
  },
  "him:zeigler-auto-group/jobs/junior-data-scientist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:forerunner-technologies/jobs/avaya-noc-support-technician-support-engineer": {
   "status": "Open",
@@ -14961,7 +14961,7 @@
  },
  "him:qualfon/jobs/bilingual-call-center-representative": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:group-o/jobs/benefit-representative-323806818": {
   "status": "Open",
@@ -15029,7 +15029,7 @@
  },
  "rem:2091220": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:169899": {
   "status": "Open",
@@ -15073,7 +15073,7 @@
  },
  "him:zigabyte/jobs/level-1-functional-analyst": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:coterie-insurance/jobs/technology-services-operations-engineer": {
   "status": "Open",
@@ -15085,15 +15085,15 @@
  },
  "him:heartland-business-systems/jobs/internal-it-support-engineer-ii": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:zigabyte/jobs/functional-support-administrator-fsa": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:zigabyte/jobs/level-2-technical-functional-analyst": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:prosites/jobs/onboarding-specialist": {
   "status": "Open",
@@ -15129,7 +15129,7 @@
  },
  "him:little-caesars/jobs/cybersecurity-risk-and-compliance-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:phia-llc/jobs/cybersecurity-analyst-detection-automation-engineering": {
   "status": "Open",
@@ -15165,7 +15165,7 @@
  },
  "him:carenet-health/jobs/bilingual-medical-receptionist-remote": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:national-runaway-safeline/jobs/respite-crisis-services-support-specialist": {
   "status": "Open",
@@ -15213,7 +15213,7 @@
  },
  "him:arthrex/jobs/integration-reliability-technician-i-remote-us-remote": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:coretelligent/jobs/remote-support-engineer-ii-8689707669": {
   "status": "Open",
@@ -15233,15 +15233,15 @@
  },
  "him:cordance/jobs/customer-support-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:green-dot-corporation/jobs/mission-control-operations-systems-support-administrator-night-shift": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:cadwell/jobs/implementation-technician-i": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:netwrix/jobs/technical-support-engineer-oh-or-tx": {
   "status": "Open",
@@ -15333,7 +15333,7 @@
  },
  "him:bitsight/jobs/security-engineer-corporate-security": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:cyber-centaurs/jobs/cyber-forensics-incident-response-analyst": {
   "status": "Open",
@@ -15377,11 +15377,11 @@
  },
  "him:morphworks/jobs/data-integration-specialist-junior-remote": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:matrix-global/jobs/help-desk-support-technician": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:luna-physical-therapy/jobs/patient-onboarding-associate-call-center": {
   "status": "Open",
@@ -15401,7 +15401,7 @@
  },
  "him:gainwell-technologies/jobs/healthcare-contact-center-agent-remote-us-any-city-nc-us-99999": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:advantmed/jobs/remote-contact-center-representative-iha-scheduling-team": {
   "status": "Open",
@@ -15425,7 +15425,7 @@
  },
  "him:vermont-law-and-graduate-school/jobs/operations-associate": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:rexel/jobs/executive-assistant": {
   "status": "Open",
@@ -15433,7 +15433,7 @@
  },
  "him:job-duck/jobs/v105-legal-administrative-assistant": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:tier3md/jobs/data-entry-specialist": {
   "status": "Open",
@@ -15561,7 +15561,7 @@
  },
  "him:sharp-performance/jobs/it-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:the-nielsen-company/jobs/it-support-specialist-ii": {
   "status": "Open",
@@ -15573,19 +15573,19 @@
  },
  "him:johns-hopkins-university/jobs/regulatory-specialist-ii-school-of-medicine-office-of-clinical-trials": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:us-cloud/jobs/desktop-administrator": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:das-health/jobs/network-operations-center-noc-analyst": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:arine/jobs/technical-support-analyst": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:columbus/jobs/evolve-integration-consultant": {
   "status": "Open",
@@ -15601,7 +15601,7 @@
  },
  "him:sinch/jobs/911-technical-analyst": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:sutherland/jobs/customer-service-representatives-streaming-services": {
   "status": "Open",
@@ -15649,7 +15649,7 @@
  },
  "him:onesource-virtual/jobs/payroll-tax-case-administrator": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:assist-world/jobs/customer-service-representative-184235899": {
   "status": "Open",
@@ -15657,15 +15657,15 @@
  },
  "him:teaching-strategies-llc/jobs/partner-success-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:icw-group/jobs/product-business-support-specialist-commercial-lines": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:resultant/jobs/security-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:prointegrate/jobs/cybersecurity-challenge-expert": {
   "status": "Open",
@@ -15673,11 +15673,11 @@
  },
  "him:mks2-technologies/jobs/junior-dataops-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:midi-health/jobs/patient-service-representative-clinical": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:fisher-agencies-american-income/jobs/remote-virtual-sales-leadership-position": {
   "status": "Open",
@@ -15689,7 +15689,7 @@
  },
  "him:loss-prevention-services/jobs/customer-service-representatives-remote": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:the-cigna-group/jobs/enrollment-billing-associate-representative-evernorth-remote": {
   "status": "Open",
@@ -15709,31 +15709,31 @@
  },
  "him:motum/jobs/executive-assistant-4845531324": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:states-united-democracy/jobs/project-associate-strategy-partnerships": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:autodesk/jobs/executive-assistant-apm": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:mill-city-medical-group/jobs/medical-records-clerk": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:torus-inc/jobs/crm-data-coordinator": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:cu-medicine/jobs/medical-coding-assistant-1137730745": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:uoh-ups-inc-ohio/jobs/admin-assoc-ii-brokerage-tue-fri-9a-530p-sat-7a-330p-remote-local": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:trc-global-mobility-inc-an-employee-owned-company/jobs/korean-english-bilingual-employee-relocation-specialist-training-provided": {
   "status": "Open",
@@ -15757,19 +15757,19 @@
  },
  "him:ut-health-san-antonio/jobs/clinical-is-anlst-prelude-grandcentral-epic-inter": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:eftsure/jobs/solutions-consultant-sap": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:home-depot-u-s-a-inc/jobs/gcc-csr-post-sale-support-19-25-hr-10-00-incentive-after-6-mos": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:tactacam/jobs/customer-service-representative": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:henryscheins/jobs/ascend-pms-trainer": {
   "status": "Open",
@@ -15777,11 +15777,11 @@
  },
  "him:wex/jobs/customer-service-specialist-french-bilingual": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:gainwell-technologies/jobs/healthcare-contact-center-agent-remote-us-any-city-tx-us-99999": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:appliedvr-inc/jobs/patient-support-associate": {
   "status": "Open",
@@ -15793,7 +15793,7 @@
  },
  "him:centurylink/jobs/customer-engagement-shareed-services-associate-ii-remote-us": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:check-point-software/jobs/incident-response-analyst-5782912586": {
   "status": "Open",
@@ -15805,11 +15805,11 @@
  },
  "him:netfor-inc/jobs/level1-technical-support-specialist-remote-90-day-contract": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:republic-services/jobs/remote-call-center-business-sales-rep-23-65hr-central-hours": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:alliant-insurance-services-inc/jobs/alliant-summer-intern": {
   "status": "Open",
@@ -15821,7 +15821,7 @@
  },
  "him:judi-health/jobs/hr-project-specialist-3-month-contract": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:170487": {
   "status": "Open",
@@ -15905,83 +15905,83 @@
  },
  "him:backlight/jobs/support-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:security-mutual-life/jobs/technical-services-associate-trainee": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:unisys/jobs/systems-engineer-incident-response-support-team-overnight-shift": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:unisys/jobs/system-engineer-incident-response-support-team": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:ravyx/jobs/technical-support-agent-l1": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:autorabit-holding-inc/jobs/customer-support-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:ooma/jobs/wholesale-voip-operations-and-support-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:ooma/jobs/implementation-specialist-6444259056": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:conduent/jobs/remote-technical-customer-service-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:cherokeefederal/jobs/engineering-drawings": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:palmettogba/jobs/medical-reviewer-ii-palmetto-gba": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:the-standard/jobs/client-support-associate-i": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:the-ssi-group-llc/jobs/client-administrator-5069090866": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:university-of-miami/jobs/contact-center-associate-3": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:the-suddath-companies/jobs/customer-support-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:voya-financial/jobs/customer-contact-center-representative-lcm-2-2-2027": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:ahead/jobs/security-analyst-vulnerability-management": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:soteria/jobs/mdr-consultant": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:ensemble-health-partners/jobs/iam-analyst-client-access": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:sky-zone/jobs/hris-analyst-workday": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:center-for-internet-security-inc/jobs/strategic-program-specialist-commercial-facilities-and-public-events-remote": {
   "status": "Open",
@@ -15993,15 +15993,15 @@
  },
  "him:harmonic/jobs/field-service-engineer": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:state-collection-service-inc/jobs/health-care-customer-service-representative-5336543843": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:labcorp/jobs/labcorp-genetics-customer-service-support-representative-ii-remote-2759380155": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:savista/jobs/patient-responsibility-accounts-receivable-representative-i": {
   "status": "Open",
@@ -16009,11 +16009,11 @@
  },
  "him:american-income-life-insurance-company/jobs/benefits-specialist-remote-full-training-provided": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:fortive/jobs/associate-inside-sales-representative-aisr": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:providence/jobs/call-center-representative-call-center": {
   "status": "Open",
@@ -16021,35 +16021,35 @@
  },
  "him:molina-healthcare/jobs/representative-support-center-remote-8647377315": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:rentokil/jobs/customer-retention-representative": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:washington-university-in-st-louis/jobs/assistant-vice-chancellor-for-state-relations-office-of-government-and-communi": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:binus-university/jobs/virtual-records-management-assistant": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:compassion-international/jobs/business-support-specialist-i": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:transgender-law-center/jobs/administrative-specialist": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:tradewater/jobs/methane-administrative-associate": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:gordon-brothers/jobs/sales-procurement-inventory-coordinator": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:clevelandcliniclondon/jobs/timekeeper": {
   "status": "Open",
@@ -16057,27 +16057,27 @@
  },
  "him:highmark-health/jobs/coder-outpatient": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:shields-health-solutions/jobs/pharmacy-technician-refill-calls-6731781223": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:cor-financial-partners/jobs/entry-level-financial-advisor-training-provided-9032082377": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:adt/jobs/remote-retention-outbound-specialist-at-risk": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:emc-insurance/jobs/rating-associate-commercial-lines": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "him:spieldenner-financial-group/jobs/entry-level-sales-wfh-817773666": {
   "status": "Open",
-  "lastSeen": "2026-12-23"
+  "lastSeen": "2026-12-24"
  },
  "jcy:170850": {
   "status": "Open",
@@ -16146,5 +16146,253 @@
  "jcy:170581": {
   "status": "Open",
   "lastSeen": "2026-12-23"
+ },
+ "him:mks2-technologies/jobs/it-help-desk-specialist": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:briljent/jobs/help-desk-specialist-7491858752": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:davina-group-industrial-supply/jobs/it-help-desk-agent-entry-level-remote": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:compass-group-be/jobs/field-systems-engineer-remote-chicago-il-us-remote": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:higher-logic/jobs/technical-support-specialist-8440221244": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:teleperformance-com/jobs/sales-and-service-support": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:fortinet-federal/jobs/advanced-support-engineer": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:heartbeat-health/jobs/patient-experience-coordinator-central-time-7087763540": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:distrokid/jobs/customer-support-escalation-specialist": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:nationsbenefits-llc/jobs/member-experience-advisor": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:papa-com/jobs/consumer-experience-specialist": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:davinci-virtual-llc/jobs/virtual-client-specialist": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:natera/jobs/regional-customer-support-specialist-temp-to-hire-opportunity": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:leland/jobs/growth-ops-intern-courses-events": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171146": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:bcs365/jobs/information-security-analyst-i-2nd-shift": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:beyondtrust/jobs/cyber-defense-engineer": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:chainlink-labs/jobs/security-assurance-engineer-4298339525": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:orbia/jobs/information-security-coordinator-vestolit-tlalnepantla-mex-mx-54040": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:orbia/jobs/koura-information-security-coordinator-tn-us": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:guidepoint-security-llc/jobs/product-marketing-intern-gpsu": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:sentinelone/jobs/legal-intern": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171145": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:miratech/jobs/junior-ai-automation-engineer": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:crawford-company/jobs/customer-experience-advocate-4114287245": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:conduent/jobs/benefits-call-center-representative-4483168637": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:advanced-rx-llc/jobs/call-center-representative-patient-service-and-sales-2974303193": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:gainwell-technologies/jobs/healthcare-contact-center-agent-remote-us-any-city-fl-us-99999-5235368924": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:gainwell-technologies/jobs/call-center-healthcare-representative-remote-us-any-city-wi-us-99999": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:sixt/jobs/rental-sales-agent": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:wonderly/jobs/home-improvement-inside-sales-rep-3829106042": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:better-car-people-1/jobs/bilingual-service-bdc-agent-inbound-remote": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:revcycle/jobs/bilingual-collection-representative-tn": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:evergreen-nephrology/jobs/pharmacy-care-coordinator-contract-to-perm": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:revcycle/jobs/bilingual-collection-representative-ga": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171139": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:respro-health/jobs/medical-assistant": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:veta-virtual/jobs/executive-assistant-bookkeeping-support": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:legion-health/jobs/remote-patient-experience-operations-medical-virtual-assistant-backed-by-y-comb-405239224": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:fox-hill-entertainment-llc/jobs/virtual-administrative-assistant": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:orbia/jobs/dura-line-contract-hr-administrative-assistant-tn-us": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:washington-university-in-st-louis/jobs/project-program-coordinator-infectious-disease": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:family-children-s-services/jobs/data-specialist": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:hire-hangar/jobs/administrative-coordinator-energy-rebates-4494507938": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:red-hawk-technologies/jobs/ai-engineer-entry-level": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "him:davina-group-industrial-supply/jobs/data-processing-specialist-entry-level": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171194": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171193": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171157": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171148": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171095": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171082": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171079": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171075": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171070": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171069": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171061": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171060": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171059": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171055": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171046": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
+ },
+ "jcy:171035": {
+  "status": "Open",
+  "lastSeen": "2026-12-24"
  }
 }
