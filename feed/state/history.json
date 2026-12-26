@@ -201,7 +201,7 @@
  },
  "him:job-duck/jobs/v102-receptionist-bilingual-legal-receptionist": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "V102 Receptionist- Bilingual Legal Receptionist",
   "company": "Job Duck",
@@ -641,7 +641,7 @@
  },
  "him:molina-healthcare/jobs/data-analytics-internship-summer-2027-undergraduate": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Data Analytics Internship \u2013 Summer 2027 (Undergraduate)",
   "company": "Molina Healthcare",
@@ -673,7 +673,7 @@
  },
  "him:pmat-inc/jobs/pmat-internship-opportunities-4089840717": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "PMAT Internship Opportunities",
   "company": "PMAT, Inc.",
@@ -681,7 +681,7 @@
  },
  "him:doyensec/jobs/application-security-internship-remote-us-based": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Application Security Internship (Remote: US based)",
   "company": "Doyensec"
@@ -760,14 +760,14 @@
  },
  "him:aptiv/jobs/linux-software-development-intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Linux Software Development Intern",
   "company": "Aptiv"
  },
  "him:clouddfn/jobs/cyber-threat-intelligence-research-intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Cyber Threat Intelligence Research Intern",
   "company": "cloudDFN",
@@ -832,9 +832,10 @@
  "him:info-resume-edge/jobs/full-stack-software-engineer-new-graduates-united-states-3547250624": {
   "firstSeen": "2026-11-03",
   "lastSeen": "2026-12-25",
-  "status": "Open",
+  "status": "Closed",
   "title": "Full-Stack Software Engineer (New graduates: United States)",
-  "company": "Info Resume Edge"
+  "company": "Info Resume Edge",
+  "lastChecked": "2026-12-26"
  },
  "him:edgeq-technologies-private-limited/jobs/junior-data-engineer": {
   "firstSeen": "2026-11-03",
@@ -950,7 +951,7 @@
  },
  "him:mimidentalclinic/jobs/junior-software-engineer": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior Software Engineer",
   "company": "Mimidentalclinic",
@@ -998,7 +999,7 @@
  },
  "him:emetlab/jobs/junior-software-engineer": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior Software Engineer",
   "company": "Emetlab"
@@ -1013,7 +1014,7 @@
  },
  "him:supersourcing/jobs/junior-rpa-developer": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior RPA Developer",
   "company": "Supersourcing",
@@ -1061,7 +1062,7 @@
  },
  "him:ngo-consulting-partners/jobs/junior-software-engineer-qa-automation": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior Software Engineer (QA & Automation)",
   "company": "Ngo Consulting Partners",
@@ -1173,7 +1174,7 @@
  },
  "him:transaction-network-services/jobs/noc-support-engineer": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "NOC Support Engineer",
   "company": "Transaction Network Services"
@@ -1260,7 +1261,7 @@
  },
  "him:global-channel-management-inc/jobs/cpe-network-trouble-shooter": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "CPE Network Trouble Shooter",
   "company": "Global Channel Management, Inc.",
@@ -1268,21 +1269,21 @@
  },
  "him:military-veterans-and-diverse-job-seekers/jobs/noc-technician-100-remote": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "NOC Technician, 100% Remote",
   "company": "Military, Veterans and Diverse Job Seekers"
  },
  "him:mibura-inc/jobs/noc-triage-technician": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "NOC & Triage Technician",
   "company": "Mibura Inc."
  },
  "him:mibura-inc/jobs/network-support-engineer": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Network Support Engineer",
   "company": "Mibura Inc."
@@ -1329,7 +1330,7 @@
  },
  "him:support-tech-llc/jobs/inside-sales-professional": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Inside Sales Professional",
   "company": "Support Tech LLC",
@@ -1337,7 +1338,7 @@
  },
  "him:koniag-government-services/jobs/help-desk-tier-i-support-specialist": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Help Desk Tier I Support Specialist",
   "company": "Koniag Government Services",
@@ -1377,14 +1378,14 @@
  },
  "him:the-ce-shop/jobs/business-intelligence-analyst": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Business Intelligence Analyst",
   "company": "The CE Shop"
  },
  "him:canonical/jobs/associate-linux-support-engineer": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Associate Linux Support Engineer",
   "company": "Canonical",
@@ -1416,7 +1417,7 @@
  },
  "him:upwind-security/jobs/technical-support-specialist": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Technical Support Specialist",
   "company": "Upwind Security"
@@ -1661,7 +1662,7 @@
  },
  "him:legion-health/jobs/remote-patient-access-intake-medical-virtual-assistant-backed-by-y-combinator": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Remote Patient Access & Intake Medical Virtual Assistant (backed by Y Combinator",
   "company": "Legion Health",
@@ -1669,7 +1670,7 @@
  },
  "him:ays-inc/jobs/remote-receptionist": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Remote Receptionist",
   "company": "AYS, Inc.",
@@ -1972,7 +1973,7 @@
  },
  "him:canonical/jobs/junior-ubuntu-software-engineer": {
   "firstSeen": "2026-11-04",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior Ubuntu Software Engineer",
   "company": "Canonical",
@@ -1980,7 +1981,7 @@
  },
  "him:logical-paradigm/jobs/junior-level-quality-assurance-analyst": {
   "firstSeen": "2026-11-04",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior level Quality Assurance Analyst",
   "company": "Logical Paradigm",
@@ -1988,7 +1989,7 @@
  },
  "him:pavago/jobs/technical-support-specialist-8328599365": {
   "firstSeen": "2026-11-04",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Technical Support Specialist",
   "company": "Pavago"
@@ -2411,7 +2412,7 @@
  },
  "him:go-lean-health/jobs/bilingual-virtual-assistant-english-spanish-receptionist-3635601621": {
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Bilingual Virtual Assistant (English/Spanish) Receptionist",
   "company": "Go Lean Health",
@@ -2954,7 +2955,7 @@
  },
  "him:wing-assistant/jobs/customer-service-representative-us": {
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Customer Service Representative (US)",
   "company": "Wing Assistant"
@@ -3605,7 +3606,7 @@
  },
  "rem:1185979": {
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Freelance Writer",
   "company": "IAPWE"
@@ -3619,14 +3620,14 @@
  },
  "rem:1749306": {
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Freelance Copywriter",
   "company": "Coalition Technologies"
  },
  "rem:2091165": {
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Full-Stack Developer",
   "company": "Fluence International, Inc."
@@ -3647,7 +3648,7 @@
  },
  "rem:2086540": {
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Inside Sales Contractor",
   "company": "Credit Wellness, LLC"
@@ -4665,7 +4666,7 @@
  },
  "rem:2091168": {
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "US Remote Patient Care Advocate (Customer Service)",
   "company": "VXI Global Solutions"
@@ -6295,7 +6296,7 @@
  },
  "him:ajaia/jobs/junior-ai-engineer": {
   "firstSeen": "2026-11-10",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior AI Engineer",
   "company": "AJAIA",
@@ -6575,7 +6576,7 @@
  },
  "him:connection/jobs/microsoft-solutions-associate": {
   "firstSeen": "2026-11-11",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Microsoft Solutions Associate",
   "company": "Connection"
@@ -6854,7 +6855,7 @@
  },
  "him:opendor-media/jobs/jr-data-analyst-temporary-mat-leave-coverage": {
   "firstSeen": "2026-11-11",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Jr. Data Analyst (Temporary-Mat Leave Coverage)",
   "company": "OpenDor Media",
@@ -7551,7 +7552,7 @@
  },
  "him:lockheed-martin-corporation/jobs/junior-automation-openshift-engineer": {
   "firstSeen": "2026-11-12",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior Automation & OpenShift Engineer",
   "company": "Lockheed Martin Corporation"
@@ -7669,7 +7670,7 @@
  },
  "him:go-lean-health/jobs/ophthalmology-inbound-calls-appointment-scheduling-1918093973": {
   "firstSeen": "2026-11-12",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Ophthalmology Inbound Calls &  Appointment Scheduling",
   "company": "Go Lean Health"
@@ -7692,7 +7693,7 @@
  },
  "rem:2091171": {
   "firstSeen": "2026-11-12",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Customer Service Representative",
   "company": "ShyftOff"
@@ -8205,7 +8206,7 @@
  },
  "him:navitus-health-solutions/jobs/specialist-ii-pharmacy-relations-9935462104": {
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Specialist II, Pharmacy Relations",
   "company": "Navitus Health Solutions",
@@ -8213,7 +8214,7 @@
  },
  "him:navitus-health-solutions/jobs/specialist-pharmacy-relations": {
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Specialist, Pharmacy Relations",
   "company": "Navitus Health Solutions",
@@ -8647,7 +8648,7 @@
  },
  "him:tantalus-systems/jobs/advanced-application-support-specialist": {
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Advanced Application Support Specialist",
   "company": "Tantalus Systems",
@@ -8727,7 +8728,7 @@
  },
  "him:american-oncology-network/jobs/pharmacy-adherence-technician-4552258411": {
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Pharmacy Adherence Technician",
   "company": "American Oncology Network",
@@ -8879,21 +8880,21 @@
  },
  "him:lightcast/jobs/economic-research-analyst-junior-data-scientist-1089": {
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Economic Research Analyst / Junior Data Scientist - 1089",
   "company": "Lightcast"
  },
  "him:global-channel-management-inc/jobs/data-entry-claims-processor": {
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Data Entry/Claims Processor",
   "company": "Global Channel Management, Inc."
  },
  "him:third-way-health/jobs/patient-care-representative": {
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Patient Care Representative",
   "company": "Third Way Health"
@@ -9465,14 +9466,14 @@
  },
  "him:aretum/jobs/junior-web-developer-engineer-contingent": {
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior Web Developer/Engineer - Contingent",
   "company": "Aretum"
  },
  "him:micro1/jobs/junior-machine-learning-engineer": {
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior Machine Learning Engineer",
   "company": "micro1",
@@ -9480,7 +9481,7 @@
  },
  "him:lyric-inc/jobs/software-engineering-internship": {
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Software Engineering Internship",
   "company": "Lyric, Inc."
@@ -10086,14 +10087,14 @@
  },
  "him:bask-health/jobs/junior-applied-ai-engineer": {
   "firstSeen": "2026-11-16",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior Applied AI Engineer",
   "company": "Bask Health"
  },
  "him:bask-health/jobs/junior-full-stack-engineer": {
   "firstSeen": "2026-11-16",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior Full Stack Engineer",
   "company": "Bask Health"
@@ -11159,7 +11160,7 @@
  },
  "him:my-amazon-guy/jobs/security-administrator-intern": {
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Security Administrator Intern",
   "company": "My Amazon Guy"
@@ -11206,7 +11207,7 @@
  },
  "him:zact/jobs/software-development-engineer-in-test-sdet-us-recent-grad": {
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Software Development Engineer in Test (SDET) \u2013 US Recent Grad",
   "company": "Zact"
@@ -11978,7 +11979,7 @@
  },
  "him:lifelancer/jobs/information-technology-development-program-internship": {
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Information Technology Development Program - Internship",
   "company": "Lifelancer",
@@ -11986,7 +11987,7 @@
  },
  "him:leidos/jobs/network-migration-engineer-jr": {
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Network Migration Engineer-JR",
   "company": "Leidos"
@@ -12025,7 +12026,7 @@
  },
  "him:smile-digital-health/jobs/associate-cloud-engineer": {
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Associate Cloud Engineer",
   "company": "Smile Digital Health"
@@ -12348,7 +12349,7 @@
  },
  "him:bridgepoint-works/jobs/technical-support-representative": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Technical Support Representative",
   "company": "Bridgepoint Works",
@@ -12690,7 +12691,7 @@
  },
  "him:bask-health/jobs/junior-implementation-engineer": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior Implementation Engineer",
   "company": "Bask Health"
@@ -12705,7 +12706,7 @@
  },
  "him:atmosera/jobs/cloud-support-technician": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Cloud Support Technician",
   "company": "Atmosera"
@@ -13241,7 +13242,7 @@
  },
  "him:bridgepoint-works/jobs/it-technician": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "IT Technician",
   "company": "Bridgepoint Works",
@@ -13472,7 +13473,7 @@
  },
  "him:bnsf-railway/jobs/bnsf-tech-summer-intern-2027-remote-us-remote-us-us-76131": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "bnsf tech Summer Intern 2027 (Remote - US) (REMOTE, US, US, 76131)",
   "company": "BNSF Railway"
@@ -13486,14 +13487,14 @@
  },
  "him:american-oncology-network/jobs/trainer-pharmacy-operations-transitions": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Trainer Pharmacy Operations, Transitions",
   "company": "American Oncology Network"
  },
  "him:miller-tanner-associates/jobs/proposals-specialist": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Proposals Specialist",
   "company": "Miller Tanner Associates"
@@ -13652,7 +13653,7 @@
  },
  "him:job-duck/jobs/v104-legal-intake-coordinator": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "V104- Legal Intake Coordinator",
   "company": "Job Duck"
@@ -14414,7 +14415,7 @@
  },
  "him:salvo-health/jobs/medical-assistant-remote": {
   "firstSeen": "2026-11-22",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Medical Assistant, Remote",
   "company": "Salvo Health"
@@ -14904,7 +14905,7 @@
  },
  "him:job-duck/jobs/v104-intake-and-scheduling-specialist": {
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "V104 - Intake and Scheduling Specialist",
   "company": "Job Duck"
@@ -15692,14 +15693,14 @@
  },
  "him:centurylink/jobs/operations-technician-ii-remote-us": {
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Operations Technician II (Remote, US)",
   "company": "CenturyLink"
  },
  "him:sosi/jobs/help-desk-representative": {
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Help Desk Representative",
   "company": "SOSi",
@@ -17074,7 +17075,7 @@
  },
  "him:commonspirit-health/jobs/patient-access-specialist-i": {
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Patient Access Specialist I",
   "company": "CommonSpirit Health"
@@ -18636,7 +18637,7 @@
  },
  "him:ptc/jobs/cloud-services-ops-associate-engineer": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Cloud Services Ops, Associate Engineer",
   "company": "PTC"
@@ -19478,7 +19479,7 @@
  },
  "him:vets2pm/jobs/dod-skillbridge-it-cybersecurity-skillbridge-internship": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "DoD SkillBridge - IT/Cybersecurity SkillBridge Internship\u200b",
   "company": "Vets2PM"
@@ -20332,7 +20333,7 @@
  },
  "him:kgs-technology-group-inc/jobs/junior-software-engineer": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior Software Engineer",
   "company": "KGS Technology Group Inc"
@@ -20588,191 +20589,218 @@
  "him:the-ima-group/jobs/clinical-operations-assistant-remote": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-06",
-  "status": "Open",
+  "status": "Closed",
   "title": "Clinical Operations Assistant- Remote",
-  "company": "The IMA Group"
+  "company": "The IMA Group",
+  "lastChecked": "2026-12-26"
  },
  "him:go-lean-health/jobs/bilingual-back-office-insurance-prior-authorization-6669653082": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-05",
   "status": "Open",
   "title": "Bilingual Back-Office Insurance & Prior Authorization",
-  "company": "Go Lean Health"
+  "company": "Go Lean Health",
+  "lastChecked": "2026-12-26"
  },
  "him:carenet-health/jobs/certified-medical-assistant-remote-1025976328": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-05",
   "status": "Open",
   "title": "Certified Medical Assistant | Remote",
-  "company": "Carenet Health"
+  "company": "Carenet Health",
+  "lastChecked": "2026-12-26"
  },
  "him:victory-staffing/jobs/remote-executive-personal-assistant-ii-45-55per-hour": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-05",
-  "status": "Open",
+  "status": "Removed",
   "title": "REMOTE EXECUTIVE/PERSONAL ASSISTANT II $45-$55Per Hour",
-  "company": "Victory Staffing"
+  "company": "Victory Staffing",
+  "lastChecked": "2026-12-26"
  },
  "him:invicta-software/jobs/remote-administrative-assistant-operations": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-05",
-  "status": "Open",
+  "status": "Closed",
   "title": "Remote Administrative Assistant (Operations)",
-  "company": "Invicta Software"
+  "company": "Invicta Software",
+  "lastChecked": "2026-12-26"
  },
  "him:hii/jobs/remote-dod-travel-specialist-administration-generalist-3-31314-tampa-fl-re": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-05",
-  "status": "Open",
+  "status": "Closed",
   "title": "Remote DoD Travel Specialist (Administration Generalist 3)- 31314 (Tampa, FL, Re",
-  "company": "HII"
+  "company": "HII",
+  "lastChecked": "2026-12-26"
  },
  "him:becker-company/jobs/special-investigation-unit-assistant": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-05",
   "status": "Open",
   "title": "Special Investigation Unit Assistant",
-  "company": "Becker & Company"
+  "company": "Becker & Company",
+  "lastChecked": "2026-12-26"
  },
  "him:activeprospect/jobs/executive-assistant-c-suite": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
   "status": "Open",
   "title": "Executive Assistant (C-Suite)",
-  "company": "ActiveProspect"
+  "company": "ActiveProspect",
+  "lastChecked": "2026-12-26"
  },
  "him:twinhealth/jobs/certified-medical-assistant-temp": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
   "status": "Open",
   "title": "Certified Medical Assistant - Temp",
-  "company": "Twin Health"
+  "company": "Twin Health",
+  "lastChecked": "2026-12-26"
  },
  "him:invicta-software/jobs/remote-office-support-specialist-8065364426": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
-  "status": "Open",
+  "status": "Closed",
   "title": "Remote Office Support Specialist",
-  "company": "Invicta Software"
+  "company": "Invicta Software",
+  "lastChecked": "2026-12-26"
  },
  "him:mercy/jobs/patient-access-representative-remote-4008961715": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-05",
-  "status": "Open",
+  "status": "Closed",
   "title": "Patient Access Representative - Remote",
-  "company": "Mercy"
+  "company": "Mercy",
+  "lastChecked": "2026-12-26"
  },
  "him:guideway-care/jobs/medical-customer-service-representative": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-08",
-  "status": "Open",
+  "status": "Closed",
   "title": "Medical Customer Service Representative",
-  "company": "Guideway Care"
+  "company": "Guideway Care",
+  "lastChecked": "2026-12-26"
  },
  "him:united-biosource-corporation/jobs/fixed-term-coordinating-center-associate": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-05",
   "status": "Open",
   "title": "Fixed-Term Coordinating Center Associate",
-  "company": "United-Biosource-Corporation"
+  "company": "United-Biosource-Corporation",
+  "lastChecked": "2026-12-26"
  },
  "him:carenet-health/jobs/patient-care-coordinator-remote-9091087267": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
-  "status": "Open",
+  "status": "Closed",
   "title": "Patient Care Coordinator | Remote",
-  "company": "Carenet Health"
+  "company": "Carenet Health",
+  "lastChecked": "2026-12-26"
  },
  "him:novalink-solutions-llc/jobs/hr-is-intern": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
-  "status": "Open",
+  "status": "Closed",
   "title": "HR/IS Intern",
-  "company": "Novalink Solutions  LLC"
+  "company": "Novalink Solutions  LLC",
+  "lastChecked": "2026-12-26"
  },
  "him:johns-hopkins-university/jobs/research-assistant-consults-grants-som-neurology": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
   "status": "Open",
   "title": "Research Assistant, Consults & Grants (SOM - Neurology)",
-  "company": "Johns Hopkins University"
+  "company": "Johns Hopkins University",
+  "lastChecked": "2026-12-26"
  },
  "him:anewhealth/jobs/onboarding-specialist-2419183559": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
   "status": "Open",
   "title": "Onboarding Specialist",
-  "company": "AnewHealth"
+  "company": "AnewHealth",
+  "lastChecked": "2026-12-26"
  },
  "him:commonspirit-health/jobs/referral-operations-coordinator": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
-  "status": "Open",
+  "status": "Closed",
   "title": "Referral Operations Coordinator",
-  "company": "CommonSpirit Health"
+  "company": "CommonSpirit Health",
+  "lastChecked": "2026-12-26"
  },
  "him:semmes-murphey-clinic/jobs/data-entry-assistant": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
-  "status": "Open",
+  "status": "Closed",
   "title": "Data Entry Assistant",
-  "company": "Semmes Murphey Clinic"
+  "company": "Semmes Murphey Clinic",
+  "lastChecked": "2026-12-26"
  },
  "him:guardant-health/jobs/reimbursement-specialist-ii-4591086963": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
-  "status": "Open",
+  "status": "Closed",
   "title": "Reimbursement Specialist II",
-  "company": "Guardant Health"
+  "company": "Guardant Health",
+  "lastChecked": "2026-12-26"
  },
  "him:aarp/jobs/scsep-data-analyst": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
-  "status": "Open",
+  "status": "Closed",
   "title": "SCSEP Data Analyst",
-  "company": "AARP"
+  "company": "AARP",
+  "lastChecked": "2026-12-26"
  },
  "him:machinify/jobs/claims-administrator": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
-  "status": "Open",
+  "status": "Closed",
   "title": "Claims Administrator",
-  "company": "Machinify"
+  "company": "Machinify",
+  "lastChecked": "2026-12-26"
  },
  "him:ait-worldwide-logistics/jobs/dispatcher-i": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
-  "status": "Open",
+  "status": "Closed",
   "title": "Dispatcher I",
-  "company": "AIT Worldwide Logistics"
+  "company": "AIT Worldwide Logistics",
+  "lastChecked": "2026-12-26"
  },
  "him:centerwell-senior-primary-care/jobs/intake-coordinator-home-health": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
-  "status": "Open",
+  "status": "Closed",
   "title": "Intake Coordinator Home Health",
-  "company": "CenterWell Senior Primary Care"
+  "company": "CenterWell Senior Primary Care",
+  "lastChecked": "2026-12-26"
  },
  "him:pro-talent-hr/jobs/virtual-experience-associate-work-from-home": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
   "status": "Open",
   "title": "Virtual Experience Associate (Work From Home)",
-  "company": "Pro Talent HR"
+  "company": "Pro Talent HR",
+  "lastChecked": "2026-12-26"
  },
  "him:ourassistants/jobs/accounts-receivable-specialist": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-04",
   "status": "Open",
   "title": "Accounts Receivable Specialist",
-  "company": "OurAssistants"
+  "company": "OurAssistants",
+  "lastChecked": "2026-12-26"
  },
  "him:victory-staffing/jobs/entry-level-data-entry-clerk-45-per-hour": {
   "firstSeen": "2026-12-04",
   "lastSeen": "2026-12-12",
-  "status": "Open",
+  "status": "Removed",
   "title": "Entry-Level Data Entry Clerk$45 per Hour",
-  "company": "Victory Staffing"
+  "company": "Victory Staffing",
+  "lastChecked": "2026-12-26"
  },
  "jcy:167460": {
   "firstSeen": "2026-12-04",
@@ -21022,86 +21050,98 @@
  "him:qbe-llc/jobs/knowledge-center-tier-i-agent": {
   "firstSeen": "2026-12-05",
   "lastSeen": "2026-12-12",
-  "status": "Open",
+  "status": "Closed",
   "title": "Knowledge Center Tier I Agent",
-  "company": "QBE LLC"
+  "company": "QBE LLC",
+  "lastChecked": "2026-12-26"
  },
  "him:charter-impact/jobs/helpdesk-support-technician": {
   "firstSeen": "2026-12-05",
   "lastSeen": "2026-12-16",
-  "status": "Open",
+  "status": "Closed",
   "title": "Helpdesk Support Technician",
-  "company": "Charter Impact"
+  "company": "Charter Impact",
+  "lastChecked": "2026-12-26"
  },
  "him:rt/jobs/bilingual-spanish-client-support-technician": {
   "firstSeen": "2026-12-05",
   "lastSeen": "2026-12-11",
   "status": "Open",
   "title": "Bilingual-Spanish Client Support Technician",
-  "company": "RT\u00b2"
+  "company": "RT\u00b2",
+  "lastChecked": "2026-12-26"
  },
  "him:ochin/jobs/epic-certified-rte-solutions-analyst": {
   "firstSeen": "2026-12-05",
   "lastSeen": "2026-12-05",
   "status": "Open",
   "title": "EPIC CERTIFIED RTE SOLUTIONS ANALYST",
-  "company": "OCHIN"
+  "company": "OCHIN",
+  "lastChecked": "2026-12-26"
  },
  "him:magna5/jobs/tier-2-systems-engineer-fully-remote": {
   "firstSeen": "2026-12-05",
   "lastSeen": "2026-12-05",
   "status": "Open",
   "title": "Tier 2 Systems Engineer - Fully Remote",
-  "company": "Magna5"
+  "company": "Magna5",
+  "lastChecked": "2026-12-26"
  },
  "him:ochin/jobs/epic-ambulatory-solutions-analyst-maintenance": {
   "firstSeen": "2026-12-05",
   "lastSeen": "2026-12-05",
   "status": "Open",
   "title": "EPIC AMBULATORY SOLUTIONS ANALYST- MAINTENANCE",
-  "company": "OCHIN"
+  "company": "OCHIN",
+  "lastChecked": "2026-12-26"
  },
  "him:visiblethread/jobs/technical-support-engineer": {
   "firstSeen": "2026-12-05",
   "lastSeen": "2026-12-05",
-  "status": "Open",
+  "status": "Closed",
   "title": "Technical Support Engineer",
-  "company": "VisibleThread"
+  "company": "VisibleThread",
+  "lastChecked": "2026-12-26"
  },
  "him:tierpoint/jobs/hds-support-analyst": {
   "firstSeen": "2026-12-05",
   "lastSeen": "2026-12-10",
   "status": "Open",
   "title": "HDS Support Analyst",
-  "company": "Tierpoint"
+  "company": "Tierpoint",
+  "lastChecked": "2026-12-26"
  },
  "him:nordic-global/jobs/application-advisor-grand-central": {
   "firstSeen": "2026-12-05",
   "lastSeen": "2026-12-05",
   "status": "Open",
   "title": "Application Advisor - Grand Central",
-  "company": "Nordic Global"
+  "company": "Nordic Global",
+  "lastChecked": "2026-12-26"
  },
  "him:ibility/jobs/provisioning-specialist": {
   "firstSeen": "2026-12-05",
   "lastSeen": "2026-12-06",
   "status": "Open",
   "title": "Provisioning Specialist",
-  "company": "Ibility"
+  "company": "Ibility",
+  "lastChecked": "2026-12-26"
  },
  "him:pointclickcare/jobs/us-software-implementation-consultant-clinical-pharmacy": {
   "firstSeen": "2026-12-05",
   "lastSeen": "2026-12-05",
   "status": "Open",
   "title": "(US) Software Implementation Consultant - Clinical & Pharmacy",
-  "company": "PointClickCare"
+  "company": "PointClickCare",
+  "lastChecked": "2026-12-26"
  },
  "him:university-of-miami/jobs/epic-analyst-anesthesia-optime": {
   "firstSeen": "2026-12-05",
   "lastSeen": "2026-12-05",
   "status": "Open",
   "title": "Epic Analyst, Anesthesia/OpTime",
-  "company": "University of Miami"
+  "company": "University of Miami",
+  "lastChecked": "2026-12-26"
  },
  "him:per-scholas/jobs/instructional-assistant-it-support": {
   "firstSeen": "2026-12-05",
@@ -21245,7 +21285,7 @@
  },
  "him:resolv-global/jobs/remote-patient-scheduling-specialist": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Remote Patient Scheduling Specialist",
   "company": "Resolv.Global"
@@ -21406,7 +21446,7 @@
  },
  "him:talenttekpro/jobs/junior-full-stack-enineer": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior Full stack enineer",
   "company": "TalentTekPro"
@@ -22176,14 +22216,14 @@
  },
  "him:proarch/jobs/cybersecurity-intern-security-consulting": {
   "firstSeen": "2026-12-06",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Cybersecurity Intern - Security Consulting",
   "company": "ProArch"
  },
  "him:electric-power-engineers/jobs/cybersecurity-intern": {
   "firstSeen": "2026-12-06",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Cybersecurity Intern",
   "company": "Electric Power Engineers"
@@ -22638,7 +22678,7 @@
  },
  "him:leidos/jobs/technical-intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Technical Intern",
   "company": "Leidos"
@@ -22659,7 +22699,7 @@
  },
  "him:aspire-technology-partners-llc/jobs/intern-noc-analyst": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Intern - NOC Analyst",
   "company": "Aspire Technology Partners, LLC"
@@ -22757,7 +22797,7 @@
  },
  "him:interface-systems/jobs/security-systems-technicial-support-tues-sat-11-00-8-00pm-cst": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Security Systems Technicial Support - Tues-Sat 11:00 - 8:00pm CST",
   "company": "Interface Systems"
@@ -22918,7 +22958,7 @@
  },
  "him:fisher-agencies-american-income/jobs/leadership-development-representative-entry-level-remote-6987658767": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Leadership Development Representative (Entry-Level, Remote)",
   "company": "Fisher Agencies American Income"
@@ -24010,7 +24050,7 @@
  },
  "him:spieldenner-financial-group/jobs/entry-level-sales-2214119707": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Entry Level Sales",
   "company": "Spieldenner Financial Group"
@@ -24024,7 +24064,7 @@
  },
  "him:fisher-agencies-american-income/jobs/leadership-development-entry-level": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Leadership Development (Entry Level)",
   "company": "Fisher Agencies American Income"
@@ -24080,7 +24120,7 @@
  },
  "him:endsight-com/jobs/it-help-desk-engineer": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "IT Help Desk Engineer",
   "company": "Endsight"
@@ -24276,7 +24316,7 @@
  },
  "him:caci-international-inc/jobs/intelligence-analyst-intern-summer-2027": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Intelligence Analyst Intern - Summer 2027",
   "company": "CACI International Inc"
@@ -24304,7 +24344,7 @@
  },
  "him:honeywell-international-inc/jobs/cyber-security-intern-identity-access-management-iam": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Cyber Security Intern \u2013 Identity & Access Management (IAM)",
   "company": "Honeywell International Inc."
@@ -24346,7 +24386,7 @@
  },
  "him:sealaska-woocheen-family-of-businesses/jobs/cyber-security-intern-sealaska-summer-2027": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Cyber Security Intern (Sealaska) - Summer 2027",
   "company": "Sealaska/Woocheen Family of Businesses"
@@ -24479,7 +24519,7 @@
  },
  "him:advancecare-health-services/jobs/executive-assistant-entry-level": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Executive Assistant (Entry-level)",
   "company": "AdvanceCare Health Services"
@@ -24507,7 +24547,7 @@
  },
  "him:spieldenner-financial-group/jobs/entry-level-sales-wfh": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Entry Level Sales | WFH",
   "company": "Spieldenner Financial Group"
@@ -24983,7 +25023,7 @@
  },
  "him:national-general-management-corp/jobs/arity-customer-success-implementation-intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Arity - Customer Success Implementation Intern",
   "company": "National General Management Corp"
@@ -25039,7 +25079,7 @@
  },
  "him:jerry/jobs/remote-sales-associate-retail-service-backgrounds-welcome-6985019510": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Remote Sales Associate - Retail/Service Backgrounds Welcome!",
   "company": "Jerry"
@@ -25697,14 +25737,14 @@
  },
  "him:rockwell-automation/jobs/consulting-analyst-intern-lcs-7364686243": {
   "firstSeen": "2026-12-13",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Consulting Analyst Intern (LCS)",
   "company": "Rockwell Automation"
  },
  "him:american-oncology-network/jobs/compliance-and-accreditation-technician": {
   "firstSeen": "2026-12-13",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Compliance and Accreditation Technician",
   "company": "American Oncology Network"
@@ -25781,7 +25821,7 @@
  },
  "him:fisher-agencies-american-income/jobs/entry-level-management-leadership-and-development-track-1113905242": {
   "firstSeen": "2026-12-13",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Entry-Level Management - Leadership and Development Track",
   "company": "Fisher Agencies American Income"
@@ -25914,7 +25954,7 @@
  },
  "him:the-christ-hospital-health-network/jobs/call-center-specialist-msk-navigation-center-jsc-full-time-days": {
   "firstSeen": "2026-12-13",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Call Center Specialist - MSK Navigation Center - JSC - Full Time - Days",
   "company": "The Christ Hospital Health Network"
@@ -26110,7 +26150,7 @@
  },
  "him:darkhorse-tech/jobs/tier-1-help-desk-technician-hawaii-standard-time-shift": {
   "firstSeen": "2026-12-14",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Tier 1 Help Desk Technician (Hawaii Standard Time Shift)",
   "company": "Darkhorse Tech"
@@ -26558,7 +26598,7 @@
  },
  "him:eastman/jobs/reception-telephone-switchboard-experienced-job-nationwide-us": {
   "firstSeen": "2026-12-14",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Reception/Telephone/Switchboard - Experienced Job (Nationwide, US)",
   "company": "Eastman"
@@ -26572,7 +26612,7 @@
  },
  "him:davina-group-industrial-supply/jobs/data-processing-specialist-entry-level-davina": {
   "firstSeen": "2026-12-14",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Data Processing Specialist-Entry Level-Davina",
   "company": "Davina Group Industrial Supply"
@@ -26656,7 +26696,7 @@
  },
  "him:fisher-agencies-american-income/jobs/remote-sales-with-entry-level-leadership-5367848839": {
   "firstSeen": "2026-12-14",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Remote Sales with Entry Level Leadership",
   "company": "Fisher Agencies American Income"
@@ -26831,7 +26871,7 @@
  },
  "him:keeper-security-inc/jobs/communications-intern": {
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Communications Intern",
   "company": "Keeper Security, Inc."
@@ -27013,14 +27053,14 @@
  },
  "him:iren/jobs/change-enablement-analyst": {
   "firstSeen": "2026-12-16",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Change Enablement Analyst",
   "company": "IREN"
  },
  "him:lemon-io/jobs/infrastructure-security-engineer": {
   "firstSeen": "2026-12-16",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Infrastructure Security Engineer",
   "company": "lemon.io"
@@ -27230,7 +27270,7 @@
  },
  "him:chenega-corporation/jobs/help-desk-technician-tier-3-web-developer": {
   "firstSeen": "2026-12-16",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Help Desk Technician Tier 3 (Web Developer)",
   "company": "Chenega Corporation"
@@ -27244,7 +27284,7 @@
  },
  "him:sourcepass/jobs/service-desk-technician": {
   "firstSeen": "2026-12-16",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Service Desk Technician",
   "company": "Sourcepass"
@@ -27531,14 +27571,14 @@
  },
  "him:cybersheath/jobs/helpdesk-technician-i-direct-to-tech": {
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Helpdesk Technician I (Direct to Tech)",
   "company": "CyberSheath"
  },
  "him:cybersheath/jobs/helpdesk-technician-ii": {
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Helpdesk Technician II",
   "company": "CyberSheath"
@@ -27755,7 +27795,7 @@
  },
  "him:vibrant-emotional-health/jobs/technical-support-specialist-i": {
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Technical Support Specialist I",
   "company": "Vibrant Emotional Health"
@@ -27776,7 +27816,7 @@
  },
  "him:american-income-life-insurance-company/jobs/entry-level-management-trainee-remote": {
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Entry-Level Management Trainee | Remote",
   "company": "American Income Life Insurance Company"
@@ -27895,14 +27935,14 @@
  },
  "him:ivy-rehab-network/jobs/patient-coordinator": {
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Patient Coordinator",
   "company": "Ivy Rehab Network"
  },
  "him:ognomy-sleep/jobs/patient-access-representative": {
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Patient Access Representative",
   "company": "Ognomy Sleep"
@@ -27965,7 +28005,7 @@
  },
  "him:fisher-agencies-american-income/jobs/leadership-development-representative-remote-entry-level": {
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Leadership Development Representative (Remote, Entry-Level)",
   "company": "Fisher Agencies American Income"
@@ -28014,14 +28054,14 @@
  },
  "him:qwoted/jobs/customer-support-specialist": {
   "firstSeen": "2026-12-18",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Customer Support Specialist",
   "company": "Qwoted"
  },
  "him:dmi/jobs/training-developer": {
   "firstSeen": "2026-12-18",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Training Developer",
   "company": "DMI"
@@ -28035,7 +28075,7 @@
  },
  "him:matrix-global/jobs/desktop-support-technician": {
   "firstSeen": "2026-12-18",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Desktop Support Technician",
   "company": "Matrix Global"
@@ -28161,7 +28201,7 @@
  },
  "him:zeigler-auto-group/jobs/junior-data-scientist": {
   "firstSeen": "2026-12-18",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior Data Scientist",
   "company": "Zeigler Auto Group"
@@ -28231,7 +28271,7 @@
  },
  "him:qualfon/jobs/bilingual-call-center-representative": {
   "firstSeen": "2026-12-18",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Bilingual Call Center Representative",
   "company": "Qualfon"
@@ -28350,7 +28390,7 @@
  },
  "rem:2091220": {
   "firstSeen": "2026-12-18",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Relentlessly Curious Payments Operations Specialist",
   "company": "YNAB"
@@ -28448,7 +28488,7 @@
  },
  "him:heartland-business-systems/jobs/internal-it-support-engineer-ii": {
   "firstSeen": "2026-12-19",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Internal IT Support Engineer II",
   "company": "Heartland Business Systems"
@@ -28525,7 +28565,7 @@
  },
  "him:little-caesars/jobs/cybersecurity-risk-and-compliance-engineer": {
   "firstSeen": "2026-12-19",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Cybersecurity Risk and Compliance Engineer",
   "company": "Little Caesars"
@@ -28588,7 +28628,7 @@
  },
  "him:carenet-health/jobs/bilingual-medical-receptionist-remote": {
   "firstSeen": "2026-12-19",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Bilingual Medical Receptionist | Remote",
   "company": "Carenet Health"
@@ -28672,7 +28712,7 @@
  },
  "him:arthrex/jobs/integration-reliability-technician-i-remote-us-remote": {
   "firstSeen": "2026-12-20",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Integration Reliability Technician I - Remote (US, Remote)",
   "company": "Arthrex"
@@ -28707,7 +28747,7 @@
  },
  "him:cordance/jobs/customer-support-specialist": {
   "firstSeen": "2026-12-20",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Customer Support Specialist",
   "company": "Cordance"
@@ -28721,7 +28761,7 @@
  },
  "him:cadwell/jobs/implementation-technician-i": {
   "firstSeen": "2026-12-20",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Implementation Technician I",
   "company": "Cadwell"
@@ -28882,7 +28922,7 @@
  },
  "him:bitsight/jobs/security-engineer-corporate-security": {
   "firstSeen": "2026-12-20",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Security Engineer - Corporate Security",
   "company": "Bitsight"
@@ -28959,14 +28999,14 @@
  },
  "him:morphworks/jobs/data-integration-specialist-junior-remote": {
   "firstSeen": "2026-12-20",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Data Integration Specialist (Junior) Remote",
   "company": "MorphWorks"
  },
  "him:matrix-global/jobs/help-desk-support-technician": {
   "firstSeen": "2026-12-20",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Help Desk Support Technician",
   "company": "Matrix Global"
@@ -29281,7 +29321,7 @@
  },
  "him:sharp-performance/jobs/it-specialist": {
   "firstSeen": "2026-12-21",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "IT Specialist",
   "company": "Sharp Performance"
@@ -29309,21 +29349,21 @@
  },
  "him:us-cloud/jobs/desktop-administrator": {
   "firstSeen": "2026-12-21",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Desktop Administrator",
   "company": "US Cloud"
  },
  "him:das-health/jobs/network-operations-center-noc-analyst": {
   "firstSeen": "2026-12-21",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Network Operations Center (NOC) Analyst",
   "company": "DAS Health"
  },
  "him:arine/jobs/technical-support-analyst": {
   "firstSeen": "2026-12-21",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Technical Support Analyst",
   "company": "Arine"
@@ -29351,7 +29391,7 @@
  },
  "him:sinch/jobs/911-technical-analyst": {
   "firstSeen": "2026-12-21",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "911 Technical Analyst",
   "company": "Sinch"
@@ -29463,7 +29503,7 @@
  },
  "him:resultant/jobs/security-engineer": {
   "firstSeen": "2026-12-21",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Security Engineer",
   "company": "Resultant"
@@ -29477,7 +29517,7 @@
  },
  "him:mks2-technologies/jobs/junior-dataops-engineer": {
   "firstSeen": "2026-12-21",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior DataOps Engineer",
   "company": "MKS2 Technologies"
@@ -29666,7 +29706,7 @@
  },
  "him:gainwell-technologies/jobs/healthcare-contact-center-agent-remote-us-any-city-tx-us-99999": {
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Healthcare Contact Center Agent - Remote US (Any city, TX, US, 99999)",
   "company": "Gainwell Technologies"
@@ -29708,7 +29748,7 @@
  },
  "him:netfor-inc/jobs/level1-technical-support-specialist-remote-90-day-contract": {
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Level1 Technical Support Specialist - Remote - 90 Day Contract",
   "company": "Netfor, Inc."
@@ -29883,21 +29923,21 @@
  },
  "him:backlight/jobs/support-specialist": {
   "firstSeen": "2026-12-23",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Support Specialist",
   "company": "Backlight"
  },
  "him:security-mutual-life/jobs/technical-services-associate-trainee": {
   "firstSeen": "2026-12-23",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Technical Services Associate Trainee",
   "company": "Security Mutual Life"
  },
  "him:unisys/jobs/systems-engineer-incident-response-support-team-overnight-shift": {
   "firstSeen": "2026-12-23",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Systems Engineer - Incident Response Support Team (OVERNIGHT SHIFT)",
   "company": "Unisys"
@@ -29911,7 +29951,7 @@
  },
  "him:ravyx/jobs/technical-support-agent-l1": {
   "firstSeen": "2026-12-23",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Technical Support Agent, L1",
   "company": "Ravyx"
@@ -29925,7 +29965,7 @@
  },
  "him:ooma/jobs/wholesale-voip-operations-and-support-engineer": {
   "firstSeen": "2026-12-23",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Wholesale VoIP Operations and Support Engineer",
   "company": "Ooma"
@@ -29974,7 +30014,7 @@
  },
  "him:university-of-miami/jobs/contact-center-associate-3": {
   "firstSeen": "2026-12-23",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Contact Center Associate 3",
   "company": "University of Miami"
@@ -30037,14 +30077,14 @@
  },
  "him:harmonic/jobs/field-service-engineer": {
   "firstSeen": "2026-12-23",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Field Service Engineer",
   "company": "Harmonic"
  },
  "him:state-collection-service-inc/jobs/health-care-customer-service-representative-5336543843": {
   "firstSeen": "2026-12-23",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Health Care Customer Service Representative",
   "company": "State Collection Service Inc"
@@ -30086,7 +30126,7 @@
  },
  "him:molina-healthcare/jobs/representative-support-center-remote-8647377315": {
   "firstSeen": "2026-12-23",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Representative, Support Center - Remote",
   "company": "Molina Healthcare"
@@ -30163,7 +30203,7 @@
  },
  "him:cor-financial-partners/jobs/entry-level-financial-advisor-training-provided-9032082377": {
   "firstSeen": "2026-12-23",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Entry-Level Financial Advisor | Training Provided",
   "company": "COR Financial Partners"
@@ -30184,7 +30224,7 @@
  },
  "him:spieldenner-financial-group/jobs/entry-level-sales-wfh-817773666": {
   "firstSeen": "2026-12-23",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Entry Level Sales (WFH)",
   "company": "Spieldenner Financial Group"
@@ -30310,28 +30350,28 @@
  },
  "him:mks2-technologies/jobs/it-help-desk-specialist": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "IT Help Desk Specialist",
   "company": "MKS2 Technologies"
  },
  "him:briljent/jobs/help-desk-specialist-7491858752": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Help Desk Specialist",
   "company": "Briljent"
  },
  "him:davina-group-industrial-supply/jobs/it-help-desk-agent-entry-level-remote": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "IT Help Desk Agent \u2014 Entry Level Remote",
   "company": "Davina Group Industrial Supply"
  },
  "him:compass-group-be/jobs/field-systems-engineer-remote-chicago-il-us-remote": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "FIELD SYSTEMS ENGINEER-REMOTE (CHICAGO, IL, US, REMOTE)",
   "company": "Compass Group"
@@ -30345,7 +30385,7 @@
  },
  "him:teleperformance-com/jobs/sales-and-service-support": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Sales and Service Support",
   "company": "teleperformance.com"
@@ -30415,49 +30455,49 @@
  },
  "him:bcs365/jobs/information-security-analyst-i-2nd-shift": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Information Security Analyst, I (2nd Shift)",
   "company": "BCS365"
  },
  "him:beyondtrust/jobs/cyber-defense-engineer": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Cyber Defense Engineer",
   "company": "BeyondTrust"
  },
  "him:chainlink-labs/jobs/security-assurance-engineer-4298339525": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Security Assurance Engineer",
   "company": "Chainlink Labs"
  },
  "him:orbia/jobs/information-security-coordinator-vestolit-tlalnepantla-mex-mx-54040": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Information Security Coordinator - Vestolit (Tlalnepantla, MEX, MX, 54040)",
   "company": "Orbia"
  },
  "him:orbia/jobs/koura-information-security-coordinator-tn-us": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Koura - Information Security Coordinator (TN, US)",
   "company": "Orbia"
  },
  "him:guidepoint-security-llc/jobs/product-marketing-intern-gpsu": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Product Marketing Intern - GPSU",
   "company": "GuidePoint Security LLC"
  },
  "him:sentinelone/jobs/legal-intern": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Legal Intern",
   "company": "SentinelOne"
@@ -30471,7 +30511,7 @@
  },
  "him:miratech/jobs/junior-ai-automation-engineer": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Junior AI Automation Engineer",
   "company": "Miratech"
@@ -30485,28 +30525,28 @@
  },
  "him:conduent/jobs/benefits-call-center-representative-4483168637": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Benefits Call Center Representative",
   "company": "Conduent"
  },
  "him:advanced-rx-llc/jobs/call-center-representative-patient-service-and-sales-2974303193": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Call Center Representative - Patient Service and Sales",
   "company": "Advanced RX LLC"
  },
  "him:gainwell-technologies/jobs/healthcare-contact-center-agent-remote-us-any-city-fl-us-99999-5235368924": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Healthcare Contact Center Agent - Remote US (Any city, FL, US, 99999)",
   "company": "Gainwell Technologies"
  },
  "him:gainwell-technologies/jobs/call-center-healthcare-representative-remote-us-any-city-wi-us-99999": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Call Center Healthcare Representative - Remote US (Any city, WI, US, 99999)",
   "company": "Gainwell Technologies"
@@ -30527,28 +30567,28 @@
  },
  "him:better-car-people-1/jobs/bilingual-service-bdc-agent-inbound-remote": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Bilingual Service BDC Agent (Inbound) \u2013 Remote",
   "company": "Better-Car-People-1"
  },
  "him:revcycle/jobs/bilingual-collection-representative-tn": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Bilingual Collection Representative (TN)",
   "company": "RevCycle"
  },
  "him:evergreen-nephrology/jobs/pharmacy-care-coordinator-contract-to-perm": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Pharmacy Care Coordinator (Contract to Perm)",
   "company": "Evergreen Nephrology"
  },
  "him:revcycle/jobs/bilingual-collection-representative-ga": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Bilingual Collection Representative (GA)",
   "company": "RevCycle"
@@ -30618,14 +30658,14 @@
  },
  "him:red-hawk-technologies/jobs/ai-engineer-entry-level": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "AI Engineer (Entry Level)",
   "company": "Red Hawk Technologies"
  },
  "him:davina-group-industrial-supply/jobs/data-processing-specialist-entry-level": {
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Data Processing Specialist \u2014 Entry Level",
   "company": "Davina Group Industrial Supply"
@@ -30744,140 +30784,140 @@
  },
  "him:gainwell-technologies/jobs/healthcare-customer-service-representative-remote-us-any-city-fl-us-99999": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Healthcare Customer Service Representative - Remote US (Any city, FL, US, 99999)",
   "company": "Gainwell Technologies"
  },
  "him:prosites/jobs/customer-support-representative": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Customer Support Representative",
   "company": "ProSites"
  },
  "him:nordic-global/jobs/epic-ambulatory-analyst-ii": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Epic Ambulatory Analyst II",
   "company": "Nordic Global"
  },
  "him:aurora-healthcare/jobs/it-service-desk-analyst-i": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "IT Service Desk Analyst I",
   "company": "Aurora Healthcare"
  },
  "him:merative/jobs/analyst-technical-support-engineering": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Analyst, Technical Support Engineering",
   "company": "Merative"
  },
  "him:medical-informatics-corp/jobs/support-analyst": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Support Analyst",
   "company": "Medical Informatics Corp"
  },
  "him:ptc/jobs/associate-cloud-operations-and-quality-engineer": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Associate Cloud Operations and Quality Engineer",
   "company": "PTC"
  },
  "him:urbanex/jobs/front-desk-receptionist": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Front Desk Receptionist",
   "company": "Urbanex"
  },
  "him:teleperformance-com/jobs/customer-service-representative": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Customer Service Representative",
   "company": "teleperformance.com"
  },
  "him:teleperformance-com/jobs/pre-licensed-customer-service-representative-remote": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Pre-Licensed Customer Service Representative - Remote",
   "company": "teleperformance.com"
  },
  "him:ge-healthcare/jobs/connectivity-leader": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Connectivity Leader",
   "company": "GE HealthCare"
  },
  "him:rainfocus/jobs/client-care-analyst": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Client Care Analyst",
   "company": "RainFocus"
  },
  "him:mayo-clinic/jobs/intern-undergraduate": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Intern-Undergraduate",
   "company": "Mayo Clinic"
  },
  "him:university-of-miami/jobs/workday-digital-experience-product-owner": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Workday Digital Experience Product Owner",
   "company": "University of Miami"
  },
  "him:kravet-inc/jobs/digital-support-specialist": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Digital Support Specialist",
   "company": "Kravet Inc."
  },
  "him:oneforma/jobs/operations-analyst-6056453562": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Operations Analyst",
   "company": "OneForma"
  },
  "him:keeper-security-inc/jobs/technical-implementation-specialist": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Technical Implementation Specialist",
   "company": "Keeper Security, Inc."
  },
  "him:motorola-solutions/jobs/support-analyst-level-2-us-remote": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Support Analyst Level 2 (US Remote)",
   "company": "Motorola Solutions"
  },
  "him:mks2-technologies/jobs/nice-cxone-engineer": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "NICE CXone Engineer",
   "company": "MKS2 Technologies"
  },
  "him:revenuebase-inc/jobs/customer-engineer": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Customer Engineer",
   "company": "RevenueBase Inc"
@@ -30891,14 +30931,14 @@
  },
  "him:sales-partners/jobs/virtual-customer-assistant": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Virtual Customer Assistant",
   "company": "Sales Partners"
  },
  "him:teleperformance-com/jobs/customer-service-specialist-work-at-home": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Customer Service Specialist - Work at Home",
   "company": "teleperformance.com"
@@ -30912,7 +30952,7 @@
  },
  "him:carnival-corporation/jobs/air-customer-service-after-hours-agent": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Air Customer Service After Hours Agent",
   "company": "Carnival Corporation"
@@ -30933,7 +30973,7 @@
  },
  "him:coopersurgical/jobs/service-support-specialist-i": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Service & Support Specialist I",
   "company": "CooperSurgical"
@@ -30947,7 +30987,7 @@
  },
  "him:adapthealth/jobs/patient-services-representative": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Patient Services Representative",
   "company": "AdaptHealth"
@@ -30989,28 +31029,28 @@
  },
  "him:phoenix-cyber/jobs/cybersecurity-analyst-job-id-20261223az": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Cybersecurity Analyst [JOB ID 20261223AZ]",
   "company": "Phoenix Cyber"
  },
  "him:quilr-inc/jobs/malware-reverse-engineering-researcher": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Malware & Reverse Engineering Researcher",
   "company": "Quilr Inc."
  },
  "him:quilr-inc/jobs/ai-threat-intelligence-researcher": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "AI Threat Intelligence Researcher",
   "company": "Quilr Inc."
  },
  "him:shady-grove-fertility/jobs/cybersecurity-analyst": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Cybersecurity Analyst",
   "company": "Shady Grove Fertility"
@@ -31024,28 +31064,28 @@
  },
  "him:us-fertility/jobs/cybersecurity-analyst": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Cybersecurity Analyst",
   "company": "US Fertility"
  },
  "him:nowsecure/jobs/pentester": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Pentester",
   "company": "NowSecure"
  },
  "him:hii/jobs/part-time-intelligence-sme-31598-monterey-ca-remote-united-states": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Part Time Intelligence SME - 31598 (Monterey, CA, Remote, United States)",
   "company": "HII"
  },
  "him:nemean-solutions/jobs/cybersecurity-analyst-c-cnic": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Cybersecurity Analyst (C) - CNIC",
   "company": "Nemean Solutions"
@@ -31059,7 +31099,7 @@
  },
  "him:jonas-software/jobs/customer-support-advisor": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Customer Support Advisor",
   "company": "Jonas Software"
@@ -31080,7 +31120,7 @@
  },
  "him:pharmacentra-llc/jobs/member-services-representative": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Member Services Representative",
   "company": "PharmaCentra, LLC"
@@ -31094,7 +31134,7 @@
  },
  "him:assist-world/jobs/bilingual-customer-service-administrative-coordinator": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Bilingual Customer Service & Administrative Coordinator",
   "company": "Assist World"
@@ -31108,224 +31148,224 @@
  },
  "him:cardinal-health/jobs/representative-ii-customer-care-order-placement-1159405171": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Representative II, Customer Care Order Placement",
   "company": "Cardinal Health"
  },
  "him:revcycle/jobs/bilingual-collection-representative-wi": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Bilingual Collection Representative (WI)",
   "company": "RevCycle"
  },
  "him:job-duck/jobs/v101-legal-executive-assistant-7310803501": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "V101 - Legal Executive Assistant",
   "company": "Job Duck"
  },
  "him:sanguine-biosciences/jobs/executive-administrator": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Executive Administrator",
   "company": "Sanguine Biosciences"
  },
  "him:gradient/jobs/special-project-coordinator-part-time-consultant": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Special Project Coordinator - Part-Time Consultant",
   "company": "Gradient"
  },
  "him:devoted-health/jobs/practice-associate": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Practice Associate",
   "company": "Devoted Health"
  },
  "him:porch-group/jobs/virtual-assistant-i": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Virtual Assistant I",
   "company": "Porch Group"
  },
  "him:wesco/jobs/project-coordinator-grid-services": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Project Coordinator (Grid Services)",
   "company": "Wesco"
  },
  "him:the-ima-group/jobs/clinical-operations-assistant-remote-temporary": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Clinical Operations Assistant- Remote - Temporary",
   "company": "The IMA Group"
  },
  "him:job-duck/jobs/v105-remote-legal-assistant": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "V105 - Remote Legal Assistant",
   "company": "Job Duck"
  },
  "him:luudo-llc/jobs/executive-assistant-to-the-founder-operations-outreach": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Executive Assistant to the Founder \u2013 Operations & Outreach",
   "company": "Luudo LLC"
  },
  "him:job-duck/jobs/v105-legal-client-services-assistant": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "V105 - Legal Client Services Assistant",
   "company": "Job Duck"
  },
  "him:uw-health/jobs/program-coordinator-workforward-remote-50-domestic-travel-required": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Program Coordinator, WorkForward - (Remote, 50% Domestic Travel Required)",
   "company": "UW Health"
  },
  "him:titan-facility-services/jobs/data-entry-operator": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Data Entry Operator",
   "company": "Titan Facility Services"
  },
  "him:meteor-education/jobs/executive-assistant": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Executive Assistant",
   "company": "Meteor Education"
  },
  "him:leading-now/jobs/operations-associate": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Operations Associate",
   "company": "Leading NOW"
  },
  "him:svh-travel/jobs/customer-service": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Customer Service",
   "company": "SVH Travel"
  },
  "him:walmart-com/jobs/usa-executive-assistant": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "(USA) Executive Assistant",
   "company": "Walmart - Internal"
  },
  "him:mercy/jobs/patient-access-representative-remote": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Patient Access Representative Remote",
   "company": "Mercy"
  },
  "him:mercy/jobs/patient-access-representative-non-exempt-7115681518": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Patient Access Representative (Non-Exempt)",
   "company": "Mercy"
  },
  "him:elevate-reach/jobs/virtual-receptionist": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Virtual Receptionist",
   "company": "Elevate Reach"
  },
  "him:svh-travel/jobs/customer-support-wfh": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Customer Support - WFH",
   "company": "SVH Travel"
  },
  "him:svh-travel/jobs/customer-service-work-from-home": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Customer Service - Work From Home",
   "company": "SVH Travel"
  },
  "him:ovationhc/jobs/specialist-cash-posting-7991725244": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Specialist, Cash Posting",
   "company": "QHR"
  },
  "him:svh-travel/jobs/data-entry-clerk": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Data Entry Clerk",
   "company": "SVH Travel"
  },
  "him:the-davey-tree-expert-company/jobs/uam-utility-designer-2-make-ready-engineering-remote-richfield-oh-us-442": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "UAM Utility Designer 2 | Make Ready Engineering | Remote (Richfield, OH, US, 442",
   "company": "The Davey Tree Expert Company"
  },
  "him:prosperity-home-mortgage-llc/jobs/licensed-mortgage-associate": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Licensed Mortgage Associate",
   "company": "Prosperity Home Mortgage, LLC"
  },
  "him:urbanex/jobs/data-entry-clerk-remote": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Data Entry Clerk Remote",
   "company": "Urbanex"
  },
  "him:corrohealth/jobs/records-coordinator-medical-records-remote": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Records Coordinator (Medical Records) - Remote",
   "company": "CorroHealth"
  },
  "him:talented-advisors/jobs/e3n-fractional-ssat-reviewer": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "E3n -Fractional SSAT Reviewer",
   "company": "TalentED Advisors"
  },
  "him:accra/jobs/scheduling-specialist": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Scheduling Specialist",
   "company": "Accra"
  },
  "him:svh-travel/jobs/data-entry-work-from-home": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Data Entry - Work From Home",
   "company": "SVH Travel"
@@ -31339,7 +31379,7 @@
  },
  "him:rhycon/jobs/founding-sales-development-representative-sdr-us-based-only": {
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-25",
+  "lastSeen": "2026-12-26",
   "status": "Open",
   "title": "Founding Sales Development Representative (SDR) \u2013 US-based only",
   "company": "Rhycon"
@@ -31448,5 +31488,446 @@
   "status": "Open",
   "title": "llinois | Addiction Counselor | Telehealth",
   "company": "Affect"
+ },
+ "him:unisys/jobs/associate-systems-admin": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Associate Systems Admin",
+  "company": "Unisys"
+ },
+ "him:demand-drive-solutions-llc/jobs/microsoft-business-central-functional-consultant": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Microsoft Business Central Functional Consultant",
+  "company": "Demand Drive Solutions LLC"
+ },
+ "him:ao-central/jobs/remote-benefits-enrollment-representative": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Benefits Enrollment Representative",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-client-solutions-representative": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Client Solutions Representative",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/part-time-client-experience-specialist-remote": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Part-Time Client Experience Specialist - Remote",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-client-services-representative-flexible-schedule": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Client Services Representative | Flexible Schedule",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-client-engagement-specialist": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Client Engagement Specialist",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/member-care-representative-work-from-home": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Member Care Representative - Work From Home",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/protection-services-representative-remote": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Protection Services Representative - Remote",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-client-service-representative-training-provided": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Client Service Representative (Training Provided)",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/part-time-virtual-benefits-advisor": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Part-Time Virtual Benefits Advisor",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-benefits-guidance-specialist": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Benefits Guidance Specialist",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-benefits-coverage-coordinator": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Benefits Coverage Coordinator",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/work-from-home-client-benefits-specialist": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Work From Home - Client Benefits Specialist",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/work-from-home-benefits-sales-representative": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Work From Home - Benefits Sales Representative",
+  "company": "AO Central"
+ },
+ "him:sanderson-firm/jobs/client-success-specialist": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Client Success Specialist",
+  "company": "Sanderson Firm"
+ },
+ "him:sparklight/jobs/business-care-specialist-7708411309": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Business Care Specialist",
+  "company": "Sparklight Enterprise"
+ },
+ "him:clera/jobs/associate-broker-underwriter": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Associate Broker/Underwriter",
+  "company": "Clera"
+ },
+ "him:mantech/jobs/intrusion-analyst": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Intrusion Analyst",
+  "company": "ManTech"
+ },
+ "him:valiantys-federal/jobs/intern-systems-administrator": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Intern, Systems Administrator",
+  "company": "Valiantys Federal"
+ },
+ "jcy:171588": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Cybersecurity Engineer",
+  "company": "dscout"
+ },
+ "jcy:171835": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Software Engineer - Python - Cloud - graduate level",
+  "company": "Canonical"
+ },
+ "him:ao-central/jobs/remote-client-intake-specialist": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Client Intake Specialist",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-enrollment-representative": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Enrollment Representative",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-client-support-representative": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Client Support Representative",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/part-time-remote-client-benefits-representative": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Part-Time Remote Client Benefits Representative",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/home-based-member-services-representative": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Home-Based Member Services Representative",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/part-time-client-relations-representative-remote": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Part-Time Client Relations Representative - Remote",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-client-account-representative": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Client Account Representative",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/part-time-remote-client-care-representative": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Part-Time Remote Client Care Representative",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-financial-services-representative": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Financial Services Representative",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-member-services-specialist": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Member Services Specialist",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-member-support-advisor": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Member Support Advisor",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-member-account-specialist": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Member Account Specialist",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-policy-services-representative": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Policy Services Representative",
+  "company": "AO Central"
+ },
+ "him:ao-central/jobs/remote-membership-services-coordinator": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Remote Membership Services Coordinator",
+  "company": "AO Central"
+ },
+ "him:trinzic/jobs/antarctica-transition-coordinator": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "ANTARCTICA: Transition Coordinator",
+  "company": "Trinzic"
+ },
+ "him:resmed/jobs/executive-assistant-program-coordinator": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Executive Assistant & Program Coordinator",
+  "company": "ResMed"
+ },
+ "him:modivcare/jobs/enrollment-specialist": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Enrollment Specialist",
+  "company": "Modivcare"
+ },
+ "jcy:171656": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Pharmacy Technician - Ohio",
+  "company": "Waymark"
+ },
+ "jcy:171840": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Insight Channel Sales Engineer",
+  "company": "Commvault"
+ },
+ "jcy:171838": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Alliances Field Engineer",
+  "company": "Canonical"
+ },
+ "jcy:171836": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Architectural Assessor II",
+  "company": "CannonDesign"
+ },
+ "jcy:171832": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+  "company": "Canonical"
+ },
+ "jcy:171813": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Engineering Intern \u2013 Gen AI for FP&A Platform",
+  "company": "Drivetrain"
+ },
+ "jcy:171812": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Solutions Engineer",
+  "company": "infisical"
+ },
+ "jcy:171810": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Financial Analyst",
+  "company": "CertiK"
+ },
+ "jcy:171807": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Data Engineering Intern",
+  "company": "Wurl"
+ },
+ "jcy:171804": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Backend Engineer",
+  "company": "Drivetrain"
+ },
+ "jcy:171777": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Software Engineer Intern",
+  "company": "ShopBack"
+ },
+ "jcy:171748": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Professional Services Engineer I",
+  "company": "Jamf"
+ },
+ "jcy:171738": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Project Beid - Korean E-commerce Product Matching Annotator",
+  "company": "Welo Global"
+ },
+ "jcy:171737": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Project Beid - Korean E-commerce Product Matching Annotation Reviewer",
+  "company": "Welo Global"
+ },
+ "jcy:171722": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Content Creator, FloElite",
+  "company": "FloSports, Inc."
+ },
+ "jcy:171721": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Virtual Tutor - Maryland",
+  "company": "Amplify"
+ },
+ "jcy:171652": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Data Analyst",
+  "company": "MKS2 Technologies"
+ },
+ "jcy:171657": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Data Analyst/ Scrum Master",
+  "company": "MKS2 Technologies"
+ },
+ "jcy:171651": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Partner Success Associate",
+  "company": "Waymark"
+ },
+ "jcy:171621": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Sales Development Representative (SDR)",
+  "company": "Popl Co"
+ },
+ "jcy:171614": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Founding Engineer",
+  "company": "Atomic"
+ },
+ "jcy:171598": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Cloud Financial Analyst (FinOps)",
+  "company": "Acquia, Inc."
+ },
+ "jcy:171597": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "Georgia-Licensed Child & Adolescent Therapist (Virtual, School-Based, Part-Time)",
+  "company": "Hazel Health"
+ },
+ "jcy:171590": {
+  "firstSeen": "2026-12-26",
+  "lastSeen": "2026-12-26",
+  "status": "Open",
+  "title": "AI Applied Engineer",
+  "company": "Harness"
  }
 }
