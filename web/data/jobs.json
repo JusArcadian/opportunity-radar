@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-26T16:59:23Z",
-  "count": 299,
+  "generated": "2026-12-27T17:31:05Z",
+  "count": 291,
   "sources": [
    "Himalayas",
    "Jobicy",
@@ -1343,6 +1343,55 @@
    }
   },
   {
+   "id": "him:unisys/jobs/system-engineer-incident-response-support-team",
+   "title": "System Engineer - Incident Response Support Team",
+   "company": "Unisys",
+   "companySlug": "unisys",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-22",
+   "expires": "2027-02-20",
+   "applyUrl": "https://himalayas.app/companies/unisys/jobs/system-engineer-incident-response-support-team?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/unisys/jobs/system-engineer-incident-response-support-team",
+   "source": "Himalayas",
+   "career": "helpdesk",
+   "summary": "What success looks like in this role: Job Description Summary: Incident Response and Backup Support Team: The Enterprise Associate supports and maintains servers and/or host infrastructures.",
+   "skills": [
+    "ServiceNow",
+    "Windows Server",
+    "Linux",
+    "NIST",
+    "Incident response",
+    "Scheduling"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Respond promptly to Priority 1 / 2 incident requests as part of an SRE Model team supporting environments such as Windows, Workload Automation (WLA), Backup, Storage, Database, Lin",
+     "Perform initial incident investigation, resolve incidents using documented procedures, or troubleshoot and restore normal operations as quickly as possible.",
+     "Monitor and support BMC Control-M L1 batch operations, including job monitoring, reruns, escalation handling, SLA adherence, and recovery actions for failed workflows.",
+     "Collaborate with team members, system administrators, cloud engineers, and stakeholders to resolve priority incidents and maintain operational stability."
+    ],
+    "wants": [
+     "Knowledge of Avamar backup and restore procedures to document processes and support operational activities.",
+     "Perform reporting and tracking for daily backup jobs, failed job restart rates, batch execution status, cloud operational metrics, and incident trends as required.",
+     "Gain familiarity with Cloud Engineering concepts, practices, methodologies, and operational support models.",
+     "BA/BS degree and 0\u20132 years of relevant experience, or an equivalent combination of education and experience.",
+     "Experience with Avamar Backup and Restore processes."
+    ],
+    "nice": [
+     "Exposure to scripting or automation tools for operational support activities is preferred.",
+     "Experience supporting Hyperconverged Infrastructure environments is preferred (e.g., VxRail)."
+    ],
+    "years": 2,
+    "degree": true
+   }
+  },
+  {
    "id": "him:urbanex/jobs/front-desk-receptionist",
    "title": "Front Desk Receptionist",
    "company": "Urbanex",
@@ -2018,6 +2067,45 @@
    }
   },
   {
+   "id": "him:leidos/jobs/telecommunications-specialist",
+   "title": "Telecommunications Specialist",
+   "company": "Leidos",
+   "companySlug": "leidos",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$60,900-$110,450/yr",
+   "hourly": 29.28,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/leidos/jobs/telecommunications-specialist?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/leidos/jobs/telecommunications-specialist",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "The Federal Emergency Management Agency (FEMA) Office of the Chief Information Officer (OCIO) delivers and sustains the information technology systems and services that enable FEMA\u2019s mission across a hybrid, multi-cloud environment\u2014keeping FEMA\u2019s systems secure, highly available,",
+   "skills": [
+    "CCNA"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Support telecom systems engineering, configuration, and troubleshooting.",
+     "Troubleshooting and documentation skills.",
+     "Additional factors considered in extending an offer include (but are not limited to) responsibilities of the job, education, experience, knowledge, skills, and abilities, as well a"
+    ],
+    "wants": [
+     "Bachelor\u2019s degree in a related discipline (Computer Science, Information Technology, or Engineering), or equivalent experience/combined education, with 3+ years of professional exp",
+     "Knowledge of telecom systems and standards.",
+     "Relevant telecom/network certification (CCNA, etc.).",
+     "Please be advised that during the interview, you will be required to keep your camera on, and your interviewer will be taking your picture for identification purposes if an offer l"
+    ],
+    "nice": [],
+    "years": 3,
+    "degree": true
+   }
+  },
+  {
    "id": "him:demand-drive-solutions-llc/jobs/microsoft-business-central-functional-consultant",
    "title": "Microsoft Business Central Functional Consultant",
    "company": "Demand Drive Solutions LLC",
@@ -2474,28 +2562,98 @@
    }
   },
   {
-   "id": "him:mks2-technologies/jobs/nice-cxone-engineer",
-   "title": "NICE CXone Engineer",
-   "company": "MKS2 Technologies",
-   "companySlug": "mks2-technologies",
+   "id": "him:titan-facility-services/jobs/live-chat-representative",
+   "title": "Live Chat Representative",
+   "company": "Titan Facility Services",
+   "companySlug": "titan-facility-services",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$57,470-$65,478/yr",
+   "hourly": 27.63,
+   "posted": "2026-12-27",
+   "expires": "2027-02-25",
+   "applyUrl": "https://himalayas.app/companies/titan-facility-services/jobs/live-chat-representative?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/titan-facility-services/jobs/live-chat-representative",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Position Overview Titan Facility Services, LLC is seeking a detail-oriented, friendly, and customer-focused Live Chat Representative to support the company's customer service and operations teams remotely.",
+   "skills": [
+    "NIST",
+    "Customer service",
+    "Scheduling",
+    "Microsoft Office"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Respond to customer inquiries through the company's live chat platforms in a timely and professional manner.",
+     "Assist customers with questions, service requests, and basic troubleshooting.",
+     "Manage multiple chat conversations while maintaining response quality and accuracy.",
+     "Document customer interactions and update relevant information in company systems."
+    ],
+    "wants": [
+     "Basic proficiency in Microsoft Office applications and familiarity with online chat platforms.",
+     "Ability to manage multiple customer conversations accurately and efficiently.",
+     "Good problem-solving skills and the ability to remain professional when handling customer concerns.",
+     "Good time-management skills and ability to work independently in a remote environment."
+    ],
+    "nice": [
+     "High school diploma or equivalent required; additional education or training in customer service, communications, or office administration is a plus.",
+     "Previous experience in live chat support, customer service, call center operations, or administrative support is preferred but not required."
+    ],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/policyholder-support-specialist-work-from-home",
+   "title": "Policyholder Support Specialist - Work From Home",
+   "company": "AO Central",
+   "companySlug": "ao-central",
    "location": "Remote (US)",
    "remote": "Remote",
    "pay": "",
    "hourly": null,
-   "posted": "2026-12-25",
-   "expires": "2027-02-23",
-   "applyUrl": "https://himalayas.app/companies/mks2-technologies/jobs/nice-cxone-engineer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/mks2-technologies/jobs/nice-cxone-engineer",
+   "posted": "2026-12-27",
+   "expires": "2027-02-25",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/policyholder-support-specialist-work-from-home?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/policyholder-support-specialist-work-from-home",
    "source": "Himalayas",
    "career": "support",
-   "summary": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being",
+   "summary": "Remote client-facing role in financial services. Protect families.",
+   "skills": [],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:staples/jobs/escalations-specialist-staples-protection",
+   "title": "Escalations Specialist, Staples Protection",
+   "company": "Staples",
+   "companySlug": "staples",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-27",
+   "expires": "2027-02-25",
+   "applyUrl": "https://himalayas.app/companies/staples/jobs/escalations-specialist-staples-protection?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/staples/jobs/escalations-specialist-staples-protection",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "At Staples, our Store Experience team is committed to helping customers feel supported and confident in the services they use.",
    "skills": [
-    "ITIL",
-    "Active Directory",
-    "ServiceNow",
-    "REST API",
-    "NIST",
-    "Incident response",
+    "Ticketing",
+    "Customer service",
     "Excel"
    ],
    "flags": [],
@@ -2503,60 +2661,420 @@
    "flagInfo": [],
    "about": {
     "does": [
-     "Configure, administer, and troubleshoot NICE CXone ACD, IVR, omnichannel queues, routing skills, agent profiles, call flows, and interaction recordings.",
-     "Monitor platform availability, contact center performance, telecommunications connectivity, and service quality.",
-     "Maintain and support integrations with ServiceNow, Active Directory, identity management systems, reporting tools, and other enterprise applications.",
-     "Troubleshoot complex platform issues, including call routing failures, connectivity disruptions, and performance degradation."
+     "Document escalation details, actions taken, outcomes, and follow-up needs in case management or ticketing systems.",
+     "Prioritize, allocate, and monitor escalation workloads to support appropriate coverage and timely completion.",
+     "Experience documenting cases, actions, and outcomes in a case management or ticketing system.",
+     "Experience resolving customer billing inquiries, collections concerns, or payment issues."
     ],
     "wants": [
-     "5+ years of experience supporting enterprise contact center technologies or cloud contact center infrastructure.",
-     "3+ years of hands-on experience administering NICE CXone or a comparable enterprise omnichannel contact center platform.",
-     "Experience integrating contact center platforms with ITSM and identity management systems.",
-     "Knowledge of change management, release testing, configuration management, and incident response processes.",
-     "ITIL 4 Foundation certification or higher required."
+     "Elevate issues to leadership when financial, compliance, business, or reputational risks require additional attention.",
+     "Strong investigative and analytical skills, with the ability to connect details, uncover underlying issues, and recommend practical solutions.",
+     "Strong organization and prioritization skills, with the ability to manage competing needs and follow through on commitments.",
+     "High school diploma or GED.",
+     "5+ years of professional experience in customer service, operations, support services, account management, or a related field."
     ],
     "nice": [
-     "Education: Bachelor's degree in Information Technology, Computer Science, Telecommunications, Engineering, or a related field preferred."
+     "In addition to base pay, this role may be eligible for bonuses, or other forms of variable compensation."
     ],
-    "years": 3,
+    "years": 5,
     "degree": true
    }
   },
   {
-   "id": "him:revenuebase-inc/jobs/customer-engineer",
-   "title": "Customer Engineer",
-   "company": "RevenueBase Inc",
-   "companySlug": "revenuebase-inc",
+   "id": "him:ao-central/jobs/part-time-remote-member-services-specialist",
+   "title": "Part-Time Remote Member Services Specialist",
+   "company": "AO Central",
+   "companySlug": "ao-central",
    "location": "Remote (US)",
    "remote": "Remote",
    "pay": "",
    "hourly": null,
-   "posted": "2026-12-25",
-   "expires": "2027-02-23",
-   "applyUrl": "https://himalayas.app/companies/revenuebase-inc/jobs/customer-engineer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/revenuebase-inc/jobs/customer-engineer",
+   "posted": "2026-12-27",
+   "expires": "2027-02-25",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-remote-member-services-specialist?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-remote-member-services-specialist",
    "source": "Himalayas",
    "career": "support",
-   "summary": "RevenueBase: \u2022 We're building the data infrastructure that makes AI agents trustworthy instead of error-prone.",
+   "summary": "Remote client-facing role in financial services. Protect families.",
+   "skills": [],
+   "flags": [],
+   "type": "Part Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/remote-client-success-representative",
+   "title": "Remote Client Success Representative",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-success-representative?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-success-representative",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
+   "skills": [],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [
+     "Ability to work independently and with a team"
+    ],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:gainwell-technologies/jobs/prior-authorization-pharmacy-technician-remote-us-any-city-or-us-99999-1656822067",
+   "title": "Prior Authorization Pharmacy Technician - Remote US (Any city, OR, US, 99999)",
+   "company": "Gainwell Technologies",
+   "companySlug": "gainwell-technologies",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$38,400-$54,900/yr",
+   "hourly": 18.46,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/gainwell-technologies/jobs/prior-authorization-pharmacy-technician-remote-us-any-city-or-us-99999-1656822067?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/gainwell-technologies/jobs/prior-authorization-pharmacy-technician-remote-us-any-city-or-us-99999-1656822067",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "It takes great medical minds to create powerful solutions that solve some of healthcare\u2019s most complex challenges.",
    "skills": [
-    "Python",
-    "SQL",
-    "Sales"
+    "Customer service",
+    "Scheduling",
+    "Microsoft Office"
    ],
    "flags": [],
    "type": "Full Time",
    "flagInfo": [],
    "about": {
     "does": [
-     "We've tripled growth while maintaining 100% gross dollar retention and staying cashflow positive."
+     "Handle inbound and outbound calls related to prior authorization requests and provider inquiries.",
+     "Collaborate with cross-functional teams to resolve issues and improve service delivery",
+     "Strong communication, documentation, and problem-solving skills.",
+     "As a Prior Authorization Pharmacy Technician \u2013 Remote, you will support our pharmacy benefit management (PBM) services by managing incoming provider inquiries, processing prior aut"
     ],
     "wants": [
-     "Direct experience in B2B data, sales intelligence, or RevOps tooling",
-     "Experience with MCP servers or LLM-powered agent workflows"
+     "Accurately process and document prior authorization requests within required timeframes.",
+     "At least 2 years of experience as a pharmacy technician in retail, hospital, managed care, insurance, or PBM.",
+     "Proficient in Microsoft Office, email, and internet usage.",
+     "Comfortable working in a fast-paced, team-oriented, call center environment."
     ],
     "nice": [
-     "Fully remote-friendly team (East Coast / Boston preferred)."
+     "Gainwell Technologies defines \u201cwages\u201d and \u201cwage rates\u201d to include \u201call forms of pay, including, but not limited to, salary, overtime pay, bonuses, stock, stock options, profit shar"
     ],
+    "years": 2,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/part-time-client-onboarding-representative-remote",
+   "title": "Part-Time Client Onboarding Representative - Remote",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-client-onboarding-representative-remote?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-client-onboarding-representative-remote",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Remote client-facing role in financial services. Protect families.",
+   "skills": [],
+   "flags": [],
+   "type": "Part Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/home-based-family-benefits-specialist",
+   "title": "Home-Based Family Benefits Specialist",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/home-based-family-benefits-specialist?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/home-based-family-benefits-specialist",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Remote client-facing role in financial services. Protect families.",
+   "skills": [],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/remote-benefits-advisor",
+   "title": "Remote Benefits Advisor",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-benefits-advisor?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-benefits-advisor",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Remote client-facing role in financial services. Protect families.",
+   "skills": [],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/member-experience-specialist-remote",
+   "title": "Member Experience Specialist - Remote",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/member-experience-specialist-remote?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/member-experience-specialist-remote",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
+   "skills": [],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [
+     "Ability to work independently and with a team"
+    ],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/remote-benefits-concierge-specialist",
+   "title": "Remote Benefits Concierge Specialist",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-benefits-concierge-specialist?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-benefits-concierge-specialist",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Remote client-facing role in financial services. Protect families.",
+   "skills": [],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:conduent/jobs/remote-bilingual-customer-service-representative-5033308961",
+   "title": "Remote - Bilingual Customer Service Representative",
+   "company": "Conduent",
+   "companySlug": "conduent",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$17/yr",
+   "hourly": 17.0,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/conduent/jobs/remote-bilingual-customer-service-representative-5033308961?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/conduent/jobs/remote-bilingual-customer-service-representative-5033308961",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Bilingual Customer Service Representative (English/Spanish) Location: Remote - Work from Home Payrate: $17.",
+   "skills": [
+    "AWS",
+    "Customer service"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Accurately document enrollment requests, status changes, complaints, and grievances"
+    ],
+    "wants": [
+     "Maintain technical and program policy proficiency in the NJ Family Care rules/guidelines and other related program policies.",
+     "Provide clear, complete, accurate, and objective information based on a full understanding of program requirements.",
+     "Basic understanding of a call center environment in a customer service role and quality monitoring processes.",
+     "Ability to establish and maintain effective working relationships with applicants, beneficiaries, and co-workers.",
+     "Ability to problem solve through analysis and ongoing feedback."
+    ],
+    "nice": [
+     "In addition to base pay, this position, based on business need, may be eligible for a bonus or incentive."
+    ],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/part-time-policy-enrollment-specialist-work-from-home",
+   "title": "Part-Time Policy Enrollment Specialist - Work From Home",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-policy-enrollment-specialist-work-from-home?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-policy-enrollment-specialist-work-from-home",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Remote client-facing role in financial services. Protect families.",
+   "skills": [],
+   "flags": [],
+   "type": "Part Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/remote-client-services-specialist",
+   "title": "Remote Client Services Specialist",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-services-specialist?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-services-specialist",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Remote client-facing role in financial services. Protect families.",
+   "skills": [],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/member-enrollment-specialist-remote",
+   "title": "Member Enrollment Specialist - Remote",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/member-enrollment-specialist-remote?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/member-enrollment-specialist-remote",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Remote client-facing role in financial services. Protect families.",
+   "skills": [],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/household-benefits-consultant-remote",
+   "title": "Household Benefits Consultant - Remote",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/household-benefits-consultant-remote?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/household-benefits-consultant-remote",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
+   "skills": [],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [
+     "Ability to work independently and with a team"
+    ],
+    "nice": [],
     "years": null,
     "degree": false
    }
@@ -2678,308 +3196,40 @@
    }
   },
   {
-   "id": "him:ao-central/jobs/remote-client-engagement-specialist",
-   "title": "Remote Client Engagement Specialist",
-   "company": "AO Central",
-   "companySlug": "ao-central",
+   "id": "him:clera/jobs/associate-broker-underwriter",
+   "title": "Associate Broker/Underwriter",
+   "company": "Clera",
+   "companySlug": "clera",
    "location": "Remote (US)",
    "remote": "Remote",
-   "pay": "",
-   "hourly": null,
+   "pay": "$70,000-$120,000/yr",
+   "hourly": 33.65,
    "posted": "2026-12-26",
    "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-engagement-specialist?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-engagement-specialist",
+   "applyUrl": "https://himalayas.app/companies/clera/jobs/associate-broker-underwriter?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/clera/jobs/associate-broker-underwriter",
    "source": "Himalayas",
    "career": "support",
-   "summary": "Remote client-facing role in financial services. Protect families.",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/member-care-representative-work-from-home",
-   "title": "Member Care Representative - Work From Home",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/member-care-representative-work-from-home?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/member-care-representative-work-from-home",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Remote client-facing role in financial services. Protect families.",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/protection-services-representative-remote",
-   "title": "Protection Services Representative - Remote",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/protection-services-representative-remote?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/protection-services-representative-remote",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "Ability to work independently and with a team"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/remote-client-service-representative-training-provided",
-   "title": "Remote Client Service Representative (Training Provided)",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-service-representative-training-provided?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-service-representative-training-provided",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "Ability to work independently and with a team"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/part-time-virtual-benefits-advisor",
-   "title": "Part-Time Virtual Benefits Advisor",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-virtual-benefits-advisor?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-virtual-benefits-advisor",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Remote client-facing role in financial services. Protect families.",
-   "skills": [],
-   "flags": [],
-   "type": "Part Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/remote-benefits-guidance-specialist",
-   "title": "Remote Benefits Guidance Specialist",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-benefits-guidance-specialist?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-benefits-guidance-specialist",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Remote client-facing role in financial services. Protect families.",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/remote-benefits-coverage-coordinator",
-   "title": "Remote Benefits Coverage Coordinator",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-benefits-coverage-coordinator?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-benefits-coverage-coordinator",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "Ability to work independently and with a team"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/work-from-home-client-benefits-specialist",
-   "title": "Work From Home - Client Benefits Specialist",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/work-from-home-client-benefits-specialist?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/work-from-home-client-benefits-specialist",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "Ability to work independently and with a team"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/work-from-home-benefits-sales-representative",
-   "title": "Work From Home - Benefits Sales Representative",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/work-from-home-benefits-sales-representative?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/work-from-home-benefits-sales-representative",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Remote client-facing role in financial services. Protect families.",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:sanderson-firm/jobs/client-success-specialist",
-   "title": "Client Success Specialist",
-   "company": "Sanderson Firm",
-   "companySlug": "sanderson-firm",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$50,000-$60,000/yr",
-   "hourly": 24.04,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/sanderson-firm/jobs/client-success-specialist?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/sanderson-firm/jobs/client-success-specialist",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Sanderson Firm is a woman-owned company specializing in Medicare Secondary Payer (MSP) compliance services.",
+   "summary": "About the Role Join the New York brokerage team of a technology-enabled specialty insurance company as an Associate Broker/Underwriter.",
    "skills": [
-    "NIST",
-    "Customer service",
-    "Excel"
+    "Sales"
    ],
    "flags": [],
    "type": "Full Time",
    "flagInfo": [],
    "about": {
     "does": [
-     "Assist with medical provider communication and contact as needed.",
-     "Provide back-up and assistance to the department based on capacity.",
-     "This position assists the department with administrative tasks and client communications contributing to the success of client relations and satisfaction."
+     "You will manage accounts from submission through binding while working with AI tools and engineering partners to improve insurance workflows."
     ],
     "wants": [
-     "Ensure on-time product delivery to meet internal and external turnaround times. Will require a flexible schedule (ex: staying past usual work hours if necessary).",
-     "Ability to work remotely in a productive, efficient, and professional manner.",
-     "Proficient in Microsoft Outlook, Word, Excel, Adobe Acrobat/PDF, and other standard business applications.",
-     "Excellent verbal and written communication skills, including the ability to clearly convey information, actively listen, and seek clarification when necessary.",
-     "Ability to follow instructions, exercise sound judgment, and respond appropriately to management direction."
+     "Insurance experience in brokerage, underwriting, an agency, or a recent degree in risk management and insurance.",
+     "Approximately 2 to 3 years at a large brokerage or carrier is sought, along with client-facing experience in account management, broker support, assistant underwriting, or direct i"
     ],
     "nice": [
-     "Associate degree preferred; equivalent combination of education and relevant experience may be considered.",
-     "Minimum of 1\u20133 years of Medicare Secondary Payer (MSP) compliance experience preferred.",
-     "Knowledge of Medicare Secondary Payer (MSP) regulations and terminology preferred."
+     "A property and casualty license is preferred; licensing support is available.",
+     "Base salary is $70,000 to $120,000 annually, depending on experience, plus equity and a cash bonus."
     ],
-    "years": 0,
+    "years": 3,
     "degree": true
    }
   },
@@ -3074,88 +3324,6 @@
    }
   },
   {
-   "id": "him:teleperformance-com/jobs/customer-service-specialist-work-at-home",
-   "title": "Customer Service Specialist - Work at Home",
-   "company": "teleperformance.com",
-   "companySlug": "teleperformance-com",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$16-$18/yr",
-   "hourly": 15.5,
-   "posted": "2026-12-25",
-   "expires": "2027-02-23",
-   "applyUrl": "https://himalayas.app/companies/teleperformance-com/jobs/customer-service-specialist-work-at-home?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/teleperformance-com/jobs/customer-service-specialist-work-at-home",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Job Description: Pay Range: $15. 50-$18. 50/hr As a Customer Service Specialist in our Service Department, you will handle inbound calls and provide reliable, empathetic support to policyholders.",
-   "skills": [
-    "VPN",
-    "Customer service",
-    "Sales"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Answer inbound customer inquiries regarding rates, discounts, billing, and general coverage or policy questions.",
-     "Complete and send policy documentation, such as ID cards, to customers promptly.",
-     "Navigate Windows-based systems and internal tools efficiently while maintaining compliance and documentation standards.",
-     "Technical Readiness: Strong comfort with self-paced learning and basic Windows troubleshooting (opening applications, managing browser tabs, restarting systems/routers, and escalat"
-    ],
-    "wants": [
-     "Licensing: Active Property &amp; Casualty (P&amp;C) License required\u2014must be a resident license in your state of residence (or a designated home state) with no active appointments",
-     "Equipment &amp; Camera: Company equipment will be shipped prior to Day 1. Candidates must be comfortable being on camera as required during training and shifts.",
-     "Job Application Accommodation: If you require reasonable accommodation during the application process, please contact us at 877-877-3944 or contact us here."
-    ],
-    "nice": [
-     "Experience: Minimum 6 months of customer service experience required; call center experience preferred.",
-     "Education: High school diploma or GED required; college degree preferred."
-    ],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
-   "id": "him:clera/jobs/associate-broker-underwriter",
-   "title": "Associate Broker/Underwriter",
-   "company": "Clera",
-   "companySlug": "clera",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$70,000-$120,000/yr",
-   "hourly": 33.65,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/clera/jobs/associate-broker-underwriter?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/clera/jobs/associate-broker-underwriter",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "About the Role Join the New York brokerage team of a technology-enabled specialty insurance company as an Associate Broker/Underwriter.",
-   "skills": [
-    "Sales"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "You will manage accounts from submission through binding while working with AI tools and engineering partners to improve insurance workflows."
-    ],
-    "wants": [
-     "Insurance experience in brokerage, underwriting, an agency, or a recent degree in risk management and insurance.",
-     "Approximately 2 to 3 years at a large brokerage or carrier is sought, along with client-facing experience in account management, broker support, assistant underwriting, or direct i"
-    ],
-    "nice": [
-     "A property and casualty license is preferred; licensing support is available.",
-     "Base salary is $70,000 to $120,000 annually, depending on experience, plus equity and a cash bonus."
-    ],
-    "years": 3,
-    "degree": true
-   }
-  },
-  {
    "id": "him:coopersurgical/jobs/service-support-specialist-i",
    "title": "Service & Support Specialist I",
    "company": "CooperSurgical",
@@ -3183,56 +3351,6 @@
     "nice": [],
     "years": null,
     "degree": false
-   }
-  },
-  {
-   "id": "him:ooma/jobs/wholesale-voip-operations-and-support-engineer",
-   "title": "Wholesale VoIP Operations and Support Engineer",
-   "company": "Ooma",
-   "companySlug": "ooma",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$83,000-$130,000/yr",
-   "hourly": 39.9,
-   "posted": "2026-12-23",
-   "expires": "2027-02-21",
-   "applyUrl": "https://himalayas.app/companies/ooma/jobs/wholesale-voip-operations-and-support-engineer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ooma/jobs/wholesale-voip-operations-and-support-engineer",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "Here at Ooma we empower people to connect in smarter ways.",
-   "skills": [
-    "AWS",
-    "Zendesk",
-    "Jira",
-    "Incident response",
-    "Scheduling",
-    "Sales"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Manage local and toll-free number transfers, resolve complex rejections and carrier disputes, and assist customers with purchasing, provisioning and managing phone numbers (DIDs).",
-     "Troubleshoot failed calls, routing, registration and audio issues using call records, SIP logs and diagnostic tools. Manage carrier escalations and lead root cause analysis of call",
-     "Proactively monitor platform health, call quality and fraud alerts, and notify affected customers of potential issues before they are reported.",
-     "Strong technical troubleshooting skills, including hands-on experience working with web APIs, analyzing logs and diagnosing issues across web applications and networks."
-    ],
-    "wants": [
-     "Own the wholesale platform\u2019s product backlog and contribute to roadmap planning. Analyze customer feedback and support trends, prioritize enhancements, document requirements and co",
-     "5+ years of professional experience, including at least 3 years in technical support, network operations (NOC) or customer-facing engineering roles supporting business or technical",
-     "Bachelor\u2019s degree in a technical field or equivalent professional experience.",
-     "Demonstrated experience independently managing complex technical escalations and driving issues through resolution.",
-     "Demonstrated ability to mentor peers, take ownership of outcomes and influence cross-functional teams, including Product and Engineering."
-    ],
-    "nice": [
-     "Previous experience in a product management or product owner capacity highly preferred.",
-     "Familiarity with VoIP, SIP, IP networking or telecommunications technologies a plus.",
-     "Regular employees may also be eligible for bonus(es), sales incentive(s) (target included in OTE) and/or stock in the form of Restricted Stock Units (RSUs)."
-    ],
-    "years": 3,
-    "degree": true
    }
   },
   {
@@ -4080,50 +4198,6 @@
    }
   },
   {
-   "id": "him:nemean-solutions/jobs/cybersecurity-analyst-c-cnic",
-   "title": "Cybersecurity Analyst (C) - CNIC",
-   "company": "Nemean Solutions",
-   "companySlug": "nemean-solutions",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-24",
-   "expires": "2027-02-22",
-   "applyUrl": "https://himalayas.app/companies/nemean-solutions/jobs/cybersecurity-analyst-c-cnic?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/nemean-solutions/jobs/cybersecurity-analyst-c-cnic",
-   "source": "Himalayas",
-   "career": "security",
-   "summary": "Nemean Solutions, headquartered in Sierra Vista, AZ, is a certified SBA 8(a) Native Hawaiian Organization (NHO) and veteran-operated company providing advanced Military Intelligence, Enterprise and Cloud IT services, Cybersecurity, Special Operations Forces (SOF) Exercise and Tra",
-   "skills": [
-    "AWS",
-    "Windows Server",
-    "NIST",
-    "Customer service",
-    "Excel"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Coordinate application documentation for Authority to Operate (ATO) maintenance and renewal under the Risk Management Framework (RMF).",
-     "Support backup-based information protection and document system security status and corrective actions.",
-     "Maintain Environmental Portal cybersecurity posture, support authorization activities, and coordinate vulnerability remediation with the Navy hosting organization."
-    ],
-    "wants": [
-     "Track and respond to Information Assurance Vulnerability Alerts (IAVAs) and software patching requirements.",
-     "Excellent time management skills with a proven ability to meet deadlines.",
-     "Ability to function well in a high-paced and at times stressful environment.",
-     "Bachelor's or master's degree in an IT-related field, OR CISSP certification, OR equivalent. You must also hold one of these certifications: Certified Governance, Risk, and Complia",
-     "Substantial information assurance risk-management experience sufficient for journeyman proficiency."
-    ],
-    "nice": [],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
    "id": "him:guidepoint-security-llc/jobs/product-marketing-intern-gpsu",
    "title": "Product Marketing Intern - GPSU",
    "company": "GuidePoint Security LLC",
@@ -4961,47 +5035,47 @@
    }
   },
   {
-   "id": "jcy:171588",
-   "title": "Cybersecurity Engineer",
-   "company": "dscout",
-   "companySlug": "",
-   "location": "Remote (USA)",
+   "id": "him:aretum/jobs/junior-software-qa-tester-contingent",
+   "title": "Junior Software QA Tester - Contingent",
+   "company": "Aretum",
+   "companySlug": "aretum",
+   "location": "Remote (US)",
    "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-25",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171588-cybersecurity-engineer-3",
-   "sourceUrl": "https://jobicy.com/jobs/171588-cybersecurity-engineer-3",
-   "source": "Jobicy",
-   "career": "security",
-   "summary": "At Dscout, we\u2019re building the most flexible and powerful UX research platform on the market\u2014trusted by the world\u2019s top brands in finance (JP Morgan Chase, Intuit, Charles Schwab, PayPal), healthcare (Aya, Headspace), consumer goods (Keen, Verizon, Target, Northface), and tech (Go",
-   "type": "Full-Time",
+   "pay": "$80,000-$110,000/yr",
+   "hourly": 38.46,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/aretum/jobs/junior-software-qa-tester-contingent?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/aretum/jobs/junior-software-qa-tester-contingent",
+   "source": "Himalayas",
+   "career": "python",
+   "summary": "Public Trust Eligibility Required This is a contingent position, meaning employment is dependent upon the successful award of the associated contract to Aretum and completion of any required background investigation or security clearance verification.",
    "skills": [
     "AWS",
-    "SIEM",
-    "NIST"
+    "Jira",
+    "Python",
+    "REST API",
+    "Excel"
    ],
    "flags": [],
+   "type": "Full Time",
    "flagInfo": [],
    "about": {
     "does": [
-     "Continually enhance security monitoring of the SaaS environment and internal IT services by implementing SIEM and working with Engineering to continuously improve logging and audit",
-     "Assess evolving threats and develop recommendations to mitigate risk to Dscout. You will provide weekly threat intelligence reports highlighting potential risk to the organization.",
-     "Perform vulnerability monitoring and, where appropriate, ensure remediation.",
-     "Assist third party risk reviews."
+     "Identify, document, and track software defects",
+     "Assist senior testers with test plans, scripts, and execution reports",
+     "Strong analytical, documentation, and communication skills"
     ],
     "wants": [
-     "Proven ability to implement security monitoring tools such as Datadog. This includes the ability to identify relevant scenarios and ensure proper logging.",
-     "Strong knowledge of cloud computing environments.",
-     "Working knowledge of security in software development and continuous integration/continuous delivery (CI/CD).",
-     "A minimum of 3 years of security experience",
-     "Dscout participates in the E-Verify program in certain locations, as required by law."
+     "3 years of applicable experience",
+     "Foundational knowledge of software testing principles and methodologies",
+     "Ability to develop automated test scripts using Python, Java, or comparable languages",
+     "Familiarity with test automation tools and frameworks",
+     "Understanding of Agile development and defect tracking"
     ],
     "nice": [
-     "Knowledge of security frameworks and standards: ISO 27001, NIST, or SANS preferred.",
-     "Experience with HITRUST and/or SOC 2 certification is preferred.",
-     "Bachelor's degree is preferred"
+     "Preferred Qualifications : .",
+     "We adhere to merit-based hiring practices, ensuring that all employment decisions are made based on qualifications, skills, and ability to perform the job, without preference or co"
     ],
     "years": 3,
     "degree": true
@@ -6073,52 +6147,6 @@
    }
   },
   {
-   "id": "jcy:171835",
-   "title": "Software Engineer - Python - Cloud - graduate level",
-   "company": "Canonical",
-   "companySlug": "",
-   "location": "Remote (LATAM,  Canada,  USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
-   "sourceUrl": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
-   "source": "Jobicy",
-   "career": "python",
-   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
-   "type": "Full-Time",
-   "skills": [
-    "Linux",
-    "Python",
-    "NIST",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Team Member Assistance Program &amp; Wellness Platform",
-     "You will also be a voice in communication with our users, ensuring their needs are met.",
-     "A personal interest and emphasis on quality, thinking of edge cases, ease of use, documentation, and careful community coordination is important."
-    ],
-    "wants": [
-     "You have a Bachelor\u2019s or equivalent in Computer Science, STEM or similar degree",
-     "You have extensive experience with Python on Linux",
-     "You have interest in and experience with two or more of the following: Ubuntu Linux systems administration, continuous integration, end-system contract management, Debian packaging",
-     "This role requires quality-oriented software engineering in Python and a focus on software interoperability over a vast range of target releases and environments.",
-     "Excellent Python skills are a key requirement, with previous contributions to open source Python projects being an advantage."
-    ],
-    "nice": [
-     "Bonus points if you have experience engaging with the open source community",
-     "In addition to base pay, we offer a performance-driven annual bonus or commission."
-    ],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
    "id": "him:harmonic/jobs/field-service-engineer",
    "title": "Field Service Engineer",
    "company": "Harmonic",
@@ -6809,57 +6837,6 @@
      "Knowledge of PBM or health care industry preferred"
     ],
     "years": 1,
-    "degree": true
-   }
-  },
-  {
-   "id": "him:tantalus-systems/jobs/advanced-application-support-specialist",
-   "title": "Advanced Application Support Specialist",
-   "company": "Tantalus Systems",
-   "companySlug": "tantalus-systems",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-11-19",
-   "expires": "2027-01-13",
-   "applyUrl": "https://himalayas.app/companies/tantalus-systems/jobs/advanced-application-support-specialist?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/tantalus-systems/jobs/advanced-application-support-specialist",
-   "source": "Himalayas",
-   "career": "network",
-   "summary": "About Tantalus Systems (TSX: GRID) Tantalus is a technology company dedicated to helping utilities modernize their distribution grids by harnessing the power of data across all their devices and systems deployed throughout the entire distribution grid \u2013 from the substation to the",
-   "skills": [
-    "Network+",
-    "Security+",
-    "CCNA",
-    "Linux",
-    "Python",
-    "SQL",
-    "Bash",
-    "VPN"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Install and commission Tantalus gateways, collectors, and field hardware.",
-     "Troubleshoot hardware, firmware, network, and protocol issues using packet capture, signal analysis, and device logs.",
-     "Document configurations, network diagrams, and support cases.",
-     "Strong troubleshooting skills."
-    ],
-    "wants": [
-     "Associate\u2019s or bachelor\u2019s degree in a technical field, or equivalent experience.",
-     "3+ years of networking and security experience in corporate, utility, or OT networks.",
-     "3+ years of field implementation, commissioning, or technical support experience in the utility or energy sector.",
-     "Hands-on experience with SCADA, RTUs, PLCs, or IEDs.",
-     "Working knowledge of DNP3 and Modbus."
-    ],
-    "nice": [
-     "This position is remote within the United States, preferably in the Central or Eastern states, and requires up to 25% travel.",
-     "Education and Experience Preferred Qualification Personal Attributes Required Originally posted on Himalayas"
-    ],
-    "years": 3,
     "degree": true
    }
   },
@@ -7858,6 +7835,304 @@
    }
   },
   {
+   "id": "jcy:171864",
+   "title": "Software Engineer - Ubuntu Server Certification",
+   "company": "Canonical",
+   "companySlug": "",
+   "location": "Remote (LATAM,  Canada,  USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/171864-software-engineer-ubuntu-server-certification-2",
+   "sourceUrl": "https://jobicy.com/jobs/171864-software-engineer-ubuntu-server-certification-2",
+   "source": "Jobicy",
+   "career": "food",
+   "summary": "Canonical is hiring a software engineer to join the Server Certification team. The Certification team develops Python based testing tools used to test Ubuntu Server on the latest enterprise hardware ensuring Ubuntu users have the best experience with their hardware. We work at th",
+   "type": "Full-Time",
+   "skills": [
+    "Linux",
+    "Python",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Troubleshoot issues related to hardware compatibility, functionality, and performance."
+    ],
+    "wants": [
+     "Technically support Canonical\u2019s hardware partners in their hardware certification efforts.",
+     "You have a good knowledge of Python and shell scripting.",
+     "You have knowledge of server-class hardware.",
+     "Experience with test automation tools for validating hardware compatibility.",
+     "Knowledge of CI/CD concepts."
+    ],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:globelifeinsurance/jobs/remote-customer-service-rep",
+   "title": "Remote Customer Service Rep",
+   "company": "Global Elite",
+   "companySlug": "globelifeinsurance",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-27",
+   "expires": "2027-02-25",
+   "applyUrl": "https://himalayas.app/companies/globelifeinsurance/jobs/remote-customer-service-rep?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/globelifeinsurance/jobs/remote-customer-service-rep",
+   "source": "Himalayas",
+   "career": "callcenter",
+   "summary": "Job Summary Are you looking for a fast-paced job that will allow you to utilize your superior customer service skills in a rewarding environment?",
+   "skills": [
+    "Exchange",
+    "Customer service",
+    "Sales"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Interact with customers by answering phone calls promptly, and meeting with customers in person as needed.",
+     "Resolve complaints and customer problems in an efficient and friendly manner with the primary goal of satisfying their needs and continuing to earn their business.",
+     "Perform basic billing duties, including completing customer transactions, issuing refunds as needed, researching past billing discrepancies and taking care of product exchanges.",
+     "Analyze and set personal and departmental performance goals designed to improve customer satisfaction. Assist management in coming up with attractive incentives and rewards for sup"
+    ],
+    "wants": [
+     "High school diploma or equivalent",
+     "Ability to comfortably sit for long periods of time",
+     "Required Originally posted on Himalayas"
+    ],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/home-based-insurance-representative",
+   "title": "Home-Based Insurance Representative",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-27",
+   "expires": "2027-02-25",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/home-based-insurance-representative?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/home-based-insurance-representative",
+   "source": "Himalayas",
+   "career": "callcenter",
+   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
+   "skills": [],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [
+     "Ability to work independently and with a team"
+    ],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:conduent/jobs/remote-customer-service-representative",
+   "title": "Remote - Customer Service Representative",
+   "company": "Conduent",
+   "companySlug": "conduent",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$16/yr",
+   "hourly": 16.0,
+   "posted": "2026-12-27",
+   "expires": "2027-02-25",
+   "applyUrl": "https://himalayas.app/companies/conduent/jobs/remote-customer-service-representative?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/conduent/jobs/remote-customer-service-representative",
+   "source": "Himalayas",
+   "career": "callcenter",
+   "summary": "Customer Service Representative Location: Remote - Work from Home Payrate: $16.",
+   "skills": [
+    "AWS",
+    "Customer service"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Accurately document enrollment requests, status changes, complaints, and grievances"
+    ],
+    "wants": [
+     "Maintain technical and program policy proficiency in the NJ Family Care rules/guidelines and other related program policies.",
+     "Provide clear, complete, accurate, and objective information based on a full understanding of program requirements.",
+     "Basic understanding of a call center environment in a customer service role and quality monitoring processes.",
+     "Ability to establish and maintain effective working relationships with applicants, beneficiaries, and co-workers.",
+     "Ability to problem solve through analysis and ongoing feedback."
+    ],
+    "nice": [
+     "In addition to base pay, this position, based on business need, may be eligible for a bonus or incentive."
+    ],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/part-time-remote-insurance-representative",
+   "title": "Part-Time Remote Insurance Representative",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-remote-insurance-representative?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-remote-insurance-representative",
+   "source": "Himalayas",
+   "career": "callcenter",
+   "summary": "Remote client-facing role in financial services. Protect families.",
+   "skills": [],
+   "flags": [],
+   "type": "Part Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/part-time-work-from-home-client-support-representative",
+   "title": "Part-Time Work From Home Client Support Representative",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-work-from-home-client-support-representative?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-work-from-home-client-support-representative",
+   "source": "Himalayas",
+   "career": "callcenter",
+   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
+   "skills": [],
+   "flags": [],
+   "type": "Part Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [
+     "Ability to work independently and with a team"
+    ],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/remote-client-advocate",
+   "title": "Remote Client Advocate",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-advocate?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-advocate",
+   "source": "Himalayas",
+   "career": "callcenter",
+   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
+   "skills": [],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [
+     "Ability to work independently and with a team"
+    ],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/part-time-remote-benefits-representative",
+   "title": "Part-Time Remote Benefits Representative",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-remote-benefits-representative?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-remote-benefits-representative",
+   "source": "Himalayas",
+   "career": "callcenter",
+   "summary": "Remote client-facing role in financial services. Protect families.",
+   "skills": [],
+   "flags": [],
+   "type": "Part Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "him:ao-central/jobs/insurance-service-representative-work-from-home",
+   "title": "Insurance Service Representative - Work From Home",
+   "company": "AO Central",
+   "companySlug": "ao-central",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "2027-02-24",
+   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/insurance-service-representative-work-from-home?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/insurance-service-representative-work-from-home",
+   "source": "Himalayas",
+   "career": "callcenter",
+   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
+   "skills": [],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [
+     "Ability to work independently and with a team"
+    ],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
    "id": "him:ao-central/jobs/remote-client-intake-specialist",
    "title": "Remote Client Intake Specialist",
    "company": "AO Central",
@@ -7882,382 +8157,6 @@
     "wants": [
      "Ability to work independently and with a team"
     ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/remote-enrollment-representative",
-   "title": "Remote Enrollment Representative",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-enrollment-representative?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-enrollment-representative",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "Ability to work independently and with a team"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/remote-client-support-representative",
-   "title": "Remote Client Support Representative",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-support-representative?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-support-representative",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "Ability to work independently and with a team"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/part-time-remote-client-benefits-representative",
-   "title": "Part-Time Remote Client Benefits Representative",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-remote-client-benefits-representative?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-remote-client-benefits-representative",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
-   "skills": [],
-   "flags": [],
-   "type": "Part Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "Ability to work independently and with a team"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/home-based-member-services-representative",
-   "title": "Home-Based Member Services Representative",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/home-based-member-services-representative?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/home-based-member-services-representative",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "Ability to work independently and with a team"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/part-time-client-relations-representative-remote",
-   "title": "Part-Time Client Relations Representative - Remote",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-client-relations-representative-remote?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-client-relations-representative-remote",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
-   "skills": [],
-   "flags": [],
-   "type": "Part Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "Ability to work independently and with a team"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/remote-client-account-representative",
-   "title": "Remote Client Account Representative",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-account-representative?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-account-representative",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "Ability to work independently and with a team"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/part-time-remote-client-care-representative",
-   "title": "Part-Time Remote Client Care Representative",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-remote-client-care-representative?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/part-time-remote-client-care-representative",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Remote client-facing role in financial services. Protect families.",
-   "skills": [],
-   "flags": [],
-   "type": "Part Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/remote-financial-services-representative",
-   "title": "Remote Financial Services Representative",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-financial-services-representative?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-financial-services-representative",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Fully remote financial-services role focused on protecting families.",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/remote-member-services-specialist",
-   "title": "Remote Member Services Specialist",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-member-services-specialist?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-member-services-specialist",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Fully remote financial-services role focused on protecting families.",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/remote-member-support-advisor",
-   "title": "Remote Member Support Advisor",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-member-support-advisor?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-member-support-advisor",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Fully remote financial-services role focused on protecting families.",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/remote-member-account-specialist",
-   "title": "Remote Member Account Specialist",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-member-account-specialist?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-member-account-specialist",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Fully remote financial-services role focused on protecting families.",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/remote-policy-services-representative",
-   "title": "Remote Policy Services Representative",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-policy-services-representative?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-policy-services-representative",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Fully remote financial-services role focused on protecting families.",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/remote-membership-services-coordinator",
-   "title": "Remote Membership Services Coordinator",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-membership-services-coordinator?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-membership-services-coordinator",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Fully remote financial-services role focused on protecting families.",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [],
     "nice": [],
     "years": null,
     "degree": false
@@ -8834,186 +8733,6 @@
    }
   },
   {
-   "id": "him:gainwell-technologies/jobs/call-center-healthcare-representative-remote-us-any-city-wi-us-99999",
-   "title": "Call Center Healthcare Representative - Remote US (Any city, WI, US, 99999)",
-   "company": "Gainwell Technologies",
-   "companySlug": "gainwell-technologies",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$39,520-$41,600/yr",
-   "hourly": 19.0,
-   "posted": "2026-12-24",
-   "expires": "2027-02-22",
-   "applyUrl": "https://himalayas.app/companies/gainwell-technologies/jobs/call-center-healthcare-representative-remote-us-any-city-wi-us-99999?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/gainwell-technologies/jobs/call-center-healthcare-representative-remote-us-any-city-wi-us-99999",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "It takes great medical minds to create powerful solutions that solve some of healthcare\u2019s most complex challenges.",
-   "skills": [
-    "AWS"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Handle inbound calls from members and providers, delivering accurate information related to healthcare benefits, eligibility, and services.",
-     "Research and resolve inquiries efficiently while following established procedures and compliance guidelines.",
-     "Document customer interactions clearly and accurately in multiple systems during live calls.",
-     "All salaried, full-time candidates are eligible for our generous, flexible vacation policy, a 401(k) employer match, comprehensive health benefits, and educational assistance."
-    ],
-    "wants": [
-     "Strong computer proficiency with the ability to navigate multiple applications and dual screens simultaneously.",
-     "Clear and professional communication skills with the ability to manage challenging conversations calmly.",
-     "Self-motivated and dependable, with the ability to work independently in a remote setting.",
-     "Camera use is required during screening calls, interviews, and throughout the five-week paid training program.",
-     "Hard-wired high-speed internet connection required (no Wi-Fi), with a minimum download speed of 25 Mbps and upload speed of 10 Mbps, plus a private, distraction-free workspace."
-    ],
-    "nice": [
-     "At least two (2) years of call center experience, ideally in a high-volume environment.",
-     "Gainwell Technologies defines \u201cwages\u201d and \u201cwage rates\u201d to include \u201call forms of pay, including, but not limited to, salary, overtime pay, bonuses, stock, stock options, profit shar"
-    ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:state-collection-service-inc/jobs/health-care-customer-service-representative-5336543843",
-   "title": "Health Care Customer Service Representative",
-   "company": "State Collection Service Inc",
-   "companySlug": "state-collection-service-inc",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$17-$19/yr",
-   "hourly": 17.0,
-   "posted": "2026-12-23",
-   "expires": "2027-02-21",
-   "applyUrl": "https://himalayas.app/companies/state-collection-service-inc/jobs/health-care-customer-service-representative-5336543843?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/state-collection-service-inc/jobs/health-care-customer-service-representative-5336543843",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Join the GREAT STATE TEAM! State Collection Service is seeking motivated, customer-focused individuals to join our growing team of Remote Health Care Customer Service Representatives!",
-   "skills": [
-    "NIST",
-    "Customer service"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Handle inbound and outbound calls to assist patients and account holders with billing and payment inquiries.",
-     "Explain account balances, insurance-related questions, payment options, and available financial assistance.",
-     "Establish and monitor payment arrangements in accordance with client guidelines.",
-     "Research and resolve account inquiries while providing accurate, professional customer service."
-    ],
-    "wants": [
-     "Ability to manage multiple tasks in a fast-paced environment.",
-     "Comfortable using computers and navigating multiple systems.",
-     "Ability to work independently while contributing to a collaborative remote team.",
-     "Flexibility to work scheduled evenings and Saturdays as business needs require.",
-     "Accepted Internet Services: Broadband cable or fiber internet that meets minimum connectivity requirements."
-    ],
-    "nice": [
-     "At least one year of customer service or call center experience preferred.",
-     "Experience in medical billing, healthcare insurance, or healthcare administration is a plus.",
-     "Bilingual skills are a plus."
-    ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:university-of-miami/jobs/contact-center-associate-3",
-   "title": "Contact Center Associate 3",
-   "company": "University of Miami",
-   "companySlug": "university-of-miami",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-23",
-   "expires": "2027-02-21",
-   "applyUrl": "https://himalayas.app/companies/university-of-miami/jobs/contact-center-associate-3?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/university-of-miami/jobs/contact-center-associate-3",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Current Employees: If you are a current Staff, Faculty or Temporary employee at the University of Miami, please click here to log in to Workday to use the internal application process.",
-   "skills": [
-    "NIST",
-    "Scheduling",
-    "Excel",
-    "Phone etiquette"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Ensures that team members follow their schedules properly as designed. Assists team supervisor with the direction of daily duties and communication so that calls are answered in a",
-     "Monitors agent calls for quality assurance, including telephone etiquette, registration completeness and accuracy, and clinical triage and scheduling.",
-     "Ensures a safe and harmonious working environment for all other team members and delegate duties to all team members as needed.",
-     "Contact Center Associate 3 serves as Team Lead providing assistance to staff level employees as necessary to ensure compliance with department policies and procedures."
-    ],
-    "wants": [
-     "Success in this position requires the ability to utilize the EPIC scheduling system to search for appointments across multiple physicians, resources, specialties and sites while ut",
-     "High School diploma or equivalent Minimum 3 years of relevant experience General knowledge of office procedures and operations Ability to communicate effectively in both oral and w",
-     "Ability to handle difficult and stressful situations with professional composure.",
-     "Ability to maintain effective interpersonal relationships.",
-     "Ability to recognize, analyze, and solve a variety of problems."
-    ],
-    "nice": [],
-    "years": 3,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:molina-healthcare/jobs/representative-support-center-remote-8647377315",
-   "title": "Representative, Support Center - Remote",
-   "company": "Molina Healthcare",
-   "companySlug": "molina-healthcare",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-22",
-   "expires": "2027-02-20",
-   "applyUrl": "https://himalayas.app/companies/molina-healthcare/jobs/representative-support-center-remote-8647377315?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/molina-healthcare/jobs/representative-support-center-remote-8647377315",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "JOB DESCRIPTION Job Summary Provides level I support center customer service excellence to meet the needs of Molina members and providers.",
-   "skills": [
-    "Salesforce",
-    "NIST",
-    "Customer service",
-    "Microsoft Office",
-    "Excel",
-    "Sales"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Resolves issues and addresses needs fairly and effectively, while demonstrating Molina values.",
-     "\u2022 Accurately documents pertinent details related to member or provider inquiries.",
-     "\u2022 Demonstrates personal responsibility and accountability by taking ownership of real-time solutioning and timely member and/or provider follow-up.",
-     "\u2022 Supports provider needs related to inquiries and assistance involving member eligibility and covered benefits, provider portal, and status of submitted claims."
-    ],
-    "wants": [
-     "\u2022 Demonstrates ability to quickly build rapport and respond to customers in an empathetic manner by identifying and exceeding customer expectations.",
-     "\u2022 Up to 1 year of customer service, call center and/or sales experience in a fast-paced/high-volume environment, or equivalent combination of relevant education and experience.",
-     "\u2022 Attention to detail, organizational and time-management skills, and ability to manage simultaneous tasks to meet business needs.",
-     "\u2022 Ability to maintain confidentiality and comply with the Health Insurance Portability and Accountability Act (HIPAA).",
-     "\u2022 Ability to establish and maintain positive and effective work relationships with coworkers, members, providers and customers."
-    ],
-    "nice": [],
-    "years": 1,
-    "degree": false
-   }
-  },
-  {
    "id": "rem:2091171",
    "title": "Customer Service Representative",
    "company": "ShyftOff",
@@ -9059,6 +8778,52 @@
     ],
     "years": 3,
     "degree": false
+   }
+  },
+  {
+   "id": "him:ingenovis-health/jobs/executive-and-compliance-assistant",
+   "title": "Executive and Compliance Assistant",
+   "company": "Ingenovis Health",
+   "companySlug": "ingenovis-health",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$78,600-$98,300/yr",
+   "hourly": 37.79,
+   "posted": "2026-12-27",
+   "expires": "2027-02-25",
+   "applyUrl": "https://himalayas.app/companies/ingenovis-health/jobs/executive-and-compliance-assistant?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/ingenovis-health/jobs/executive-and-compliance-assistant",
+   "source": "Himalayas",
+   "career": "office",
+   "summary": "EXECUTIVE ASSISTANT TO THREE C-Suite Executives: THE CHIEF PEOPLE, LEGAL & COMPLIANCE OFFICER (CPLCO), THE CHIEF ACCOUNTING OFFICER (CAO), AND THE CHIEF INFORMATION OFFICER (CIO) Reports to: Chief People, Legal & Compliance Officer (CPLCO) SUMMARY Primarily provides high-level ad",
+   "skills": [
+    "AWS",
+    "NIST",
+    "Excel"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Document critical information when requested during conference calls or meetings.",
+     "Organize and prioritize large volumes of information, calls and correspondence, including monitoring the Legal inbox.",
+     "Answer phone calls for the CPLCO. Take messages or field/answer all routine and non-routine questions.",
+     "Research and resolve all issues independently, determine level of priority and escalate to an appropriate level of management when necessary."
+    ],
+    "wants": [
+     "Requires ongoing coordination, communication and/or team problem solving between departments or functional areas for work production or service quality.",
+     "This position requires contact with all Functional Areas and outside vendors.",
+     "Respond to client and vendor requests for corporate certificates and compliance documentation (e.g., accreditation certificates).",
+     "Must possess excellent communication skills, both written and verbal; be computer literate with knowledge of Microsoft Word, Excel, PowerPoint, Outlook and Teams.",
+     "Ability to follow instructions and work with little supervision; a strategic thinker who anticipates needs and stays several steps ahead. Organizational skills and time management"
+    ],
+    "nice": [
+     "The minimum education required for this position is a High School Diploma, although an Associates or Bachelors Degree is preferred",
+     "The minimum related experience required for this position is 5 years, preferably supporting a C-suite executive and/or a legal, HR or compliance function."
+    ],
+    "years": 5,
+    "degree": true
    }
   },
   {
@@ -9388,47 +9153,6 @@
     ],
     "years": 2,
     "degree": false
-   }
-  },
-  {
-   "id": "him:wesco/jobs/project-coordinator-grid-services",
-   "title": "Project Coordinator (Grid Services)",
-   "company": "Wesco",
-   "companySlug": "wesco",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-25",
-   "expires": "2027-02-23",
-   "applyUrl": "https://himalayas.app/companies/wesco/jobs/project-coordinator-grid-services?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/wesco/jobs/project-coordinator-grid-services",
-   "source": "Himalayas",
-   "career": "office",
-   "summary": "We are seeking a Project Coordinator to join our growing Grid Services team, supporting key customer accounts and electrical infrastructure projects within the power utility industry.",
-   "skills": [
-    "NIST"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Support projects team by coordinating, participating, and managing project management documentation.",
-     "Maintain action item tracking to ensure reply and action.",
-     "Assist with development, planning, and execution of meeting agendas and distributes materials.",
-     "Monitor project execution aspects to ensure timely contribution by team members."
-    ],
-    "wants": [
-     "Problem-solving skills and the ability to analyze workflow/processes",
-     "Ability to effectively prioritize and execute tasks"
-    ],
-    "nice": [
-     "Associates\u2019 Degree required; Bachelors\u2019 Degree preferred",
-     "1 year required, 2 years preferred of direct work in project management capacity"
-    ],
-    "years": 1,
-    "degree": true
    }
   },
   {
@@ -11267,48 +10991,6 @@
    }
   },
   {
-   "id": "jcy:171656",
-   "title": "Pharmacy Technician - Ohio",
-   "company": "Waymark",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$22-$25/yr",
-   "hourly": 22.0,
-   "posted": "2026-12-25",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171656-pharmacy-technician-ohio",
-   "sourceUrl": "https://jobicy.com/jobs/171656-pharmacy-technician-ohio",
-   "source": "Jobicy",
-   "career": "care",
-   "summary": "About Waymark Waymark is a mission-driven team of healthcare providers, technologists, and builders working to transform care for people with Medicaid benefits. We partner with communities to deliver technology-enabled, human-centered support that helps patients stay healthy and ",
-   "type": "Full-Time",
-   "skills": [
-    "Customer service",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Communicate with patients and healthcare providers to assist in completing medication prior authorizations, navigate formulary changes, manage side effects, and identify therapeuti",
-     "Facilitate timely responses to internal Waymark requests for pharmacy team assistance by obtaining and documenting medication information and verifying eligibility, formulary, bene",
-     "Provide accurate and timely documentation to ensure productivity and quality metrics are met.",
-     "Actively participate in innovation with an evolving startup environment by identifying trends, resolving problems, recommending improvements, and implementing process improvement c"
-    ],
-    "wants": [
-     "Experience with and commitment to improving healthcare for underserved populations.",
-     "Ability to collaborate and communicate effectively in a multidisciplinary team setting.",
-     "Strong interpersonal communication skills, comfortable with proactively engaging patients telephonically, comfortable reaching out to on-site clinicians, payors, and pharmacies tel",
-     "Ability to navigate proficiently within multiple computer systems including (but not limited to spreadsheets, EMRs, and others).",
-     "Experience with lean process improvement and/or other quality improvement initiatives and development and implementation of new operational workflows."
-    ],
-    "nice": [],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
    "id": "him:rhycon/jobs/founding-sales-development-representative-sdr-us-based-only",
    "title": "Founding Sales Development Representative (SDR) \u2013 US-based only",
    "company": "Rhycon",
@@ -12143,304 +11825,365 @@
    }
   },
   {
-   "id": "jcy:171840",
-   "title": "Insight Channel Sales Engineer",
-   "company": "Commvault",
+   "id": "jcy:172176",
+   "title": "Enterprise Sales Development Representative",
+   "company": "Toptal",
    "companySlug": "",
    "location": "Remote (USA)",
    "remote": "Remote",
-   "pay": "$93,500-$185,150/yr",
-   "hourly": 44.95,
-   "posted": "2026-12-26",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-27",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171840-insight-channel-sales-engineer",
-   "sourceUrl": "https://jobicy.com/jobs/171840-insight-channel-sales-engineer",
+   "applyUrl": "https://jobicy.com/jobs/172176-enterprise-sales-development-representative-4",
+   "sourceUrl": "https://jobicy.com/jobs/172176-enterprise-sales-development-representative-4",
    "source": "Jobicy",
    "career": "other",
-   "summary": "Recruitment Fraud Alert We\u2019ve learned that scammers are impersonating Commvault team members\u2014including HR and leadership\u2014via email or text. These bad actors may conduct fake interviews and ask for personal information, such as your social security number. What to know: Commvault ",
+   "summary": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe, Toptal is the world\u2019s largest fully remote workforce. We",
    "type": "Full-Time",
    "skills": [
-    "AWS",
-    "Exchange",
     "Salesforce",
+    "Excel",
     "Sales"
    ],
-   "flags": [
-    "Asks for SSN early"
-   ],
-   "flagInfo": [
-    {
-     "label": "Asks for SSN early",
-     "why": "You only give your SSN after a real offer, on official onboarding (I-9/W-4) forms, never in an application or chat.",
-     "level": "red"
-    }
-   ],
+   "flags": [],
+   "flagInfo": [],
    "about": {
     "does": [
-     "We will never ask you to submit sensitive documents (including banking information, SSN, etc) before your first day.",
-     "Assist with potential product or process improvements to appropriate internal groups and participate where vital in formulating innovative solutions.",
-     "Work in a rapid growth environment where priorities, roles and responsibilities are continuously updated to meet market and customer demands.",
-     "Experienced in participating in and establishing teams of specialists to support customers and sales cycles to successful outcomes."
+     "Begin the Relationship: Through lead-generation activities and cold-calling, you will prospect, educate, qualify, and develop sales-ready leads and opportunities from unsigned clie",
+     "Client and Industry Knowledge: Clients are at the heart of everything we do. As the first point of contact for future Enterprise clients, you will be building rapport through strat",
+     "Collaborate with Team Members: You will collaborate with your team and Sales Executives to pursue opportunities, recommend appropriate follow-up actions, and schedule qualified mee",
+     "Learn how to maintain excellent data integrity in Salesforce.com."
     ],
     "wants": [
-     "Continuously develop and maintain technical and market expertise through training, certifications, conferences, etc.",
-     "5+ years in the software or storage industry; 3+ years of proven experience serving in a pre-sales sales engineer role.",
-     "Specialized knowledge/skills and demonstrated proficiency with at least one major open systems operating system, hypervisor or cloud.",
-     "Enterprise application exposure or knowledge of SAP, Oracle, Exchange, db2, SharePoint, etc.",
-     "Solid knowledge of infrastructure technologies such as storage, servers, networking, cloud, hyper-convergence, etc."
+     "Become proficient in using our SaaS tools.",
+     "Bachelor\u2019s degree is required.",
+     "1 year of experience as an Enterprise SDR.",
+     "Knowledgeable. Broad understanding of business challenges encountered by Enterprise clients.",
+     "Proactive. Understand our mission and do the work required to drive us to that goal by following a process and being creative."
     ],
-    "nice": [
-     "BS or MS degree in Computer Science/engineering or related and proven technical field experience in IT industry preferred."
-    ],
-    "years": 3,
+    "nice": [],
+    "years": 1,
     "degree": true
    }
   },
   {
-   "id": "jcy:171838",
-   "title": "Alliances Field Engineer",
-   "company": "Canonical",
+   "id": "jcy:172161",
+   "title": "Mechanical II",
+   "company": "CannonDesign",
    "companySlug": "",
-   "location": "Remote (Anywhere)",
+   "location": "Remote (USA)",
    "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
+   "pay": "$70,737-$83,220/yr",
+   "hourly": 34.01,
+   "posted": "2026-12-27",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171838-alliances-field-engineer-2",
-   "sourceUrl": "https://jobicy.com/jobs/171838-alliances-field-engineer-2",
+   "applyUrl": "https://jobicy.com/jobs/172161-mechanical-ii",
+   "sourceUrl": "https://jobicy.com/jobs/172161-mechanical-ii",
    "source": "Jobicy",
    "career": "other",
-   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. ",
+   "summary": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. Candidates must be located in or near a CannonDesign office. ABOUT THE ROLE You will be a member of our multi-disciplinary team and will work under the directi",
    "type": "Full-Time",
    "skills": [
-    "Azure",
-    "AWS",
-    "Linux",
-    "Python",
-    "SQL",
-    "Bash",
+    "NIST",
     "Excel"
    ],
    "flags": [],
    "flagInfo": [],
    "about": {
     "does": [
-     "Python and bash understanding, troubleshooting skills",
-     "Employee Assistance Programme",
-     "You will support various alliances and partners of Canonical to adopt our products and technologies, help business leaders to define joint go-to-market programs with partners from",
-     "If you have a passion for the latest open source technologies, cloud-native development, data center technologies such as Kubernetes and computer networking, you will love the Alli"
+     "Review shop drawings for compliance of specifications and contract documents.",
+     "May independently research as need arises and respond to emergent issues.",
+     "Assists in gathering information to respond to RFI\u2019s and review of change orders in the preparation of construction documents.",
+     "Perform other duties as assigned."
     ],
     "wants": [
-     "High motivation, ability to multi-task and follow-up reliably on commitments",
-     "Ability to travel globally up to 30% of the time",
-     "Degree in Computer Science, Mathematics, Physics or related technical field experience"
+     "Perform job site visits to verify existing conditions and observe construction progress. Site visits frequently require a physical walk-through of site.",
+     "Minimum of 4 years of related experience required.",
+     "Able to effectively handle multiple projects.",
+     "Experience in computer applications for engineering design programs (i.e. Revit, Trane Trace or Trane 3D Plus) required.",
+     "Candidates must be located in or near a CannonDesign office."
     ],
     "nice": [
-     "Extensive experience with Linux (Ubuntu preferred), Kubernetes, Ceph, software automation",
-     "In addition to base pay, we offer a performance-driven annual bonus."
+     "Bachelor or Master's degree in Engineering required. Bachelor or Master's degree in Engineering from an ABET accredited program preferred.",
+     "EIT/FE in the United States preferred.",
+     "LEED accreditation preferred."
     ],
-    "years": null,
+    "years": 4,
     "degree": true
    }
   },
   {
-   "id": "jcy:171836",
-   "title": "Architectural Assessor II",
-   "company": "CannonDesign",
+   "id": "jcy:172129",
+   "title": "Freelance Motion Designer",
+   "company": "HUSH",
    "companySlug": "",
    "location": "Remote (USA)",
    "remote": "Remote",
-   "pay": "$61,200-$79,200/yr",
-   "hourly": 29.42,
-   "posted": "2026-12-26",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-27",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171836-architectural-assessor-ii",
-   "sourceUrl": "https://jobicy.com/jobs/171836-architectural-assessor-ii",
+   "applyUrl": "https://jobicy.com/jobs/172129-freelance-motion-designer",
+   "sourceUrl": "https://jobicy.com/jobs/172129-freelance-motion-designer",
    "source": "Jobicy",
    "career": "other",
-   "summary": "The Opportunity: At FOS, it\u2019s all about the people. We\u2019re constantly growing, and that\u2019s where this new opportunity comes in. This position can be done in any state in the United States. Preference will be given to candidates located in the Houston, Denver, Chicago, or Buffalo re",
+   "summary": "Role: Freelance Motion Designer Level: Mid-level Supervisor: Art Director/Design Director Who we are: We are a team of Proactive, Respectful, Communicative, Candid and Curious leaders seeking new team members who share our values. We are world-class experience designers, technolo",
+   "type": "Contract",
+   "skills": [],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Evaluation: Semi-annual meetings reviewing progress across core responsibilities, professional, and personal goals."
+    ],
+    "wants": [
+     "Be nimble, and able to pivot.",
+     "\u20223-5+ years of design experience in a high-paced design agency or corporation.",
+     "\u2022Bachelor\u2019s degree, or equivalent work experience in design and related studies."
+    ],
+    "nice": [],
+    "years": 5,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:172127",
+   "title": "Strategic Partnerships",
+   "company": "Abby Care",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$80,000-$110,000/yr",
+   "hourly": 38.46,
+   "posted": "2026-12-27",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172127-strategic-partnerships-3",
+   "sourceUrl": "https://jobicy.com/jobs/172127-strategic-partnerships-3",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "About Abby Care: Powering the future of care at home for all of America. Abby Care is building the leading AI-native platform for family-led care. America is facing a growing care crisis. Millions more people need care at home than ever. Over 50 million family caregivers support ",
    "type": "Full-Time",
    "skills": [
-    "Microsoft Office"
+    "AWS",
+    "Excel"
    ],
    "flags": [],
    "flagInfo": [],
    "about": {
     "does": [
-     "Work with client and other on-site personnel to assess client assets by maintaining a typical daily walk rate from 100,000 to 175,000 square feet per day",
-     "Prepare project progress documentation for project manager review",
-     "Acting as an Architectural Assessor on projects, this person will be responsible for observing, identifying, and documenting all architectural, structural, and civil systems for a",
-     "Additionally, Architectural Assessors are responsible for leading and supporting more junior Architectural Assessors on their project team, ensuring work quality for the Architectu"
+     "A consultative edge that sets you apart. You'll become the go-to expert case managers call first, not just another vendor in their inbox.",
+     "Using a highly consultative, relationship-driven approach, you will help case management agencies fundamentally understand the Abby Care value proposition - how we enable caregiver"
     ],
     "wants": [
-     "Determine condition, remaining useful life, required costs, and remedial measures",
-     "A minimum of 4 years\u2019 of related experience required.",
-     "Strong interpersonal, written, and verbal communication skills and ability to manage multiple projects simultaneously",
-     "Strong proficiency with AutoCAD is required",
-     "Must have advanced proficiency in Microsoft Office"
+     "Familiarity with Colorado's CMA landscape. You know how Case Management Agencies operate, how case managers think and what they need to confidently place a client.",
+     "Self-directed, you are comfortable setting and achieving goals that move the mission forward.",
+     "If you have a disability and require reasonable accommodation during any portion of the application or hiring process, contact talent@abbycare.org ."
     ],
     "nice": [
-     "Direct experience in conducting architectural facility condition assessments strongly preferred.",
-     "Experience assessing healthcare and educational institutions strongly preferred.",
-     "Prior cost estimating experience is a plus"
+     "4+ years of field based relationship or business development experience, ideally within the CO CMA landscape, with a deep understanding of Medicaid, disability services, or home-ba"
     ],
     "years": 4,
     "degree": false
    }
   },
   {
-   "id": "jcy:171832",
-   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
-   "company": "Canonical",
+   "id": "jcy:172101",
+   "title": "Database Developer",
+   "company": "Oddball",
    "companySlug": "",
-   "location": "Remote (APAC,  EMEA,  LATAM,  Canada,  USA)",
+   "location": "Remote (USA)",
    "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
+   "pay": "$90,000-$130,000/yr",
+   "hourly": 43.27,
+   "posted": "2026-12-27",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
-   "sourceUrl": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
+   "applyUrl": "https://jobicy.com/jobs/172101-database-developer",
+   "sourceUrl": "https://jobicy.com/jobs/172101-database-developer",
    "source": "Jobicy",
    "career": "other",
-   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. ",
+   "summary": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives o",
    "type": "Full-Time",
    "skills": [
-    "Linux",
     "Python",
-    "TCP/IP",
-    "DHCP",
-    "Excel"
+    "SQL"
    ],
    "flags": [],
    "flagInfo": [],
    "about": {
     "does": [
-     "Evaluating contributions of other engineers to maintain high-quality software standards.",
-     "Debugging issues on open source code and team maintained code.",
-     "Working with a team to maintain Ubuntu, silicon features, and silicon-optimized packages across platforms and technologies such as:",
-     "Team Member Assistance Program &amp; Wellness Platform"
+     "Designs, builds, and maintains data warehouse and operational data store structures",
+     "Tunes database performance through indexing , query optimization, and monitoring",
+     "Documents data models, pipelines, and integrations so other teams can use and maintain them",
+     "Performs other related duties as assigned."
     ],
     "wants": [
-     "Undergraduate degree in a technical subject or a compelling narrative about your alternative chosen path",
-     "Fundamental understanding of package management and dependency resolution",
-     "Experience with one or more of the following:"
+     "Works with analysts, product owners, and stakeholders to refine requirements, then builds the data solution to meet them",
+     "Experience with data modeling and schema design",
+     "Hands-on experience with platforms like SQL Server , Oracle , PostgreSQL , Iceberg , or .",
+     "Experience integrating data across disparate systems and formats",
+     "Communicates clearly and openly, whether it's explaining requirements to stakeholders or writing technical documentation"
     ],
     "nice": [
-     "In addition to base pay, we offer a performance-driven annual bonus or commission."
+     "Exposure to healthcare data standards like OMOP , HL7 , or FHIR is a plus",
+     "Experience supporting DHA or other federal health programs is preferred",
+     "Familiarity with AI-assisted development tools ( Claude Code , Cursor , Copilot ) is a plus"
     ],
     "years": null,
     "degree": true
    }
   },
   {
-   "id": "jcy:171813",
-   "title": "Engineering Intern \u2013 Gen AI for FP&A Platform",
-   "company": "Drivetrain",
+   "id": "jcy:172098",
+   "title": "Advancement Data and Reporting Analyst - 2025960",
+   "company": "World Relief",
    "companySlug": "",
    "location": "Remote (USA)",
    "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
+   "pay": "$69,000-$75,000/yr",
+   "hourly": 33.17,
+   "posted": "2026-12-27",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171813-engineering-intern-gen-ai-for-fp-a-platform",
-   "sourceUrl": "https://jobicy.com/jobs/171813-engineering-intern-gen-ai-for-fp-a-platform",
+   "applyUrl": "https://jobicy.com/jobs/172098-advancement-data-and-reporting-analyst-2025960",
+   "sourceUrl": "https://jobicy.com/jobs/172098-advancement-data-and-reporting-analyst-2025960",
    "source": "Jobicy",
    "career": "other",
-   "summary": "Drivetrain is on a mission to empower businesses to make better decisions. Our financial planning &amp; decision-making platform helps companies scale and achieve their targets predictably. Drivetrain is a remote-first company headquartered in the San Francisco Bay Area. Founded ",
-   "type": "Internship",
-   "skills": [
-    "Excel"
-   ],
+   "summary": "Are you a person of compassion? An advocate for justice? Someone who stands up for the rights of the vulnerable and speaks out for the marginalized, the exploited and the forgotten? Do you believe in our calling as Christians to welcome the least of these and love our neighbor? I",
+   "type": "Full-Time",
+   "skills": [],
    "flags": [],
    "flagInfo": [],
    "about": {
     "does": [
-     "You will work on real-world projects involving Retrieval-Augmented Generation (RAG), Agentic AI, and Large Language Models (LLMs) to enhance our FP&amp;A (Financial Planning &amp;",
-     "Document &amp; Present: Clearly document your work, build workflow diagrams, and present results to the team."
+     "Respond to routine data and reporting requests from Advancement staff.",
+     "Assist with recurring fundraising and revenue reporting.",
+     "Respond to questions about report results, available data, and common reporting definitions.",
+     "Document common reporting requests and procedures."
     ],
     "wants": [
-     "\ud83d\udc9c Remote-friendly: Drivetrain brings together the best and the brightest, no matter where they are and provides them a great degree of autonomy.",
-     "Academic Background: Currently pursuing or recently completed a degree in Computer Science or a related field.",
-     "Technical Skills: Strong understanding of DSA (Data Structures &amp; Algorithms), system design, and problem-solving.",
-     "AI/ML Exposure: Familiarity with concepts such as RAG, Agentic AI, and LLMs.",
-     "Practical Experience: Demonstrated ability to build and showcase end-to-end projects in AI/ML or related fields."
+     "Able to affirm and/or acknowledge World Reliefs Core Beliefs , Statement of Faith , Christian Identity and National Association of Evangelicals' For the Health of The Nation docume",
+     "College degree in mathematics, data analytics, or related field required.",
+     "1-3 years of relevant experience working with CRM systems, marketing analytics, or a related area.",
+     "At least one year of experience using Power BI, including maintaining or updating reports and dashboards.",
+     "Experience using, or demonstrated ability to learn, marketing platforms such as HubSpot."
     ],
-    "nice": [
-     "Completion of relevant projects is preferred."
-    ],
-    "years": null,
+    "nice": [],
+    "years": 1,
     "degree": true
    }
   },
   {
-   "id": "jcy:171812",
-   "title": "Solutions Engineer",
-   "company": "infisical",
+   "id": "jcy:172060",
+   "title": "Safety Engineer (Backend Leaning)",
+   "company": "Elevenlabs",
    "companySlug": "",
-   "location": "Remote (USA)",
+   "location": "Remote (Hungary,  Ireland,  Poland,  Spain,  Switzerland,  UK,  USA)",
    "remote": "Remote",
    "pay": "",
    "hourly": null,
-   "posted": "2026-12-26",
+   "posted": "2026-12-27",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171812-solutions-engineer-9",
-   "sourceUrl": "https://jobicy.com/jobs/171812-solutions-engineer-9",
+   "applyUrl": "https://jobicy.com/jobs/172060-safety-engineer-backend-leaning-2",
+   "sourceUrl": "https://jobicy.com/jobs/172060-safety-engineer-backend-leaning-2",
    "source": "Jobicy",
    "career": "other",
-   "summary": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, datab",
+   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to larg",
    "type": "Full-Time",
    "skills": [
+    "AWS",
+    "Python",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and",
+     "Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.",
+     "Respond to emerging threats: Partner closely with the Investigations team to identify emerging abuse patterns, understand evolving threats, and continuously improve existing safety",
+     "Own production infrastructure: Build and maintain a growing ecosystem of internal safety services, taking ownership of their architecture, deployment, reliability, monitoring, and"
+    ],
+    "wants": [
+     "Collaborate across teams: Work closely with Product, Legal, and Safety Policy teams to translate business, regulatory, and policy requirements into scalable engineering solutions.",
+     "Legal: Translate legal and regulatory requirements into practical, scalable safety systems.",
+     "Safety Policy: Collaborate on how safety policies are implemented technically, while helping inform policy decisions through an understanding of engineering capabilities and constr",
+     "5+ years of software engineering experience building and operating production systems.",
+     "Proficiency in Python and experience with modern backend frameworks."
+    ],
+    "nice": [
+     "If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw."
+    ],
+    "years": 5,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:172057",
+   "title": "Full-Stack Engineer",
+   "company": "Elevenlabs",
+   "companySlug": "",
+   "location": "Remote (Bulgaria,  Germany,  Ireland,  Netherlands,  Spain,  UK,  USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-27",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172057-full-stack-engineer-15",
+   "sourceUrl": "https://jobicy.com/jobs/172057-full-stack-engineer-15",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to larg",
+   "type": "Full-Time",
+   "skills": [
+    "Python",
+    "Excel",
     "Sales"
    ],
    "flags": [],
    "flagInfo": [],
    "about": {
     "does": [
-     "Ensuring new customers are activated, happy, and have all of their questions answered;",
-     "Improving documentation and public facing materials based on customer feedback.",
-     "You'll play a critical role in helping organizations adopt Infisical by demonstrating technical value, driving successful implementations, and expanding product usage across accoun",
-     "We operate primarily as a remote team but maintain a strong presence in San Francisco, where we have an office."
+     "ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and",
+     "Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.",
+     "Building and maintaining our products and platform on top of our cutting-edge voice models, which will be used by millions of users.",
+     "Maintaining and strengthening our internal infrastructure as we scale and grow to ensure that our products remain live, performant and secure."
     ],
     "wants": [
-     "Running proof-of-concept with leads, guiding customer through onboarding, or being able to recommend best practices for specific architectures and use cases.",
-     "Understanding user journey and being able to guide UX/DX roadmap",
-     "Strong written and verbal communication skills\u2014able to clearly articulate technical concepts.",
-     "Familiarity with secret management tools or developer security platforms.",
-     "Solid understanding of developer workflows and/or DevSecOps infrastructure."
+     "High degrees of ownership. You will be responsible for shipping end-to-end features across the front and back ends of our stack, as well as helping set the direction of the feature",
+     "Experience with Web Development using Typescript/React",
+     "Familiarity with common software and system design patterns and infrastructure including APIs, cloud infrastructure tools, storage solutions, data structures etc.",
+     "We do not require any formal experience, certifications, or degrees."
     ],
     "nice": [
-     "Prior experience in development, systems engineering, or DevOps (open source contributions are a plus)."
+     "Bonus: Test design and security awareness",
+     "If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw."
     ],
     "years": null,
     "degree": false
    }
   },
   {
-   "id": "jcy:171810",
-   "title": "Financial Analyst",
-   "company": "CertiK",
+   "id": "jcy:172016",
+   "title": "Staff UX Researcher",
+   "company": "Phantom",
    "companySlug": "",
    "location": "Remote (USA)",
    "remote": "Remote",
-   "pay": "$70,000-$90,000/yr",
-   "hourly": 33.65,
+   "pay": "",
+   "hourly": null,
    "posted": "2026-12-26",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171810-financial-analyst-4",
-   "sourceUrl": "https://jobicy.com/jobs/171810-financial-analyst-4",
+   "applyUrl": "https://jobicy.com/jobs/172016-staff-ux-researcher",
+   "sourceUrl": "https://jobicy.com/jobs/172016-staff-ux-researcher",
    "source": "Jobicy",
    "career": "other",
-   "summary": "About CertiKBorn from groundbreaking research at Columbia and Yale, CertiK has grown to become the largest Web3 security platform, combining proprietary models with comprehensive security solutions and end-to-end toolkits to support the full lifecycle of Web3 development. Founded",
+   "summary": "Phantom is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, including perpetuals, prediction markets, tokenized assets, stablecoins and memes. Phantom users are a",
    "type": "Full-Time",
    "skills": [
-    "Python",
+    "AWS",
     "SQL",
-    "Incident response",
-    "Excel",
-    "Sales"
+    "NIST",
+    "Scheduling"
    ],
    "flags": [
     "Crypto payments mentioned"
@@ -12454,616 +12197,209 @@
    ],
    "about": {
     "does": [
-     "Data Maintenance &amp; Record Keeping: Maintain, scrub, and organize large sets of financial records, ensuring absolute data integrity across ledgers and reporting systems.",
-     "Pre/Post-close Preparation &amp; Support: Assist the accounting team by organizing, reviewing, and cleaning up pre-close items, ensuring financial data is accurately prepared for t",
-     "Analysis &amp; Modeling: Assist with financial modeling, perform profitability analysis, and provide support in building and maintaining budget models and forecasting processes.",
-     "Proactive Task Management: Actively identify process gaps, discrepancies, or operational inefficiencies, and independently initiate and complete tasks to resolve them."
+     "Make research easy to engage with through clear paths for researcher-led work, coached self-service, and specialist support, backed by a well-maintained participant panel, reusable",
+     "UX Researcher at Phantom, you will help us understand how people manage their money, discover opportunities, and trade with confidence.",
+     "You will combine direct user understanding with behavioral data to build shared evidence that informs strategy, priorities, and execution across Product, Design, Engineering, Data",
+     "Phantom does not sell your information and your materials will be handled securely and in accordance with applicable data protection laws."
     ],
     "wants": [
-     "Bachelor\u2019s or Master\u2019s degree in finance, accounting, or a related field, with 1-2 years of relevant professional experience.",
-     "Solid foundational understanding of accounting principles (e.g., GAAP, double-entry bookkeeping, accruals).",
-     "Proficient with Excel with a strong emphasis on data manipulation and demonstrated hands-on experience in financial process automation.",
-     "Highly detail-oriented with excellent problem-solving and analytical skills\u2014must be comfortable diving deep into the data to find and fix discrepancies.",
-     "Self-motivated and proactive: proven ability to independently identify tasks, take ownership, and drive them to completion with minimal supervision."
+     "8+ years of experience leading product research end to end, with a portfolio showing your ownership and how your work changed product or business decisions.",
+     "Sound analytical judgment, including the ability to partner with Data Science, interpret behavioral data, and explain sampling and evidence limitations.",
+     "Clear, direct, and kind communication, strong synthesis, and demonstrated ability to translate research into insights that inform decisions across functions. Explain implications f",
+     "Curiosity about financial products and the ability to make complex or unfamiliar experiences understandable.",
+     "Familiarity with product analytics, SQL, or AI-assisted research workflows, supported by strong human judgment."
     ],
     "nice": [],
-    "years": 1,
-    "degree": true
+    "years": 8,
+    "degree": false
    }
   },
   {
-   "id": "jcy:171807",
-   "title": "Data Engineering Intern",
-   "company": "Wurl",
+   "id": "jcy:172010",
+   "title": "Machine Learning PhD Intern, Economics",
+   "company": "Instacart",
    "companySlug": "",
-   "location": "Remote (Canada,  USA)",
+   "location": "Remote (USA)",
    "remote": "Remote",
-   "pay": "",
-   "hourly": null,
+   "pay": "$33-$45/yr",
+   "hourly": 33.0,
    "posted": "2026-12-26",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171807-data-engineering-intern-3",
-   "sourceUrl": "https://jobicy.com/jobs/171807-data-engineering-intern-3",
+   "applyUrl": "https://jobicy.com/jobs/172010-machine-learning-phd-intern-economics",
+   "sourceUrl": "https://jobicy.com/jobs/172010-machine-learning-phd-intern-economics",
    "source": "Jobicy",
    "career": "other",
-   "summary": "About Wurl, LLC. At Wurl, our mission is to create innovative technologies and services that help accelerate the shift to streaming. At our core, we are innovators focused on driving the streaming industry forward with technologies that help connect viewers to the right content a",
+   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting compl",
    "type": "Internship",
    "skills": [
-    "AWS",
     "Python",
-    "SQL",
-    "Scheduling",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Assist in developing monitoring and alerting systems for data consistency and configuration integrity.",
-     "Contribute to internal documentation and knowledge bases related to ETL, validation, and alerting procedures.",
-     "We\u2019re looking for a Data Engineering Intern to assist in enhancing the quality and reliability of our data collection platform.",
-     "If you need assistance and/or a reasonable accommodation due to a disability during the application or recruiting process, please send us a request at jobs@applovin.com AppLovin wi"
-    ],
-    "wants": [
-     "Currently pursuing or recently completed a Bachelor\u2019s or Master\u2019s degree in Computer Science, Data Science, or related field. GPA of 3.5 or more",
-     "Familiarity with SQL and Python.",
-     "Proven experience with industry-grade database solutions and with AWS (1+ years)",
-     "Experience with ETL creation",
-     "1+ years of relevant past internships"
-    ],
-    "nice": [
-     "Understanding of basic cloud concepts (AWS preferred)."
-    ],
-    "years": 1,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:171804",
-   "title": "Backend Engineer",
-   "company": "Drivetrain",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171804-backend-engineer-6",
-   "sourceUrl": "https://jobicy.com/jobs/171804-backend-engineer-6",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Drivetrain is on a mission to empower businesses to make better decisions. Our financial planning &amp; decision-making platform helps companies scale and achieve their targets predictably. Drivetrain is a remote-first company headquartered in the San Francisco Bay Area. Founded ",
-   "type": "Full-Time",
-   "skills": [
-    "AWS",
-    "SQL",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "The role involves working on challenging problems in backend application development, algorithms, system design, and serving in production.",
-     "Take accountability for the quality, total cost of ownership, maintainability and security of the component developed.",
-     "Contribute to existing documentation or educational content and adapt content based on product/program updates and user feedback."
-    ],
-    "wants": [
-     "\ud83d\udc9c Remote-friendly: Drivetrain brings together the best and the brightest, no matter where they are and provides them a great degree of autonomy.",
-     "Determine operational feasibility by evaluating analysis, problem definition, requirements, solution development and proposed solutions.",
-     "Has a deep understanding of algorithms, data structures, and distributed systems.",
-     "Has at least 3 years of experience in software engineering.",
-     "Experience with the above-mentioned stack would be helpful but is not necessary."
-    ],
-    "nice": [],
-    "years": 3,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:171777",
-   "title": "Software Engineer Intern",
-   "company": "ShopBack",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171777-software-engineer-intern",
-   "sourceUrl": "https://jobicy.com/jobs/171777-software-engineer-intern",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Our Journey The ShopBack Group is Asia-Pacific's leading shopping and rewards platform, trusted by over 20 million active members across 13 markets, including Germany and the United States. Driven by the vision to make every day more rewarding, ShopBack saves members money and ti",
-   "type": "Internship",
-   "skills": [
-    "Sales"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "You stay curious and sceptical . You ask why the AI gave an answer, and you check it before you trust it.",
-     "AI agents are part of how we build every day, so you will orchestrate and build with them from day one."
-    ],
-    "wants": [
-     "You have good fundamentals . You can write clean code, you are familiar with design patterns, and you understand data structures, APIs, and testing.",
-     "You learn fast . You are excited to learn new things. You are comfortable when you do not know something yet, and you ask good questions."
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:171748",
-   "title": "Professional Services Engineer I",
-   "company": "Jamf",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$55,100-$99,800/yr",
-   "hourly": 26.49,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171748-professional-services-engineer-i",
-   "sourceUrl": "https://jobicy.com/jobs/171748-professional-services-engineer-i",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "At Jamf, we believe in an open, flexible culture based on respect and trust. Our track record and thriving work environment all stem from the freedom we grant ourselves to get the job done right. We take pride in helping tens of thousands of customers around the globe succeed wit",
-   "type": "Full-Time",
-   "skills": [
-    "Active Directory",
-    "Entra ID",
-    "Google Workspace",
-    "Exchange",
-    "macOS",
-    "Linux",
-    "Python",
-    "Bash",
-    "REST API",
-    "NIST",
-    "Customer service",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Provide an efficient onboarding experience for new users by assisting with the installation, configuration and setup, workflow enhancements, and training of Jamf\u2019s products in acco",
-     "Assist with the migration of data from an on-premise installation to cloud environment as needed.",
-     "Apply troubleshooting and problem-solving skills to ensure successful implementation and sustainability for client environments.",
-     "Contribute to and maintain departmental documentation."
-    ],
-    "wants": [
-     "Teach public and private instructor-led, certified training courses to customers, partners, and colleagues in multiple locations throughout the Americas.",
-     "Maintain a proficient level of knowledge of Jamf products, Apple products, and related technologies as measured by certifications and Jamf training completion.",
-     "Minimum of 2 years of experience providing iOS and macOS related technical support or training to end-users (Required).",
-     "Minimum of 2 years providing administrative support for client management software (Required).",
-     "Ability to adapt and solve challenges quickly and efficiently."
-    ],
-    "nice": [
-     "Experience providing administrative support for Jamf products and peripheral technologies (Preferred).",
-     "Server platform experience \u2013 Windows and Linux (Preferred).",
-     "Ability to interpret and deploy scripts written in Bash, Python, or Swift (Preferred)."
-    ],
-    "years": 2,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:171738",
-   "title": "Project Beid - Korean E-commerce Product Matching Annotator",
-   "company": "Welo Global",
-   "companySlug": "",
-   "location": "Remote (Australia,  Canada,  China,  USA)",
-   "remote": "Remote",
-   "pay": "$24/yr",
-   "hourly": 24.0,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171738-project-beid-korean-e-commerce-product-matching-annotator-2",
-   "sourceUrl": "https://jobicy.com/jobs/171738-project-beid-korean-e-commerce-product-matching-annotator-2",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Responsibilities - Review pairs of e-commerce listings and decide whether they are the same product and the same sellable variant, returning ACCEPT or REJECT. - Compare key attributes such as brand, model number, size/capacity, color, quantity, and set composition, using product ",
-   "type": "Contract",
-   "skills": [
-    "NIST",
-    "VPN",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Responsibilities - Review pairs of e-commerce listings and decide whether they are the same product and the same sellable variant, returning ACCEPT or REJECT.",
-     "- Handle special cases per project rules, such as missing or blocked pages, and variant options shown as swatches with none pre-selected.",
-     "Once production starts, you will need to use a VPN.",
-     "(Opera is a free built-in VPN and needs no extra installation.) We will send you setup instructions before production begins."
-    ],
-    "wants": [
-     "Requirements - At native proficiency level of Korean.",
-     "- Able to read product titles, specifications, and text within images.",
-     "- Familiarity with e-commerce product data (SKUs, variants, bundles, gifts, capacity and quantity notation).",
-     "- Ability to apply rules consistently and document the reasoning.",
-     "- Proficiency with Excel/CSV."
-    ],
-    "nice": [
-     "Experience in merchandising, data annotation, or content moderation is a plus."
-    ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:171737",
-   "title": "Project Beid - Korean E-commerce Product Matching Annotation Reviewer",
-   "company": "Welo Global",
-   "companySlug": "",
-   "location": "Remote (Australia,  Canada,  China,  USA)",
-   "remote": "Remote",
-   "pay": "$27/yr",
-   "hourly": 27.0,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171737-project-beid-korean-e-commerce-product-matching-annotation-reviewer-2",
-   "sourceUrl": "https://jobicy.com/jobs/171737-project-beid-korean-e-commerce-product-matching-annotation-reviewer-2",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Responsibilities - Review annotators\u2019 ACCEPT/REJECT decisions and reject reason codes, with a focus on preventing false matches and false rejects. - Sample-check or fully review high-risk rows (multiple codes, OTHERS, rows with uncertainty notes). - Correct errors, give feedback ",
-   "type": "Contract",
-   "skills": [
-    "NIST",
-    "VPN"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Responsibilities - Review annotators\u2019 ACCEPT/REJECT decisions and reject reason codes, with a focus on preventing false matches and false rejects.",
-     "- Compile questions for the client where rules are ambiguous, and maintain a clarification log.",
-     "- Monitor progress to ensure on-time delivery.",
-     "Once production starts, you will need to use a VPN."
-    ],
-    "wants": [
-     "Requirements - At native proficiency level of Korean.",
-     "- Strong judgment on edge cases, with the ability to explain decisions clearly.",
-     "- Clear communication and the ability to give constructive feedback.",
-     "- Understanding of AI-assisted annotation workflows and associated risk controls.",
-     "Production: VPN required."
-    ],
-    "nice": [
-     "- 1+ years of experience in data annotation, content moderation, or QA; team lead or training experience preferred.",
-     "Nice to have - Experience building evaluation sets, analyzing accuracy, or managing annotation quality."
-    ],
-    "years": 1,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:171722",
-   "title": "Content Creator, FloElite",
-   "company": "FloSports, Inc.",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171722-content-creator-floelite",
-   "sourceUrl": "https://jobicy.com/jobs/171722-content-creator-floelite",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "FloSports is a world-class sports media company strategically positioned to be the essential destination for passionate sports fans, delighting them with live event coverage, breaking news, highlights, stats, rankings, and team and player profiles. We are growing Our Sports every",
-   "type": "Contract",
-   "skills": [],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Own the day-to-day content ideation and publishing for FloElite social channels",
-     "Maintain a consistent social presence between live events through athlete stories, competition storylines, evergreen content, archival footage, trends and other relevant CrossFit c",
-     "You\u2019ll be the primary person responsible for FloElite\u2019s social presence, including ideating, creating and publishing content around live events and maintaining an active, relevant",
-     "The workload will increase around major FloElite events, with the expectation that the contractor remains actively engaged in maintaining the brand\u2019s social presence throughout the"
-    ],
-    "wants": [
-     "Help establish the athletes, rivalries and broader narratives that make FloElite events feel must-watch",
-     "Deep knowledge of CrossFit, functional fitness competition, athletes, events and the broader community",
-     "Strong understanding of what CrossFit fans care about and which athletes, rivalries and storylines can drive interest",
-     "Ability to identify compelling moments from live competitions and quickly turn them into engaging social content",
-     "Experience independently managing social content from idea through publication"
-    ],
-    "nice": [
-     "Video shooting and editing experience is a plus",
-     "RESPONSIBILITIES: KNOWLEDGE, SKILLS AND ABILITIES: BONUS: This is a contract role designed for someone who can provide consistent weekly support across both live-event periods and"
-    ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:171721",
-   "title": "Virtual Tutor - Maryland",
-   "company": "Amplify",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$15/yr",
-   "hourly": 15.0,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171721-virtual-tutor-maryland",
-   "sourceUrl": "https://jobicy.com/jobs/171721-virtual-tutor-maryland",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "About Amplify Amplify helps teachers bring delight and rigor to students every day. We have become a leader in K\u201312 literacy, biliteracy, math, and science by building inspiring teaching and learning experiences based on research. The Amplify Classroom platform combines curriculu",
-   "type": "Part-Time",
-   "skills": [
-    "AWS",
-    "NIST",
-    "Scheduling"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Fill out paperwork, including tax documents, I9 verification, and a contractor agreement for tutors."
-    ],
-    "wants": [
-     "Minimum High School diploma or equivalent.",
-     "Comfortable and highly skilled with technology.",
-     "Available a minimum of 90 minutes a day, 3 days a week (M-F) at consistent times during the school day between 8am-4pm ET (ex. Mondays, Wednesdays, Fridays 10:00-11:30).",
-     "Complete one or more state/FBI background checks that require fingerprinting. It can take anywhere from 2 to 6+ weeks for your fingerprints to be processed, depending on the assign",
-     "Would you like to receive training and experience in Amplify\u2019s assessment and intervention products?"
-    ],
-    "nice": [
-     "Amplify works to fill each tutor\u2019s desired number of hours; however, we cannot guarantee immediate or overall work at the volume requested, as this is highly dependent on the tutor"
-    ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:171652",
-   "title": "Data Analyst",
-   "company": "MKS2 Technologies",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$80,000-$90,000/yr",
-   "hourly": 38.46,
-   "posted": "2026-12-25",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171652-data-analyst-6",
-   "sourceUrl": "https://jobicy.com/jobs/171652-data-analyst-6",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being",
-   "type": "Contract",
-   "skills": [
-    "SQL",
-    "NIST",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [
-    {
-     "label": "Contractor (1099), not employee",
-     "why": "No taxes are taken out, so you owe them yourself (set aside about 25-30%). Usually no benefits or overtime.",
-     "level": "check"
-    }
-   ],
-   "about": {
-    "does": [
-     "Create reports and dashboards to monitor data quality metrics and identify areas for improvement.",
-     "Reconcile data discrepancies with source system teams and document findings.",
-     "Define, monitor, and report key data quality metrics and performance indicators.",
-     "Collaborate with database administrators and data engineering teams to support analysis and troubleshooting requests."
-    ],
-    "wants": [
-     "Bachelor's degree in Computer Science, Information Technology, Data Analytics, Business Analytics, or a related field.",
-     "Professional experience in data analysis, reporting, or data quality management.",
-     "Intermediate proficiency in SQL , including writing queries for data analysis, validation, and reporting.",
-     "Intermediate proficiency in data analysis , including data profiling, reconciliation, and trend identification.",
-     "Foundational knowledge of:"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:171657",
-   "title": "Data Analyst/ Scrum Master",
-   "company": "MKS2 Technologies",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$90,000-$110,000/yr",
-   "hourly": 43.27,
-   "posted": "2026-12-25",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171657-data-analyst-scrum-master",
-   "sourceUrl": "https://jobicy.com/jobs/171657-data-analyst-scrum-master",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being",
-   "type": "Contract",
-   "skills": [
-    "Jira",
-    "SQL",
-    "NIST",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [
-    {
-     "label": "Contractor (1099), not employee",
-     "why": "No taxes are taken out, so you owe them yourself (set aside about 25-30%). Usually no benefits or overtime.",
-     "level": "check"
-    }
-   ],
-   "about": {
-    "does": [
-     "Collaborate with cross-functional teams during Program Increments (PIs) to manage dependencies and maintain delivery schedules.",
-     "Maintain Agile project documentation, user stories, tasks, and acceptance criteria using Jira and Confluence.",
-     "Experience developing source-to-target mappings, interface documentation, and process flows."
-    ],
-    "wants": [
-     "Partner with CMS stakeholders and Product Owners to gather, define, document, and manage business and technical requirements.",
-     "Develop and maintain requirements documentation, source-to-target mappings, interface specifications, and process flows.",
-     "Perform SQL-based data analysis to validate requirements, investigate data discrepancies, and support technical decision-making.",
-     "Evaluate the impact of data model changes, system integrations, and interoperability requirements.",
-     "Bachelor's degree in Computer Science, Information Technology, Data Analytics, Business Administration, or a related field."
-    ],
-    "nice": [],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:171651",
-   "title": "Partner Success Associate",
-   "company": "Waymark",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$85,000-$100,000/yr",
-   "hourly": 40.87,
-   "posted": "2026-12-25",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171651-partner-success-associate",
-   "sourceUrl": "https://jobicy.com/jobs/171651-partner-success-associate",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "About Waymark Waymark is a mission-driven team of healthcare providers, technologists, and builders working to transform care for people with Medicaid benefits. We partner with communities to deliver technology-enabled, human-centered support that helps patients stay healthy and ",
-   "type": "Full-Time",
-   "skills": [
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Continuously improve the team\u2019s operating model across markets, including trackers, documentation, and recurring operating rhythms.",
-     "Identify recurring manual work, bottlenecks, and duplication; document, test, and refine improved workflows before scaling them. Partner with Analytics, Product, and AI/Data Scienc",
-     "Ensure partner documentation is accurate, navigable, and consistent across accounts to enable cross-coverage, onboarding, and new partner launches.",
-     "Reporting to the VP of Partner Success, this role will support account planning and day-to-day operations, while also contributing to strategic projects."
-    ],
-    "wants": [
-     "Highly organized, detail-oriented self-starter; able to manage many concurrent deliverables, anticipate deadlines, and reliably follow through with minimal oversight.",
-     "Excellent verbal, written, and presentation skills; strong interpersonal skills and ability to communicate clearly and influence internal and external stakeholders",
-     "Value-based care experience, including familiarity with quality performance measures (HEDIS)",
-     "Experience with BI tools (e.g., Sigma) or AI-enabled and automation tools to streamline workflows.",
-     "This role will have the opportunity to build an understanding of Waymark\u2019s model and value-based care for Medicaid, while developing operational and analytical expertise."
-    ],
-    "nice": [
-     "2-4 years of relevant experience in customer or partner success, account management, consulting, project management, or related work, ideally in healthcare / health technology"
-    ],
-    "years": 2,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:171621",
-   "title": "Sales Development Representative (SDR)",
-   "company": "Popl Co",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$55,000-$75,000/yr",
-   "hourly": 26.44,
-   "posted": "2026-12-25",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171621-sales-development-representative-sdr-6",
-   "sourceUrl": "https://jobicy.com/jobs/171621-sales-development-representative-sdr-6",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Who We Are Popl is defining a new category we call In-Person Go-To-Market. We help revenue teams turn real-world interactions \u2014 trade shows, conferences, field events, and meetings \u2014 into measurable pipeline and revenue. Our AI-native platform powers event lead capture, enrichmen",
-   "type": "Full-Time",
-   "skills": [
-    "Salesforce",
-    "Sales"
+    "SQL"
    ],
    "flags": [],
    "flagInfo": [],
    "about": {
     "does": [],
     "wants": [
-     "Comfortable on the phone and eager to improve through coaching",
-     "Familiarity with tools like Salesforce, HubSpot, Apollo, LinkedIn Sales Navigator, or similar Interest in personal branding, content creation, or social selling"
+     "The ideal candidate for this role will bring a combination of experience in both economics and machine learning.",
+     "Offers may vary based on many factors, such as candidate experience and skills required for the role."
     ],
-    "nice": [
-     "CRM Hygiene: Maintain accurate and organized records in HubSpot &amp; Salesforce, and ideally a dialing tool like Nooks, ensuring clean data across contacts and activities. The tea",
-     "2+ years in a field sales, field marketing or SDR/BDR role (preferably in SaaS or tech)"
-    ],
-    "years": 2,
+    "nice": [],
+    "years": null,
     "degree": false
    }
   },
   {
-   "id": "jcy:171614",
-   "title": "Founding Engineer",
-   "company": "Atomic",
+   "id": "jcy:171985",
+   "title": "Staff Product Security Engineer (Security)",
+   "company": "Phantom",
+   "companySlug": "",
+   "location": "Remote (Canada,  UK,  USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/171985-staff-product-security-engineer-security-2",
+   "sourceUrl": "https://jobicy.com/jobs/171985-staff-product-security-engineer-security-2",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Phantom is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, including perpetuals, prediction markets, tokenized assets, stablecoins and memes. Phantom users are a",
+   "type": "Full-Time",
+   "skills": [
+    "AWS",
+    "Python",
+    "JavaScript",
+    "NIST",
+    "Vulnerability management",
+    "Incident response",
+    "Scheduling"
+   ],
+   "flags": [
+    "Crypto payments mentioned"
+   ],
+   "flagInfo": [
+    {
+     "label": "Crypto payments mentioned",
+     "why": "Being paid in, or asked to move, crypto is a common scam and money-laundering setup for entry-level 'jobs'.",
+     "level": "red"
+    }
+   ],
+   "about": {
+    "does": [
+     "Code Review and Security Testing: Perform AI assisted security code reviews and targeted testing of high-risk features. Build repeatable approaches that help find vulnerabilities b",
+     "Security Tooling: Develop and improve tooling that gives engineers fast, actionable security feedback without creating unnecessary friction. Use automation and AI-assisted workflow",
+     "Hands-on experience building or applying AI-assisted security tooling to test applications and APIs, combining automated analysis with source-code review and manual validation.",
+     "Track record of partnering effectively with engineering and product teams while maintaining a high security bar."
+    ],
+    "wants": [
+     "8+ years of experience in product security, application security, security engineering, or software engineering, including experience operating at a senior or staff level.",
+     "Strong understanding of web, mobile, API, and distributed-system security, including authentication, authorization, session management, cryptography, and common vulnerability class",
+     "Demonstrated ability to review production code in one or more languages such as TypeScript, JavaScript, Rust, Python and Go.",
+     "Experience threat modeling complex products and translating security risks into concrete engineering requirements.",
+     "Clear written and verbal communication, including the ability to explain technical risk to both engineers and non-security stakeholders."
+    ],
+    "nice": [],
+    "years": 8,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:171981",
+   "title": "Paid Media Specialist",
+   "company": "Reunion Marketing",
    "companySlug": "",
    "location": "Remote (USA)",
    "remote": "Remote",
    "pay": "",
    "hourly": null,
-   "posted": "2026-12-25",
+   "posted": "2026-12-26",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171614-founding-engineer-2",
-   "sourceUrl": "https://jobicy.com/jobs/171614-founding-engineer-2",
+   "applyUrl": "https://jobicy.com/jobs/171981-paid-media-specialist-3",
+   "sourceUrl": "https://jobicy.com/jobs/171981-paid-media-specialist-3",
    "source": "Jobicy",
    "career": "other",
-   "summary": "Atomic is building the clinical AI layer for specialists. Specialty care represents one of the most consequential and expensive decisions a patient makes, yet the infrastructure supporting specialist decisions remains fragmented, manual, and reactive. We\u2019re changing that by build",
+   "summary": "Paid Media Specialist \u2014 Reunion Marketing Remote or hybrid (US) \u00b7 Full time \u00b7 Paid Media team \u00b7 Automotive Make every dealer's ad dollar work harder Reunion Marketing runs Google, Meta, and Microsoft ads for automotive dealerships across the country. You will own a portfolio of m",
    "type": "Full-Time",
    "skills": [
-    "NIST"
+    "Inventory"
    ],
    "flags": [],
    "flagInfo": [],
    "about": {
     "does": [
-     "Connect fragmented healthcare data across EHRs, payer systems and clinical documentation.",
-     "You want to be in the field. You'll work directly alongside customers where decisions carry real weight, spot friction firsthand, and understand their workflows and how your techno",
-     "In your first year you'll write much of the code yourself.",
-     "You'll own the architecture, the AI systems and the integrations."
+     "Backup when you need it. For complex tracking, GA4, or feed problems, you have a senior specialist to escalate to. You handle the routine fixes and keep the account moving.",
+     "You will own a portfolio of more than 200 dealers: building and tuning their campaigns, reading the numbers, and sitting down with each one every month to show them what is working",
+     "You will talk with dealers, work side by side with our SEO and Client Success teams every day, and keep a lot of accounts moving at once.",
+     "If you like variety, people, and a well-organized plan, you will fit right in."
     ],
     "wants": [
-     "5+ years of hands-on engineering , building and shipping production systems. We care more about your trajectory than the number.",
-     "You're a strong IC: deep in backend systems, APIs, databases and cloud infrastructure, and comfortable across the stack.",
-     "Experience in healthcare, insurance, fintech or another regulated industry"
+     "5+ years of hands-on Google Ads and Meta Ads experience",
+     "Experience in the Fluency platform"
     ],
-    "nice": [],
+    "nice": [
+     "A plus: OEM co-op program experience, Microsoft Advertising, Google Merchant Center and vehicle inventory feeds, and Google Ads, GA4, or Meta Blueprint certifications."
+    ],
     "years": 5,
     "degree": false
    }
   },
   {
-   "id": "jcy:171598",
-   "title": "Cloud Financial Analyst (FinOps)",
-   "company": "Acquia, Inc.",
+   "id": "jcy:171979",
+   "title": "Content Syndication Specialist",
+   "company": "Launch Potato",
    "companySlug": "",
    "location": "Remote (USA)",
    "remote": "Remote",
-   "pay": "$90,000-$100,000/yr",
-   "hourly": 43.27,
-   "posted": "2026-12-25",
+   "pay": "$60,000-$85,000/yr",
+   "hourly": 28.85,
+   "posted": "2026-12-26",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171598-cloud-financial-analyst-finops",
-   "sourceUrl": "https://jobicy.com/jobs/171598-cloud-financial-analyst-finops",
+   "applyUrl": "https://jobicy.com/jobs/171979-content-syndication-specialist",
+   "sourceUrl": "https://jobicy.com/jobs/171979-content-syndication-specialist",
    "source": "Jobicy",
    "career": "other",
-   "summary": "About Acquia Acquia empowers the world\u2019s most ambitious brands to create digital customer experiences that matter. With open source Drupal at its core, the Acquia Digital Experience Platform (DXP) enables marketers, developers, and IT operations teams at thousands of global organ",
+   "summary": "WHO ARE WE? Launch Potato is the discovery and conversion company. We reach tens of millions of people every month through our brands, including FinanceBuzz, All About Cookies, and OnlyInYourState. We turn that attention into real outcomes for our partners, some of the world's le",
    "type": "Full-Time",
+   "skills": [],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Managing an efficient, high-volume content queue in collaboration with other editors, writers, and assistants",
+     "You'll join our syndication team, part of the editorial group, helping millions of readers make smarter financial decisions, discover local gems, and improve the way they travel."
+    ],
+    "wants": [
+     "3-5 years of experience in digital content at a high-volume, fast-paced publisher",
+     "Strong communication skills and the ability to collaborate well across remote teams",
+     "You\u2019ll apply strong editorial judgment, attention to detail, and an understanding of what makes content click, both literally and figuratively."
+    ],
+    "nice": [
+     "Proficiency with Google Suite and Slack; Asana and/or Airtable experience a bonus",
+     "Personal finance, travel or lifestyle content experience a plus",
+     "Annual Bonus: profit sharing, based on company and personal performance, set by the level of the role"
+    ],
+    "years": 3,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:171975",
+   "title": "Inside Sales Representative - Provo, Utah",
+   "company": "Sila Services",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$18/yr",
+   "hourly": 18.0,
+   "posted": "2026-12-26",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/171975-inside-sales-representative-provo-utah",
+   "sourceUrl": "https://jobicy.com/jobs/171975-inside-sales-representative-provo-utah",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Inside Sales Representative \u2013 Part-Time Remote Location: Remote \u2013 Provo, UT Candidates MUST live in the Provo, UT area to be considered for this position \u2013 NO EXCEPTIONS. Sila Services is one of the nation's fastest-growing home services companies, providing exceptional HVAC, plu",
+   "type": "Part-Time",
    "skills": [
-    "AWS",
-    "Salesforce",
-    "SQL",
     "Excel",
     "Sales"
    ],
@@ -13071,61 +12407,55 @@
    "flagInfo": [],
    "about": {
     "does": [
-     "Curiosity about what questions the business should be asking and what data answers them. A willingness and readiness to dig into how our platform actually works. You'll follow a co",
-     "Diagnose spend anomalies with engineers, size and track cost-optimization opportunities, and monitor third-party tool usage to avoid overages.",
-     "Monitor and report on AWS Reserved Instances and Savings Plans, and support purchase and renewal recommendations with Engineering.",
-     "Acquia is committed to providing an inclusive, transparent, efficient, and educational interview experience that cultivates exploration into career opportunities at Acquia You will"
+     "Company-provided laptop, monitor, and headset",
+     "Accurately document calls, sales, customer interactions, and follow-up activity in our CRM.",
+     "Maintains accurate CRM records and follows through on sales opportunities.",
+     "No cold calling \u2014 you'll be connecting with existing customers and warm leads!"
     ],
     "wants": [
-     "Bachelor's degree in Finance, Accounting, or Computer Science (or equivalent experience)",
-     "3\u20134 years in finance, FP&amp;A, accounting, FinOps, or a related analytical role. Internships count.",
-     "Working knowledge of GAAP accruals and cost allocation, financial modeling basics, and strong Excel and Google Sheets skills.",
-     "Familiarity with core cloud concepts (compute, storage, data transfer, tagging)",
-     "Headquartered in Boston, MA, Acquia is a Great Place to Work-CertifiedTM company, is listed as one of the world\u2019s top software companies by The Software Report, and is positioned a"
+     "No personal phone required \u2014 calls are made through our computer-based dialing system",
+     "Previous phone sales experience is required.",
+     "Previous CRM experience is required.",
+     "Must live in the Provo, UT area.",
+     "Must be available Monday\u2013Friday, 2:00 PM\u20137:00 PM MDT."
     ],
     "nice": [
-     "Experience with cloud cost tools (CloudZero, AWS Cost Explorer), BI tools (Domo; SQL a plus), Adaptive Insights, Salesforce, AI Foundational Model &amp; prompting"
+     "Required Qualifications Preferred Qualifications ."
     ],
-    "years": 4,
-    "degree": true
+    "years": null,
+    "degree": false
    }
   },
   {
-   "id": "jcy:171597",
-   "title": "Georgia-Licensed Child & Adolescent Therapist (Virtual, School-Based, Part-Time)",
-   "company": "Hazel Health",
+   "id": "jcy:171965",
+   "title": "System Engineer (Token Factory)",
+   "company": "Nebius",
    "companySlug": "",
-   "location": "Remote (USA)",
+   "location": "Remote (Europe,  USA)",
    "remote": "Remote",
-   "pay": "$30-$80/yr",
-   "hourly": 30.0,
-   "posted": "2026-12-25",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171597-georgia-licensed-child-adolescent-therapist-virtual-school-based-part-time",
-   "sourceUrl": "https://jobicy.com/jobs/171597-georgia-licensed-child-adolescent-therapist-virtual-school-based-part-time",
+   "applyUrl": "https://jobicy.com/jobs/171965-system-engineer-token-factory-2",
+   "sourceUrl": "https://jobicy.com/jobs/171965-system-engineer-token-factory-2",
    "source": "Jobicy",
    "career": "other",
-   "summary": "Help students get the mental health care they deserve. At Hazel Health, we're transforming access to pediatric mental health care by partnering with schools to bring high-quality virtual therapy directly to students. We've also entered an exciting new chapter. Hazel Health recent",
-   "type": "Part-Time",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b",
+   "type": "Full-Time",
    "skills": [
-    "AWS",
-    "NIST",
-    "Scheduling",
-    "Excel"
+    "Linux"
    ],
    "flags": [],
    "flagInfo": [],
    "about": {
-    "does": [
-     "Focus on care while we handle referrals, credentialing, billing, and bi-weekly payroll.",
-     "Maintain timely clinical documentation and deliver care aligned with evidence-based best practices.",
-     "Assess and respond to clinical risk while following organizational safety protocols.",
-     "Strong clinical judgment, communication, and documentation skills."
-    ],
+    "does": [],
     "wants": [
-     "Comfortable delivering care via telehealth.",
-     "states where this position is available) In addition, required training, meetings, documentation completed outside of compensated sessions, and other approved non-session work are",
-     "A background check is required following a contingent offer of employment."
+     "Strong proficiency in C++, OR expertise in GPU programming with a focus on low-level high-performance coding and memory management",
+     "Experience in GPU programming or systems-level software development, e.g. operating system internals, kernel modules, or device drivers",
+     "Hands-on experience with profiling and debugging tools to identify performance issues on both CPUs and GPUs, and the ability to optimize code based on those findings.",
+     "Solid understanding of CPU/GPU architecture and memory hierarchy",
+     "Experience with GPU computing programming: CUDA, ROCm, CUTLASS, Cute, ThunderKittens, Triton, Pallas, Mosaic GPU"
     ],
     "nice": [],
     "years": null,
@@ -13133,48 +12463,349 @@
    }
   },
   {
-   "id": "jcy:171590",
-   "title": "AI Applied Engineer",
-   "company": "Harness",
+   "id": "jcy:171929",
+   "title": "Psychotherapist",
+   "company": "Athena",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$50,000-$100,000/yr",
+   "hourly": 24.04,
+   "posted": "2026-12-26",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/171929-psychotherapist-2",
+   "sourceUrl": "https://jobicy.com/jobs/171929-psychotherapist-2",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "AthenaPsych is a New York State mental health-approved provider of community mental health services for children, adults, and families with behavioral and emotional challenges. We specialize in individual and group psychotherapy for clients with a focus on trauma-informed care. W",
+   "type": "Full-Time",
+   "skills": [],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Completes documentation by a given deadline and in compliance with program and state regulations."
+    ],
+    "wants": [
+     "Master's Degree from an accredited school in Mental Health Counseling, Social Work, Creative Arts Therapy, or Marriage and Family Therapy.",
+     "MUST BE Limited Permit Eligible. No expired LPs.",
+     "Must be passionate about working with underserved communities and possess a high level of engagement, entrepreneurial, and interpersonal skills.",
+     "The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of the role above.",
+     "While performing the duties of this job, the employee is regularly required to hear and speak on the phone or through virtual telehealth sessions conducted on a computer throughout"
+    ],
+    "nice": [
+     "Additional Bonuses for Working Weekend &amp; Evening Hours/Bilingual Sessions",
+     "Bilingual in English and Spanish is a plus.",
+     "LMSW, LMHC, LCAT or LMFT is a plus but not required."
+    ],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:171926",
+   "title": "Part-Time Psychotherapist (Saturday & Sunday)",
+   "company": "Athena",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$50,000-$100,000/yr",
+   "hourly": 24.04,
+   "posted": "2026-12-26",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/171926-part-time-psychotherapist-saturday-sunday-2",
+   "sourceUrl": "https://jobicy.com/jobs/171926-part-time-psychotherapist-saturday-sunday-2",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "AthenaPsych is a New York State mental health-approved provider of community mental health services for children, adults, and families with behavioral and emotional challenges. We specialize in individual and group psychotherapy for clients with a focus on trauma-informed care. W",
+   "type": "Part-Time",
+   "skills": [],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Completes documentation by a given deadline and in compliance with program and state regulations."
+    ],
+    "wants": [
+     "Master's Degree from an accredited school in Mental Health Counseling, Social Work, Creative Arts Therapy, or Marriage and Family Therapy.",
+     "MUST BE Limited Permit Eligible. No expired LPs.",
+     "Must be passionate about working with underserved communities and possess a high level of engagement, entrepreneurial, and interpersonal skills.",
+     "The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of the role above.",
+     "While performing the duties of this job, the employee is regularly required to hear and speak on the phone or through virtual telehealth sessions conducted on a computer throughout"
+    ],
+    "nice": [
+     "Additional Bonuses for Working Weekend &amp; Evening Hours/Bilingual Sessions",
+     "Bilingual in English and Spanish is a plus.",
+     "LMSW, LMHC, LCAT or LMFT is a plus but not required."
+    ],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:171923",
+   "title": "Evening Part-Time Psychotherapist (5-9pm)",
+   "company": "Athena",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$50,000-$100,000/yr",
+   "hourly": 24.04,
+   "posted": "2026-12-26",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/171923-evening-part-time-psychotherapist-5-9pm-2",
+   "sourceUrl": "https://jobicy.com/jobs/171923-evening-part-time-psychotherapist-5-9pm-2",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "AthenaPsych is a New York State mental health-approved provider of community mental health services for children, adults, and families with behavioral and emotional challenges. We specialize in individual and group psychotherapy for clients with a focus on trauma-informed care. W",
+   "type": "Part-Time",
+   "skills": [],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Completes documentation by a given deadline and in compliance with program and state regulations."
+    ],
+    "wants": [
+     "Master's Degree from an accredited school in Mental Health Counseling, Social Work, Creative Arts Therapy, or Marriage and Family Therapy.",
+     "MUST BE Limited Permit Eligible. No expired LPs.",
+     "Must be passionate about working with underserved communities and possess a high level of engagement, entrepreneurial, and interpersonal skills.",
+     "The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of the role above.",
+     "While performing the duties of this job, the employee is regularly required to hear and speak on the phone or through virtual telehealth sessions conducted on a computer throughout"
+    ],
+    "nice": [
+     "Additional Bonuses for Working Weekend &amp; Evening Hours/Bilingual Sessions",
+     "Bilingual in English and Spanish is a plus.",
+     "LMSW, LMHC, LCAT or LMFT is a plus but not required."
+    ],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:171919",
+   "title": "Clinical Compliance Intern",
+   "company": "Athena",
    "companySlug": "",
    "location": "Remote (USA)",
    "remote": "Remote",
    "pay": "",
    "hourly": null,
-   "posted": "2026-12-25",
+   "posted": "2026-12-26",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171590-ai-applied-engineer",
-   "sourceUrl": "https://jobicy.com/jobs/171590-ai-applied-engineer",
+   "applyUrl": "https://jobicy.com/jobs/171919-clinical-compliance-intern",
+   "sourceUrl": "https://jobicy.com/jobs/171919-clinical-compliance-intern",
    "source": "Jobicy",
    "career": "other",
-   "summary": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding and is valued at $5.5B, backed by leading investors including Goldman S",
+   "summary": "AthenaPsych is a New York State mental health-approved provider of community mental health services for children, adults, and families with behavioral and emotional challenges. We specialize in individual and group psychotherapy for clients with a focus on trauma-informed care. W",
+   "type": "Internship",
+   "skills": [
+    "AWS",
+    "NIST",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "In collaboration with the Compliance Manager, coordinates tracking and reporting of clinical outcomes, proactive documentation auditing and follow up of corrective action plans.",
+     "Responsible for data collection for quality improvement projects as needed and reports findings to Compliance Manager and Senior Director of Compliance.",
+     "Completes Utilization Reviews to audit clinical documentation for key quality indicators.",
+     "Reviews QI tools/surveys and provides technical assistance to staff."
+    ],
+    "wants": [
+     "Assists with OMH and OMIG accreditation site visits as required.",
+     "Develops and maintains working knowledge of NYS Office of Mental Health, and Medicaid standards, policies, and procedures, as well as applicable federal, state, and local regulatio",
+     "Strong computer skills and proficiency with Word, Excel, Google Suite, and other software/applications.",
+     "Ability to organize, coordinate and evaluate client mental health services and programs to ensure quality client care and conformity with prescribed laws, regulations and standards",
+     "Ability to work cooperatively with administrators, auditors, mental health program staff and others to provide, obtain and evaluate information, and implement changes in QI and com"
+    ],
+    "nice": [],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:171883",
+   "title": "Clinical Administrator (Part-Time)",
+   "company": "Charlie Health",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$20/yr",
+   "hourly": 20.0,
+   "posted": "2026-12-26",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/171883-clinical-administrator-part-time",
+   "sourceUrl": "https://jobicy.com/jobs/171883-clinical-administrator-part-time",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Why Charlie Health? Millions of people across the country are navigating mental health conditions, substance use disorders, and eating disorders, but too often, they\u2019re met with barriers to care. From limited local options and long wait times to treatment that lacks personalizati",
+   "type": "Part-Time",
+   "skills": [
+    "NIST",
+    "Scheduling",
+    "Microsoft Office",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Virtual interaction with clients -- welcoming them to group, answering questions",
+     "Monitors group attendance and helps to contact any absent clients",
+     "Track and monitor alumni or family groups as needed",
+     "This candidate will play a critical role in maintaining the efficiency of our clinical team to deliver the best possible care to our clients."
+    ],
+    "wants": [
+     "Must be available for 10 hours/week minimum",
+     "Work authorized in the United States and native or bilingual English proficiency",
+     "High attention to detail and ability to work independently and efficiently",
+     "Proficiency with cloud-based communication and software\u2013Slack, Dropbox, Gmail, Zoom, Google Drive, EMR",
+     "Limited proficiency in Microsoft Office\u2013Excel, or Google Sheets"
+    ],
+    "nice": [
+     "Clinical Administrators must have availability: Monday - Thursday from 3-8pm MT (highly preferred) or",
+     "Friday/Saturday availability highly preferred",
+     "Previous expertise working with a wide range of ages, including children, teens, young adults, and adults clients in both individual and group settings is highly preferred"
+    ],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:171875",
+   "title": "Community Outreach Specialist (Evergreen)",
+   "company": "Vynca",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$72,384-$75,000/yr",
+   "hourly": 34.8,
+   "posted": "2026-12-26",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/171875-community-outreach-specialist-evergreen",
+   "sourceUrl": "https://jobicy.com/jobs/171875-community-outreach-specialist-evergreen",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Join the dynamic journey at Vynca, where we're passionate about transforming care for individuals with complex needs. We\u2019re more than just a team; we're a close-knit community. Our shared commitment to caring for each other and those we serve is what sets us apart. Guided by our ",
    "type": "Full-Time",
    "skills": [
-    "Azure",
-    "AWS",
-    "ServiceNow",
-    "Jira",
-    "Python",
+    "Salesforce",
+    "Customer service",
+    "Excel",
+    "Valid driver's license",
     "Sales"
    ],
    "flags": [],
    "flagInfo": [],
    "about": {
     "does": [
-     "Practical experience building and applying AI-powered solutions, including LLMs, AI agents, agentic workflows, prompt and context engineering, and AI-assisted software development.",
-     "Employee Assistance Program (EAP)",
-     "Harness brings AI and automation to this \u201couter loop,\u201d helping teams ship software faster while maintaining security and governance throughout the entire software delivery lifecycl",
-     "As an Applied AI Engineer at Harness, you will be at the forefront of transforming how enterprises build, test, secure, deploy, and operate software in the AI era."
+     "Build and maintain relationships with community stakeholders, including resource centers, medical facilities, and advocacy groups.",
+     "Support community events and maintain high customer service standards.",
+     "Experience &amp; comfort using technologies such as a computer, telephone, and various types of electronic health record (EHR) platforms to document patient interactions and schedu",
+     "Job Description Scope: This job description is not exhaustive and may include additional activities, duties, and responsibilities not listed herein."
     ],
     "wants": [
-     "7+ years of experience in software engineering, solutions engineering, solutions architecture, forward-deployed engineering, or related customer-facing technical roles.",
-     "Bachelor\u2019s degree in computer science, engineering, or a related technical field, or equivalent practical experience.",
-     "Strong hands-on software engineering skills, with proficiency in one or more modern programming languages such as Python, TypeScript, Java, or Go.",
-     "Understanding of LLM capabilities, limitations, evaluation, reliability, hallucination mitigation, and enterprise AI security considerations.",
-     "Strong understanding of the end-to-end software development lifecycle, including source control, code review, testing, CI/CD, DevSecOps, deployment automation, and operational work"
+     "Continuously expands knowledge and understanding of community services and resources; maintains frequent contact with community agencies serving vulnerable populations.",
+     "2 years of experience in healthcare sales or at a community-based organization required",
+     "Ideal candidates will have knowledge of the local healthcare landscape and/or community resources, although not required.",
+     "Must possess strong organizational skills",
+     "Ability to work independently"
     ],
-    "nice": [],
-    "years": 7,
+    "nice": [
+     "Experience working in a CRM, Salesforce experience preferred",
+     "Bilingual (English/Spanish, strongly preferred",
+     "The desired candidate will develop and execute strategic community outreach plans."
+    ],
+    "years": 2,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:171869",
+   "title": "SDR",
+   "company": "Enumerate",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$70,000-$100,000/yr",
+   "hourly": 33.65,
+   "posted": "2026-12-26",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/171869-sdr",
+   "sourceUrl": "https://jobicy.com/jobs/171869-sdr",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "We are hiring a Senior Sales Development Representative to help build Enumerate\u2019s outbound sales engine from the ground up. This is not a role where you sit back and wait for a playbook to be handed to you. You will be prospecting, qualifying, and booking meetings for our AE team",
+   "type": "Full-Time",
+   "skills": [
+    "Salesforce",
+    "Sales"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Build and maintain a qualified pipeline of meetings for the AE team through multi-channel outreach including phone, email, LinkedIn, and video",
+     "Document what works so the playbook gets sharper every week",
+     "Self-starter who does not need a lot of direction. Give you a target, a territory, and a set of tools and you will find a way to produce results.",
+     "You will be prospecting, qualifying, and booking meetings for our AE team while helping shape the processes and strategies that define how we go to market."
+    ],
+    "wants": [
+     "Some professional experience in a customer-facing, sales, or business development role (formal SDR experience is not required)",
+     "All applicants must be located in the United States."
+    ],
+    "nice": [
+     "Familiarity with CRM tools (Salesforce preferred) or a willingness to learn them quickly",
+     "The pay range is inclusive of base salary plus any applicable bonuses or commissions."
+    ],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:171865",
+   "title": "System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem",
+   "company": "Canonical",
+   "companySlug": "",
+   "location": "Remote (LATAM,  Canada,  USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-26",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/171865-system-software-engineer-gcc-llvm-compiler-tooling-and-ecosystem-2",
+   "sourceUrl": "https://jobicy.com/jobs/171865-system-software-engineer-gcc-llvm-compiler-tooling-and-ecosystem-2",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. ",
+   "type": "Full-Time",
+   "skills": [
+    "Linux",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Team Member Assistance Program &amp; Wellness Platform",
+     "You will have excellent competencies in modern C/C++, Linux distributions, software architectures and open source software.",
+     "Part of the Ubuntu Foundations team, you will work on one of the most critical toolchains involved in the making of Ubuntu and the pillars of the modern software ecosystem.",
+     "You will be passionate about the future of C, C++, of Ubuntu, mindful of the dynamics of the open-source ecosystem, and equally aware of the needs of large but innovative organizat"
+    ],
+    "wants": [
+     "Select, integrate and package best-of-breed tooling with Ubuntu to improve developer and operator experience with GCC and LLVM",
+     "You have experience in packaging software for Debian and Ubuntu",
+     "Undergraduate degree in a technical subject or a compelling narrative about your alternative chosen path",
+     "Ability to travel internationally twice a year for company events up to two weeks long",
+     "Experience with Linux distributions and distribution engineering"
+    ],
+    "nice": [
+     "You have relevant GCC or LLVM experience, ideally in the world of cloud-native software and Linux",
+     "In addition to base pay, we offer a performance-driven annual bonus."
+    ],
+    "years": null,
     "degree": true
    }
   }
