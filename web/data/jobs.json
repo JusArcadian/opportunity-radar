@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-27T17:31:05Z",
-  "count": 291,
+  "generated": "2026-12-28T21:42:03Z",
+  "count": 284,
   "sources": [
    "Himalayas",
    "Jobicy",
@@ -2067,6 +2067,45 @@
    }
   },
   {
+   "id": "him:hercules/jobs/technical-customer-support-engineer-north-america-weekend-coverage-3382179783",
+   "title": "Technical Customer Support Engineer, North America (Weekend Coverage)",
+   "company": "Hercules",
+   "companySlug": "hercules",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$75,000-$150,000/yr",
+   "hourly": 36.06,
+   "posted": "2026-12-28",
+   "expires": "2027-02-26",
+   "applyUrl": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-north-america-weekend-coverage-3382179783?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-north-america-weekend-coverage-3382179783",
+   "source": "Himalayas",
+   "career": "support",
+   "summary": "What are we looking for? We're hiring a Technical Support Engineer for weekend coverage (Thursday to Monday) to help our top customers successfully build and scale their apps.",
+   "skills": [
+    "AWS",
+    "Excel",
+    "Sales"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Help resolve issues with customer apps: Our customers are non-technical. When Hercules ' AI agent fails them, they are stuck. Your job is to help fully resolve issues for customers",
+     "Improve our product/platform : Every time we fix a customer app, you will update our underlying platform or AI agent to make sure the issue never happens again",
+     "Maintain our knowledge base : Keep our public and internal documents up to date, including any known issues",
+     "Help handle/resolve platform incidents : Be the first point of call for platform incidents during your working hours. Manage public status and customer communication."
+    ],
+    "wants": [
+     "Proven ability to debug production issues (logs, traces, repros, minimal test cases)"
+    ],
+    "nice": [],
+    "years": null,
+    "degree": false
+   }
+  },
+  {
    "id": "him:leidos/jobs/telecommunications-specialist",
    "title": "Telecommunications Specialist",
    "company": "Leidos",
@@ -2414,49 +2453,6 @@
     ],
     "years": 2,
     "degree": false
-   }
-  },
-  {
-   "id": "him:oneforma/jobs/operations-analyst-6056453562",
-   "title": "Operations Analyst",
-   "company": "OneForma",
-   "companySlug": "oneforma",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$21/yr",
-   "hourly": 21.0,
-   "posted": "2026-12-25",
-   "expires": "2027-02-23",
-   "applyUrl": "https://himalayas.app/companies/oneforma/jobs/operations-analyst-6056453562?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/oneforma/jobs/operations-analyst-6056453562",
-   "source": "Himalayas",
-   "career": "support",
-   "summary": "About Centific Centific is a frontier AI data foundry that curates diverse, high-quality data, using our purpose-built technology platforms to empower the Magnificent Seven and our enterprise clients with safe, scalable AI deployment.",
-   "skills": [
-    "Azure",
-    "Microsoft 365",
-    "SQL",
-    "Excel"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Conduct initial abuse case triage based on approved non-content signals and documented guidelines.",
-     "Document findings, maintain accurate case records, and escalate complex or unresolved cases to Microsoft FTE analysts.",
-     "We are seeking a detail-oriented and analytical Operations Analyst to support Microsoft's Responsible AI Operations within the Abuse Monitoring team."
-    ],
-    "wants": [
-     "Ensure adherence to established security, privacy, compliance, and Responsible AI requirements.",
-     "Bachelor's degree in Computer Science, Information Technology, or a related field, or equivalent practical experience.",
-     "2+ years of experience in technical operations, quality assurance, case investigation, risk operations, or technical support.",
-     "Ability to manage multiple priorities, follow established procedures, and work independently.",
-     "Proficiency in Microsoft 365 and data analysis tools."
-    ],
-    "nice": [],
-    "years": 2,
-    "degree": true
    }
   },
   {
@@ -3354,6 +3350,51 @@
    }
   },
   {
+   "id": "jcy:172406",
+   "title": "Support Specialist - Tier 1 - US Remote",
+   "company": "PerfectServe",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$19/yr",
+   "hourly": 19.0,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172406-support-specialist-tier-1-us-remote",
+   "sourceUrl": "https://jobicy.com/jobs/172406-support-specialist-tier-1-us-remote",
+   "source": "Jobicy",
+   "career": "support",
+   "summary": "What is PerfectServe? PerfectServe is a leading provider of clinical communication and physician scheduling solutions in the health IT space. The company was founded in 1997 and has grown steadily since then, with a notable jump after several major acquisitions were announced in ",
+   "type": "Full-Time",
+   "skills": [
+    "AWS",
+    "NIST",
+    "Ticketing",
+    "Scheduling",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "A track record of troubleshooting through complex issues methodically, be ready to walk us through a real example: what broke, how you worked the problem, and how you resolved it",
+     "A pattern of growth in past roles: taking on more responsibility, training others, or earning a promotion, rather than a string of short, similar stints",
+     "Troubleshoot message delivery and content issues, from root-cause diagnosis through configuration fixes",
+     "Partner with hospital IT teams to resolve mobile and web connectivity issues"
+    ],
+    "wants": [
+     "Able to start by February 1, 2027",
+     "This position requires interaction with people and technology while either standing or sitting.",
+     "In order to best service our customers on the phone, face-to-face, or on the computer, all employees must be able to communicate with or without reasonable accommodation.",
+     "Depending on the assignment, may require ordinary ambulatory skills sufficient to visit other locations; or the ability to stand, walk and manipulate (lift, carry, move) light to m",
+     "Requires good hand-eye coordination, arm, hand and finger dexterity, including ability to grasp, and visual acuity to use a keyboard, operate equipment and read technical informati"
+    ],
+    "nice": [],
+    "years": 9,
+    "degree": false
+   }
+  },
+  {
    "id": "him:phoenix-cyber/jobs/cybersecurity-analyst-job-id-20261223az",
    "title": "Cybersecurity Analyst [JOB ID 20261223AZ]",
    "company": "Phoenix Cyber",
@@ -3996,106 +4037,6 @@
    }
   },
   {
-   "id": "him:shady-grove-fertility/jobs/cybersecurity-analyst",
-   "title": "Cybersecurity Analyst",
-   "company": "Shady Grove Fertility",
-   "companySlug": "shady-grove-fertility",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-25",
-   "expires": "2027-02-23",
-   "applyUrl": "https://himalayas.app/companies/shady-grove-fertility/jobs/cybersecurity-analyst?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/shady-grove-fertility/jobs/cybersecurity-analyst",
-   "source": "Himalayas",
-   "career": "security",
-   "summary": "Build What Matters Most\u2014Families, Futures, and Your Career Enjoy meaningful work while contributing to an organization that changes lives every day.",
-   "skills": [
-    "Security+",
-    "AWS",
-    "SIEM",
-    "NIST",
-    "Incident response",
-    "MFA",
-    "Excel"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Monitor computer networks and systems for security issues and potential threats",
-     "Document security issues and assess the potential impact and damage resulting from security incidents",
-     "Develop and document incident response plans, procedures, and processes",
-     "Collaborate with other departments and technology teams to remediate identified vulnerabilities and maintain established security standards"
-    ],
-    "wants": [
-     "Bachelor's degree in Computer Science or a related field",
-     "Three (3) to five (5) years of experience in a security role responsible for the management and monitoring of cybersecurity systems",
-     "Experience with SaaS, cloud-based, and self-hosted systems and required security controls",
-     "Experience conducting security assessments, risk assessments, and vulnerability assessments Relevant information security certifications, such as Security+, CISSP, CISM, GCIH, or s",
-     "Knowledge of industry standards and regulations, including HIPAA, HITECH, HITRUST, SOC Two (2), ISO Twenty-seven thousand one (27001), NIST CSF Two point zero (2.0), GDPR, and stat"
-    ],
-    "nice": [
-     "Performance-based bonus opportunities",
-     "Performance-based bonus opportunities"
-    ],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
-   "id": "him:us-fertility/jobs/cybersecurity-analyst",
-   "title": "Cybersecurity Analyst",
-   "company": "US Fertility",
-   "companySlug": "us-fertility",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-25",
-   "expires": "2027-02-23",
-   "applyUrl": "https://himalayas.app/companies/us-fertility/jobs/cybersecurity-analyst?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/us-fertility/jobs/cybersecurity-analyst",
-   "source": "Himalayas",
-   "career": "security",
-   "summary": "Build What Matters Most\u2014Families, Futures, and Your Career Enjoy meaningful work while contributing to an organization that changes lives every day.",
-   "skills": [
-    "Security+",
-    "AWS",
-    "SIEM",
-    "NIST",
-    "Incident response",
-    "MFA",
-    "Excel"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Monitor computer networks and systems for security issues and potential threats",
-     "Document security issues and assess the potential impact and damage resulting from security incidents",
-     "Develop and document incident response plans, procedures, and processes",
-     "Collaborate with other departments and technology teams to remediate identified vulnerabilities and maintain established security standards"
-    ],
-    "wants": [
-     "Bachelor's degree in Computer Science or a related field",
-     "Three (3) to five (5) years of experience in a security role responsible for the management and monitoring of cybersecurity systems",
-     "Experience with SaaS, cloud-based, and self-hosted systems and required security controls",
-     "Experience conducting security assessments, risk assessments, and vulnerability assessments Relevant information security certifications, such as Security+, CISSP, CISM, GCIH, or s",
-     "Knowledge of industry standards and regulations, including HIPAA, HITECH, HITRUST, SOC Two (2), ISO Twenty-seven thousand one (27001), NIST CSF Two point zero (2.0), GDPR, and stat"
-    ],
-    "nice": [
-     "Performance-based bonus opportunities",
-     "Performance-based bonus opportunities"
-    ],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
    "id": "him:nowsecure/jobs/pentester",
    "title": "Pentester",
    "company": "NowSecure",
@@ -4194,6 +4135,50 @@
      "Bonus/other non-recurrent compensation is occasionally offered for qualified positions, and if applicable to this role will be addressed by the recruiter at the screening phase of"
     ],
     "years": 8,
+    "degree": true
+   }
+  },
+  {
+   "id": "him:nemean-solutions/jobs/cybersecurity-analyst-c-cnic",
+   "title": "Cybersecurity Analyst (C) - CNIC",
+   "company": "Nemean Solutions",
+   "companySlug": "nemean-solutions",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-24",
+   "expires": "2027-02-22",
+   "applyUrl": "https://himalayas.app/companies/nemean-solutions/jobs/cybersecurity-analyst-c-cnic?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/nemean-solutions/jobs/cybersecurity-analyst-c-cnic",
+   "source": "Himalayas",
+   "career": "security",
+   "summary": "Nemean Solutions, headquartered in Sierra Vista, AZ, is a certified SBA 8(a) Native Hawaiian Organization (NHO) and veteran-operated company providing advanced Military Intelligence, Enterprise and Cloud IT services, Cybersecurity, Special Operations Forces (SOF) Exercise and Tra",
+   "skills": [
+    "AWS",
+    "Windows Server",
+    "NIST",
+    "Customer service",
+    "Excel"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Coordinate application documentation for Authority to Operate (ATO) maintenance and renewal under the Risk Management Framework (RMF).",
+     "Support backup-based information protection and document system security status and corrective actions.",
+     "Maintain Environmental Portal cybersecurity posture, support authorization activities, and coordinate vulnerability remediation with the Navy hosting organization."
+    ],
+    "wants": [
+     "Track and respond to Information Assurance Vulnerability Alerts (IAVAs) and software patching requirements.",
+     "Excellent time management skills with a proven ability to meet deadlines.",
+     "Ability to function well in a high-paced and at times stressful environment.",
+     "Bachelor's or master's degree in an IT-related field, OR CISSP certification, OR equivalent. You must also hold one of these certifications: Certified Governance, Risk, and Complia",
+     "Substantial information assurance risk-management experience sufficient for journeyman proficiency."
+    ],
+    "nice": [],
+    "years": null,
     "degree": true
    }
   },
@@ -5035,53 +5020,6 @@
    }
   },
   {
-   "id": "him:aretum/jobs/junior-software-qa-tester-contingent",
-   "title": "Junior Software QA Tester - Contingent",
-   "company": "Aretum",
-   "companySlug": "aretum",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$80,000-$110,000/yr",
-   "hourly": 38.46,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/aretum/jobs/junior-software-qa-tester-contingent?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/aretum/jobs/junior-software-qa-tester-contingent",
-   "source": "Himalayas",
-   "career": "python",
-   "summary": "Public Trust Eligibility Required This is a contingent position, meaning employment is dependent upon the successful award of the associated contract to Aretum and completion of any required background investigation or security clearance verification.",
-   "skills": [
-    "AWS",
-    "Jira",
-    "Python",
-    "REST API",
-    "Excel"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Identify, document, and track software defects",
-     "Assist senior testers with test plans, scripts, and execution reports",
-     "Strong analytical, documentation, and communication skills"
-    ],
-    "wants": [
-     "3 years of applicable experience",
-     "Foundational knowledge of software testing principles and methodologies",
-     "Ability to develop automated test scripts using Python, Java, or comparable languages",
-     "Familiarity with test automation tools and frameworks",
-     "Understanding of Agile development and defect tracking"
-    ],
-    "nice": [
-     "Preferred Qualifications : .",
-     "We adhere to merit-based hiring practices, ensuring that all employment decisions are made based on qualifications, skills, and ability to perform the job, without preference or co"
-    ],
-    "years": 3,
-    "degree": true
-   }
-  },
-  {
    "id": "him:miratech/jobs/junior-ai-automation-engineer",
    "title": "Junior AI Automation Engineer",
    "company": "Miratech",
@@ -5901,8 +5839,8 @@
    "remote": "Remote",
    "pay": "",
    "hourly": null,
-   "posted": "2026-11-19",
-   "expires": "2026-12-28",
+   "posted": "2026-12-28",
+   "expires": "2027-01-09",
    "applyUrl": "https://himalayas.app/companies/emetlab/jobs/junior-software-engineer?utm_source=api",
    "sourceUrl": "https://himalayas.app/companies/emetlab/jobs/junior-software-engineer",
    "source": "Himalayas",
@@ -6849,8 +6787,8 @@
    "remote": "Remote",
    "pay": "$80,000-$85,000/yr",
    "hourly": 38.46,
-   "posted": "2026-11-19",
-   "expires": "2026-12-28",
+   "posted": "2026-12-28",
+   "expires": "2027-01-26",
    "applyUrl": "https://himalayas.app/companies/transaction-network-services/jobs/noc-support-engineer?utm_source=api",
    "sourceUrl": "https://himalayas.app/companies/transaction-network-services/jobs/noc-support-engineer",
    "source": "Himalayas",
@@ -7835,43 +7773,47 @@
    }
   },
   {
-   "id": "jcy:171864",
-   "title": "Software Engineer - Ubuntu Server Certification",
-   "company": "Canonical",
+   "id": "jcy:172426",
+   "title": "Sales Associate",
+   "company": "ANGI",
    "companySlug": "",
-   "location": "Remote (LATAM,  Canada,  USA)",
+   "location": "Remote (USA)",
    "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
+   "pay": "$24/yr",
+   "hourly": 24.0,
+   "posted": "2026-12-28",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171864-software-engineer-ubuntu-server-certification-2",
-   "sourceUrl": "https://jobicy.com/jobs/171864-software-engineer-ubuntu-server-certification-2",
+   "applyUrl": "https://jobicy.com/jobs/172426-sales-associate-2",
+   "sourceUrl": "https://jobicy.com/jobs/172426-sales-associate-2",
    "source": "Jobicy",
-   "career": "food",
-   "summary": "Canonical is hiring a software engineer to join the Server Certification team. The Certification team develops Python based testing tools used to test Ubuntu Server on the latest enterprise hardware ensuring Ubuntu users have the best experience with their hardware. We work at th",
+   "career": "retail",
+   "summary": "For over 30 years, Angi has powered the future of the home services industry, creating an environment where homeowners and pros benefit from more jobs done well. For homeowners, our platform is a reliable way to find skilled pros. For pros, we're a reliable business partner who h",
    "type": "Full-Time",
    "skills": [
-    "Linux",
-    "Python",
-    "Excel"
+    "Microsoft Office",
+    "Sales"
    ],
    "flags": [],
    "flagInfo": [],
    "about": {
     "does": [
-     "Troubleshoot issues related to hardware compatibility, functionality, and performance."
+     "Outreach to service providers via phone (nationwide) to discuss Angi\u2019s value proposition and product offering. You will make up to 200 cold calls a day to build the momentum needed",
+     "There is a clear path to grow within Sales at Angi Based on performance, as measured under the promotion criteria then in effect, you will be eligible to be considered for promotio",
+     "You will need access to an individual hardline high-speed internet connection in your work space. This job cannot be performed from a mobile hotspot.",
+     "Our Sales Associates work with our small and medium-sized businesses and are responsible for expanding our network of service providers."
     ],
     "wants": [
-     "Technically support Canonical\u2019s hardware partners in their hardware certification efforts.",
-     "You have a good knowledge of Python and shell scripting.",
-     "You have knowledge of server-class hardware.",
-     "Experience with test automation tools for validating hardware compatibility.",
-     "Knowledge of CI/CD concepts."
+     "Meeting and exceeding required sales targets \u2013 you will be responsible for the amount of contract value sold biweekly.",
+     "Bachelor\u2019s degree OR 2+ years of sales experience required",
+     "High School Diploma or GED required",
+     "Motivation to exceed sales goals \u2013 you are not satisfied by doing the minimum, and you strive to be the best",
+     "Ability to multi-task and work independently while paying attention to detail"
     ],
-    "nice": [],
-    "years": null,
-    "degree": false
+    "nice": [
+     "Experience in sales, especially inside sales, is a plus"
+    ],
+    "years": 2,
+    "degree": true
    }
   },
   {
@@ -8115,36 +8057,6 @@
    "expires": "2027-02-24",
    "applyUrl": "https://himalayas.app/companies/ao-central/jobs/insurance-service-representative-work-from-home?utm_source=api",
    "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/insurance-service-representative-work-from-home",
-   "source": "Himalayas",
-   "career": "callcenter",
-   "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
-   "skills": [],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "Ability to work independently and with a team"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:ao-central/jobs/remote-client-intake-specialist",
-   "title": "Remote Client Intake Specialist",
-   "company": "AO Central",
-   "companySlug": "ao-central",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "2027-02-24",
-   "applyUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-intake-specialist?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/ao-central/jobs/remote-client-intake-specialist",
    "source": "Himalayas",
    "career": "callcenter",
    "summary": "Are you looking for a work-from-home role where you can grow, help families, and do the work with integrity?",
@@ -10402,6 +10314,88 @@
    }
   },
   {
+   "id": "him:better-homes-and-gardens-real-estate-advantage-realty/jobs/real-estate-data-entry-operator-5328013651",
+   "title": "Real Estate Data Entry Operator",
+   "company": "Better Homes and Gardens Real Estate Advantage Realty",
+   "companySlug": "better-homes-and-gardens-real-estate-advantage-realty",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$28-$30/yr",
+   "hourly": 27.85,
+   "posted": "2026-12-28",
+   "expires": "2027-02-26",
+   "applyUrl": "https://himalayas.app/companies/better-homes-and-gardens-real-estate-advantage-realty/jobs/real-estate-data-entry-operator-5328013651?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/better-homes-and-gardens-real-estate-advantage-realty/jobs/real-estate-data-entry-operator-5328013651",
+   "source": "Himalayas",
+   "career": "office",
+   "summary": "In your role as a Real Estate Data Entry Operator, you will be responsible for maintaining, organizing, and updating the organization's real estate database.",
+   "skills": [
+    "Data entry",
+    "Excel"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Collaborate with your teammates to resolve any discrepancies found in the data.",
+     "Assist in creating reports and presentations using the data acquired.",
+     "Performing secretarial duties entails filing, monitoring office supplies, scanning, and printing as needed.",
+     "In your role as a Real Estate Data Entry Operator, you will be responsible for maintaining, organizing, and updating the organization's real estate database."
+    ],
+    "wants": [
+     "A high school certificate or its equivalent; a bachelor's degree is ideal but not necessary.",
+     "Solid background in data entry or a related field.",
+     "The ideal candidate will possess strong organizational skills, excellent attention to detail, and the ability to work independently while maintaining accuracy and productivity remo",
+     "Celebrating 20 years of doing business in Hawaii, locally owned REMAX Hawaii has 6 offices across Oahu and Maui in Kahala, Kailua, Kakaako, Haleiwa, Kapolei and Wailuku with over 2",
+     "Voted Hawaii\u2019s Best Real Estate Firm the past 13 years and a Best of Honolulu Company for 11 years."
+    ],
+    "nice": [],
+    "years": 11,
+    "degree": true
+   }
+  },
+  {
+   "id": "him:humana/jobs/um-compliance-coordinator-4228412632",
+   "title": "UM Compliance Coordinator",
+   "company": "Humana",
+   "companySlug": "humana",
+   "location": "Remote (US)",
+   "remote": "Remote",
+   "pay": "$43,000-$56,200/yr",
+   "hourly": 20.67,
+   "posted": "2026-12-27",
+   "expires": "2027-02-25",
+   "applyUrl": "https://himalayas.app/companies/humana/jobs/um-compliance-coordinator-4228412632?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/humana/jobs/um-compliance-coordinator-4228412632",
+   "source": "Himalayas",
+   "career": "office",
+   "summary": "Become a part of our caring community The Compliance (UM) Coordinator issues notice of adverse benefit determination letters for Medicaid line of business to ensure adherence to contractual and accreditation requirements.",
+   "skills": [
+    "Data entry",
+    "Microsoft Office",
+    "Excel"
+   ],
+   "flags": [],
+   "type": "Full Time",
+   "flagInfo": [],
+   "about": {
+    "does": [],
+    "wants": [
+     "This role works independently while meeting and maintaining the role required production and quality metrics",
+     "1+ year of experience in healthcare industry",
+     "1+ year of data entry experience",
+     "Proficiency in Microsoft Office applications, including Word, Excel and Outlook",
+     "Must be available to work rotating weekends and one major holiday, with advance notice provided"
+    ],
+    "nice": [
+     "CNA or Medical Assistant background a plus"
+    ],
+    "years": 1,
+    "degree": true
+   }
+  },
+  {
    "id": "him:modivcare/jobs/enrollment-specialist",
    "title": "Enrollment Specialist",
    "company": "Modivcare",
@@ -10905,43 +10899,6 @@
      "Bilingual in English/Spanish is a plus.",
      "Advanced communication skills both written and oral; Spanish language fluency is a plus."
     ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "him:svh-travel/jobs/data-entry-work-from-home",
-   "title": "Data Entry - Work From Home",
-   "company": "SVH Travel",
-   "companySlug": "svh-travel",
-   "location": "Remote (US)",
-   "remote": "Remote",
-   "pay": "$60,000-$75,000/yr",
-   "hourly": 28.85,
-   "posted": "2026-12-24",
-   "expires": "2027-02-22",
-   "applyUrl": "https://himalayas.app/companies/svh-travel/jobs/data-entry-work-from-home?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/svh-travel/jobs/data-entry-work-from-home",
-   "source": "Himalayas",
-   "career": "office",
-   "summary": "Job Title: Remote Data Entry Clerk Job Type: Part-Time or Full-Time (Flexible Schedule) Location: Work from Home Job Overview: Were looking for detail-oriented individuals to enter and update data from home.",
-   "skills": [
-    "Data entry"
-   ],
-   "flags": [],
-   "type": "Full Time",
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Maintain confidentiality of information"
-    ],
-    "wants": [
-     "Must have a computer and internet connection",
-     "Ability to stay focused while working independently",
-     "High school diploma or equivalent",
-     "No prior experience required just reliability, basic computer skills, and a willingness to learn."
-    ],
-    "nice": [],
     "years": null,
     "degree": false
    }
@@ -11825,874 +11782,24 @@
    }
   },
   {
-   "id": "jcy:172176",
-   "title": "Enterprise Sales Development Representative",
-   "company": "Toptal",
+   "id": "jcy:172617",
+   "title": "District Partnerships, West",
+   "company": "Goalbook",
    "companySlug": "",
    "location": "Remote (USA)",
    "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-27",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/172176-enterprise-sales-development-representative-4",
-   "sourceUrl": "https://jobicy.com/jobs/172176-enterprise-sales-development-representative-4",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe, Toptal is the world\u2019s largest fully remote workforce. We",
-   "type": "Full-Time",
-   "skills": [
-    "Salesforce",
-    "Excel",
-    "Sales"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Begin the Relationship: Through lead-generation activities and cold-calling, you will prospect, educate, qualify, and develop sales-ready leads and opportunities from unsigned clie",
-     "Client and Industry Knowledge: Clients are at the heart of everything we do. As the first point of contact for future Enterprise clients, you will be building rapport through strat",
-     "Collaborate with Team Members: You will collaborate with your team and Sales Executives to pursue opportunities, recommend appropriate follow-up actions, and schedule qualified mee",
-     "Learn how to maintain excellent data integrity in Salesforce.com."
-    ],
-    "wants": [
-     "Become proficient in using our SaaS tools.",
-     "Bachelor\u2019s degree is required.",
-     "1 year of experience as an Enterprise SDR.",
-     "Knowledgeable. Broad understanding of business challenges encountered by Enterprise clients.",
-     "Proactive. Understand our mission and do the work required to drive us to that goal by following a process and being creative."
-    ],
-    "nice": [],
-    "years": 1,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:172161",
-   "title": "Mechanical II",
-   "company": "CannonDesign",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$70,737-$83,220/yr",
-   "hourly": 34.01,
-   "posted": "2026-12-27",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/172161-mechanical-ii",
-   "sourceUrl": "https://jobicy.com/jobs/172161-mechanical-ii",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. Candidates must be located in or near a CannonDesign office. ABOUT THE ROLE You will be a member of our multi-disciplinary team and will work under the directi",
-   "type": "Full-Time",
-   "skills": [
-    "NIST",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Review shop drawings for compliance of specifications and contract documents.",
-     "May independently research as need arises and respond to emergent issues.",
-     "Assists in gathering information to respond to RFI\u2019s and review of change orders in the preparation of construction documents.",
-     "Perform other duties as assigned."
-    ],
-    "wants": [
-     "Perform job site visits to verify existing conditions and observe construction progress. Site visits frequently require a physical walk-through of site.",
-     "Minimum of 4 years of related experience required.",
-     "Able to effectively handle multiple projects.",
-     "Experience in computer applications for engineering design programs (i.e. Revit, Trane Trace or Trane 3D Plus) required.",
-     "Candidates must be located in or near a CannonDesign office."
-    ],
-    "nice": [
-     "Bachelor or Master's degree in Engineering required. Bachelor or Master's degree in Engineering from an ABET accredited program preferred.",
-     "EIT/FE in the United States preferred.",
-     "LEED accreditation preferred."
-    ],
-    "years": 4,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:172129",
-   "title": "Freelance Motion Designer",
-   "company": "HUSH",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-27",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/172129-freelance-motion-designer",
-   "sourceUrl": "https://jobicy.com/jobs/172129-freelance-motion-designer",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Role: Freelance Motion Designer Level: Mid-level Supervisor: Art Director/Design Director Who we are: We are a team of Proactive, Respectful, Communicative, Candid and Curious leaders seeking new team members who share our values. We are world-class experience designers, technolo",
-   "type": "Contract",
-   "skills": [],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Evaluation: Semi-annual meetings reviewing progress across core responsibilities, professional, and personal goals."
-    ],
-    "wants": [
-     "Be nimble, and able to pivot.",
-     "\u20223-5+ years of design experience in a high-paced design agency or corporation.",
-     "\u2022Bachelor\u2019s degree, or equivalent work experience in design and related studies."
-    ],
-    "nice": [],
-    "years": 5,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:172127",
-   "title": "Strategic Partnerships",
-   "company": "Abby Care",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$80,000-$110,000/yr",
-   "hourly": 38.46,
-   "posted": "2026-12-27",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/172127-strategic-partnerships-3",
-   "sourceUrl": "https://jobicy.com/jobs/172127-strategic-partnerships-3",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "About Abby Care: Powering the future of care at home for all of America. Abby Care is building the leading AI-native platform for family-led care. America is facing a growing care crisis. Millions more people need care at home than ever. Over 50 million family caregivers support ",
-   "type": "Full-Time",
-   "skills": [
-    "AWS",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "A consultative edge that sets you apart. You'll become the go-to expert case managers call first, not just another vendor in their inbox.",
-     "Using a highly consultative, relationship-driven approach, you will help case management agencies fundamentally understand the Abby Care value proposition - how we enable caregiver"
-    ],
-    "wants": [
-     "Familiarity with Colorado's CMA landscape. You know how Case Management Agencies operate, how case managers think and what they need to confidently place a client.",
-     "Self-directed, you are comfortable setting and achieving goals that move the mission forward.",
-     "If you have a disability and require reasonable accommodation during any portion of the application or hiring process, contact talent@abbycare.org ."
-    ],
-    "nice": [
-     "4+ years of field based relationship or business development experience, ideally within the CO CMA landscape, with a deep understanding of Medicaid, disability services, or home-ba"
-    ],
-    "years": 4,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:172101",
-   "title": "Database Developer",
-   "company": "Oddball",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$90,000-$130,000/yr",
+   "pay": "$90,000-$115,000/yr",
    "hourly": 43.27,
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/172101-database-developer",
-   "sourceUrl": "https://jobicy.com/jobs/172101-database-developer",
+   "applyUrl": "https://jobicy.com/jobs/172617-district-partnerships-west",
+   "sourceUrl": "https://jobicy.com/jobs/172617-district-partnerships-west",
    "source": "Jobicy",
    "career": "other",
-   "summary": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives o",
-   "type": "Full-Time",
-   "skills": [
-    "Python",
-    "SQL"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Designs, builds, and maintains data warehouse and operational data store structures",
-     "Tunes database performance through indexing , query optimization, and monitoring",
-     "Documents data models, pipelines, and integrations so other teams can use and maintain them",
-     "Performs other related duties as assigned."
-    ],
-    "wants": [
-     "Works with analysts, product owners, and stakeholders to refine requirements, then builds the data solution to meet them",
-     "Experience with data modeling and schema design",
-     "Hands-on experience with platforms like SQL Server , Oracle , PostgreSQL , Iceberg , or .",
-     "Experience integrating data across disparate systems and formats",
-     "Communicates clearly and openly, whether it's explaining requirements to stakeholders or writing technical documentation"
-    ],
-    "nice": [
-     "Exposure to healthcare data standards like OMOP , HL7 , or FHIR is a plus",
-     "Experience supporting DHA or other federal health programs is preferred",
-     "Familiarity with AI-assisted development tools ( Claude Code , Cursor , Copilot ) is a plus"
-    ],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:172098",
-   "title": "Advancement Data and Reporting Analyst - 2025960",
-   "company": "World Relief",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$69,000-$75,000/yr",
-   "hourly": 33.17,
-   "posted": "2026-12-27",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/172098-advancement-data-and-reporting-analyst-2025960",
-   "sourceUrl": "https://jobicy.com/jobs/172098-advancement-data-and-reporting-analyst-2025960",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Are you a person of compassion? An advocate for justice? Someone who stands up for the rights of the vulnerable and speaks out for the marginalized, the exploited and the forgotten? Do you believe in our calling as Christians to welcome the least of these and love our neighbor? I",
-   "type": "Full-Time",
-   "skills": [],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Respond to routine data and reporting requests from Advancement staff.",
-     "Assist with recurring fundraising and revenue reporting.",
-     "Respond to questions about report results, available data, and common reporting definitions.",
-     "Document common reporting requests and procedures."
-    ],
-    "wants": [
-     "Able to affirm and/or acknowledge World Reliefs Core Beliefs , Statement of Faith , Christian Identity and National Association of Evangelicals' For the Health of The Nation docume",
-     "College degree in mathematics, data analytics, or related field required.",
-     "1-3 years of relevant experience working with CRM systems, marketing analytics, or a related area.",
-     "At least one year of experience using Power BI, including maintaining or updating reports and dashboards.",
-     "Experience using, or demonstrated ability to learn, marketing platforms such as HubSpot."
-    ],
-    "nice": [],
-    "years": 1,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:172060",
-   "title": "Safety Engineer (Backend Leaning)",
-   "company": "Elevenlabs",
-   "companySlug": "",
-   "location": "Remote (Hungary,  Ireland,  Poland,  Spain,  Switzerland,  UK,  USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-27",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/172060-safety-engineer-backend-leaning-2",
-   "sourceUrl": "https://jobicy.com/jobs/172060-safety-engineer-backend-leaning-2",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to larg",
-   "type": "Full-Time",
-   "skills": [
-    "AWS",
-    "Python",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and",
-     "Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.",
-     "Respond to emerging threats: Partner closely with the Investigations team to identify emerging abuse patterns, understand evolving threats, and continuously improve existing safety",
-     "Own production infrastructure: Build and maintain a growing ecosystem of internal safety services, taking ownership of their architecture, deployment, reliability, monitoring, and"
-    ],
-    "wants": [
-     "Collaborate across teams: Work closely with Product, Legal, and Safety Policy teams to translate business, regulatory, and policy requirements into scalable engineering solutions.",
-     "Legal: Translate legal and regulatory requirements into practical, scalable safety systems.",
-     "Safety Policy: Collaborate on how safety policies are implemented technically, while helping inform policy decisions through an understanding of engineering capabilities and constr",
-     "5+ years of software engineering experience building and operating production systems.",
-     "Proficiency in Python and experience with modern backend frameworks."
-    ],
-    "nice": [
-     "If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw."
-    ],
-    "years": 5,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:172057",
-   "title": "Full-Stack Engineer",
-   "company": "Elevenlabs",
-   "companySlug": "",
-   "location": "Remote (Bulgaria,  Germany,  Ireland,  Netherlands,  Spain,  UK,  USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-27",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/172057-full-stack-engineer-15",
-   "sourceUrl": "https://jobicy.com/jobs/172057-full-stack-engineer-15",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to larg",
-   "type": "Full-Time",
-   "skills": [
-    "Python",
-    "Excel",
-    "Sales"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and",
-     "Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.",
-     "Building and maintaining our products and platform on top of our cutting-edge voice models, which will be used by millions of users.",
-     "Maintaining and strengthening our internal infrastructure as we scale and grow to ensure that our products remain live, performant and secure."
-    ],
-    "wants": [
-     "High degrees of ownership. You will be responsible for shipping end-to-end features across the front and back ends of our stack, as well as helping set the direction of the feature",
-     "Experience with Web Development using Typescript/React",
-     "Familiarity with common software and system design patterns and infrastructure including APIs, cloud infrastructure tools, storage solutions, data structures etc.",
-     "We do not require any formal experience, certifications, or degrees."
-    ],
-    "nice": [
-     "Bonus: Test design and security awareness",
-     "If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw."
-    ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:172016",
-   "title": "Staff UX Researcher",
-   "company": "Phantom",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/172016-staff-ux-researcher",
-   "sourceUrl": "https://jobicy.com/jobs/172016-staff-ux-researcher",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Phantom is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, including perpetuals, prediction markets, tokenized assets, stablecoins and memes. Phantom users are a",
-   "type": "Full-Time",
-   "skills": [
-    "AWS",
-    "SQL",
-    "NIST",
-    "Scheduling"
-   ],
-   "flags": [
-    "Crypto payments mentioned"
-   ],
-   "flagInfo": [
-    {
-     "label": "Crypto payments mentioned",
-     "why": "Being paid in, or asked to move, crypto is a common scam and money-laundering setup for entry-level 'jobs'.",
-     "level": "red"
-    }
-   ],
-   "about": {
-    "does": [
-     "Make research easy to engage with through clear paths for researcher-led work, coached self-service, and specialist support, backed by a well-maintained participant panel, reusable",
-     "UX Researcher at Phantom, you will help us understand how people manage their money, discover opportunities, and trade with confidence.",
-     "You will combine direct user understanding with behavioral data to build shared evidence that informs strategy, priorities, and execution across Product, Design, Engineering, Data",
-     "Phantom does not sell your information and your materials will be handled securely and in accordance with applicable data protection laws."
-    ],
-    "wants": [
-     "8+ years of experience leading product research end to end, with a portfolio showing your ownership and how your work changed product or business decisions.",
-     "Sound analytical judgment, including the ability to partner with Data Science, interpret behavioral data, and explain sampling and evidence limitations.",
-     "Clear, direct, and kind communication, strong synthesis, and demonstrated ability to translate research into insights that inform decisions across functions. Explain implications f",
-     "Curiosity about financial products and the ability to make complex or unfamiliar experiences understandable.",
-     "Familiarity with product analytics, SQL, or AI-assisted research workflows, supported by strong human judgment."
-    ],
-    "nice": [],
-    "years": 8,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:172010",
-   "title": "Machine Learning PhD Intern, Economics",
-   "company": "Instacart",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$33-$45/yr",
-   "hourly": 33.0,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/172010-machine-learning-phd-intern-economics",
-   "sourceUrl": "https://jobicy.com/jobs/172010-machine-learning-phd-intern-economics",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting compl",
-   "type": "Internship",
-   "skills": [
-    "Python",
-    "SQL"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "The ideal candidate for this role will bring a combination of experience in both economics and machine learning.",
-     "Offers may vary based on many factors, such as candidate experience and skills required for the role."
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:171985",
-   "title": "Staff Product Security Engineer (Security)",
-   "company": "Phantom",
-   "companySlug": "",
-   "location": "Remote (Canada,  UK,  USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171985-staff-product-security-engineer-security-2",
-   "sourceUrl": "https://jobicy.com/jobs/171985-staff-product-security-engineer-security-2",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Phantom is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, including perpetuals, prediction markets, tokenized assets, stablecoins and memes. Phantom users are a",
-   "type": "Full-Time",
-   "skills": [
-    "AWS",
-    "Python",
-    "JavaScript",
-    "NIST",
-    "Vulnerability management",
-    "Incident response",
-    "Scheduling"
-   ],
-   "flags": [
-    "Crypto payments mentioned"
-   ],
-   "flagInfo": [
-    {
-     "label": "Crypto payments mentioned",
-     "why": "Being paid in, or asked to move, crypto is a common scam and money-laundering setup for entry-level 'jobs'.",
-     "level": "red"
-    }
-   ],
-   "about": {
-    "does": [
-     "Code Review and Security Testing: Perform AI assisted security code reviews and targeted testing of high-risk features. Build repeatable approaches that help find vulnerabilities b",
-     "Security Tooling: Develop and improve tooling that gives engineers fast, actionable security feedback without creating unnecessary friction. Use automation and AI-assisted workflow",
-     "Hands-on experience building or applying AI-assisted security tooling to test applications and APIs, combining automated analysis with source-code review and manual validation.",
-     "Track record of partnering effectively with engineering and product teams while maintaining a high security bar."
-    ],
-    "wants": [
-     "8+ years of experience in product security, application security, security engineering, or software engineering, including experience operating at a senior or staff level.",
-     "Strong understanding of web, mobile, API, and distributed-system security, including authentication, authorization, session management, cryptography, and common vulnerability class",
-     "Demonstrated ability to review production code in one or more languages such as TypeScript, JavaScript, Rust, Python and Go.",
-     "Experience threat modeling complex products and translating security risks into concrete engineering requirements.",
-     "Clear written and verbal communication, including the ability to explain technical risk to both engineers and non-security stakeholders."
-    ],
-    "nice": [],
-    "years": 8,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:171981",
-   "title": "Paid Media Specialist",
-   "company": "Reunion Marketing",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171981-paid-media-specialist-3",
-   "sourceUrl": "https://jobicy.com/jobs/171981-paid-media-specialist-3",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Paid Media Specialist \u2014 Reunion Marketing Remote or hybrid (US) \u00b7 Full time \u00b7 Paid Media team \u00b7 Automotive Make every dealer's ad dollar work harder Reunion Marketing runs Google, Meta, and Microsoft ads for automotive dealerships across the country. You will own a portfolio of m",
-   "type": "Full-Time",
-   "skills": [
-    "Inventory"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Backup when you need it. For complex tracking, GA4, or feed problems, you have a senior specialist to escalate to. You handle the routine fixes and keep the account moving.",
-     "You will own a portfolio of more than 200 dealers: building and tuning their campaigns, reading the numbers, and sitting down with each one every month to show them what is working",
-     "You will talk with dealers, work side by side with our SEO and Client Success teams every day, and keep a lot of accounts moving at once.",
-     "If you like variety, people, and a well-organized plan, you will fit right in."
-    ],
-    "wants": [
-     "5+ years of hands-on Google Ads and Meta Ads experience",
-     "Experience in the Fluency platform"
-    ],
-    "nice": [
-     "A plus: OEM co-op program experience, Microsoft Advertising, Google Merchant Center and vehicle inventory feeds, and Google Ads, GA4, or Meta Blueprint certifications."
-    ],
-    "years": 5,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:171979",
-   "title": "Content Syndication Specialist",
-   "company": "Launch Potato",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$60,000-$85,000/yr",
-   "hourly": 28.85,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171979-content-syndication-specialist",
-   "sourceUrl": "https://jobicy.com/jobs/171979-content-syndication-specialist",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "WHO ARE WE? Launch Potato is the discovery and conversion company. We reach tens of millions of people every month through our brands, including FinanceBuzz, All About Cookies, and OnlyInYourState. We turn that attention into real outcomes for our partners, some of the world's le",
-   "type": "Full-Time",
-   "skills": [],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Managing an efficient, high-volume content queue in collaboration with other editors, writers, and assistants",
-     "You'll join our syndication team, part of the editorial group, helping millions of readers make smarter financial decisions, discover local gems, and improve the way they travel."
-    ],
-    "wants": [
-     "3-5 years of experience in digital content at a high-volume, fast-paced publisher",
-     "Strong communication skills and the ability to collaborate well across remote teams",
-     "You\u2019ll apply strong editorial judgment, attention to detail, and an understanding of what makes content click, both literally and figuratively."
-    ],
-    "nice": [
-     "Proficiency with Google Suite and Slack; Asana and/or Airtable experience a bonus",
-     "Personal finance, travel or lifestyle content experience a plus",
-     "Annual Bonus: profit sharing, based on company and personal performance, set by the level of the role"
-    ],
-    "years": 3,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:171975",
-   "title": "Inside Sales Representative - Provo, Utah",
-   "company": "Sila Services",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$18/yr",
-   "hourly": 18.0,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171975-inside-sales-representative-provo-utah",
-   "sourceUrl": "https://jobicy.com/jobs/171975-inside-sales-representative-provo-utah",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Inside Sales Representative \u2013 Part-Time Remote Location: Remote \u2013 Provo, UT Candidates MUST live in the Provo, UT area to be considered for this position \u2013 NO EXCEPTIONS. Sila Services is one of the nation's fastest-growing home services companies, providing exceptional HVAC, plu",
-   "type": "Part-Time",
-   "skills": [
-    "Excel",
-    "Sales"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Company-provided laptop, monitor, and headset",
-     "Accurately document calls, sales, customer interactions, and follow-up activity in our CRM.",
-     "Maintains accurate CRM records and follows through on sales opportunities.",
-     "No cold calling \u2014 you'll be connecting with existing customers and warm leads!"
-    ],
-    "wants": [
-     "No personal phone required \u2014 calls are made through our computer-based dialing system",
-     "Previous phone sales experience is required.",
-     "Previous CRM experience is required.",
-     "Must live in the Provo, UT area.",
-     "Must be available Monday\u2013Friday, 2:00 PM\u20137:00 PM MDT."
-    ],
-    "nice": [
-     "Required Qualifications Preferred Qualifications ."
-    ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:171965",
-   "title": "System Engineer (Token Factory)",
-   "company": "Nebius",
-   "companySlug": "",
-   "location": "Remote (Europe,  USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171965-system-engineer-token-factory-2",
-   "sourceUrl": "https://jobicy.com/jobs/171965-system-engineer-token-factory-2",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b",
-   "type": "Full-Time",
-   "skills": [
-    "Linux"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [],
-    "wants": [
-     "Strong proficiency in C++, OR expertise in GPU programming with a focus on low-level high-performance coding and memory management",
-     "Experience in GPU programming or systems-level software development, e.g. operating system internals, kernel modules, or device drivers",
-     "Hands-on experience with profiling and debugging tools to identify performance issues on both CPUs and GPUs, and the ability to optimize code based on those findings.",
-     "Solid understanding of CPU/GPU architecture and memory hierarchy",
-     "Experience with GPU computing programming: CUDA, ROCm, CUTLASS, Cute, ThunderKittens, Triton, Pallas, Mosaic GPU"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:171929",
-   "title": "Psychotherapist",
-   "company": "Athena",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$50,000-$100,000/yr",
-   "hourly": 24.04,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171929-psychotherapist-2",
-   "sourceUrl": "https://jobicy.com/jobs/171929-psychotherapist-2",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "AthenaPsych is a New York State mental health-approved provider of community mental health services for children, adults, and families with behavioral and emotional challenges. We specialize in individual and group psychotherapy for clients with a focus on trauma-informed care. W",
-   "type": "Full-Time",
-   "skills": [],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Completes documentation by a given deadline and in compliance with program and state regulations."
-    ],
-    "wants": [
-     "Master's Degree from an accredited school in Mental Health Counseling, Social Work, Creative Arts Therapy, or Marriage and Family Therapy.",
-     "MUST BE Limited Permit Eligible. No expired LPs.",
-     "Must be passionate about working with underserved communities and possess a high level of engagement, entrepreneurial, and interpersonal skills.",
-     "The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of the role above.",
-     "While performing the duties of this job, the employee is regularly required to hear and speak on the phone or through virtual telehealth sessions conducted on a computer throughout"
-    ],
-    "nice": [
-     "Additional Bonuses for Working Weekend &amp; Evening Hours/Bilingual Sessions",
-     "Bilingual in English and Spanish is a plus.",
-     "LMSW, LMHC, LCAT or LMFT is a plus but not required."
-    ],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:171926",
-   "title": "Part-Time Psychotherapist (Saturday & Sunday)",
-   "company": "Athena",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$50,000-$100,000/yr",
-   "hourly": 24.04,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171926-part-time-psychotherapist-saturday-sunday-2",
-   "sourceUrl": "https://jobicy.com/jobs/171926-part-time-psychotherapist-saturday-sunday-2",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "AthenaPsych is a New York State mental health-approved provider of community mental health services for children, adults, and families with behavioral and emotional challenges. We specialize in individual and group psychotherapy for clients with a focus on trauma-informed care. W",
-   "type": "Part-Time",
-   "skills": [],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Completes documentation by a given deadline and in compliance with program and state regulations."
-    ],
-    "wants": [
-     "Master's Degree from an accredited school in Mental Health Counseling, Social Work, Creative Arts Therapy, or Marriage and Family Therapy.",
-     "MUST BE Limited Permit Eligible. No expired LPs.",
-     "Must be passionate about working with underserved communities and possess a high level of engagement, entrepreneurial, and interpersonal skills.",
-     "The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of the role above.",
-     "While performing the duties of this job, the employee is regularly required to hear and speak on the phone or through virtual telehealth sessions conducted on a computer throughout"
-    ],
-    "nice": [
-     "Additional Bonuses for Working Weekend &amp; Evening Hours/Bilingual Sessions",
-     "Bilingual in English and Spanish is a plus.",
-     "LMSW, LMHC, LCAT or LMFT is a plus but not required."
-    ],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:171923",
-   "title": "Evening Part-Time Psychotherapist (5-9pm)",
-   "company": "Athena",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$50,000-$100,000/yr",
-   "hourly": 24.04,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171923-evening-part-time-psychotherapist-5-9pm-2",
-   "sourceUrl": "https://jobicy.com/jobs/171923-evening-part-time-psychotherapist-5-9pm-2",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "AthenaPsych is a New York State mental health-approved provider of community mental health services for children, adults, and families with behavioral and emotional challenges. We specialize in individual and group psychotherapy for clients with a focus on trauma-informed care. W",
-   "type": "Part-Time",
-   "skills": [],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Completes documentation by a given deadline and in compliance with program and state regulations."
-    ],
-    "wants": [
-     "Master's Degree from an accredited school in Mental Health Counseling, Social Work, Creative Arts Therapy, or Marriage and Family Therapy.",
-     "MUST BE Limited Permit Eligible. No expired LPs.",
-     "Must be passionate about working with underserved communities and possess a high level of engagement, entrepreneurial, and interpersonal skills.",
-     "The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of the role above.",
-     "While performing the duties of this job, the employee is regularly required to hear and speak on the phone or through virtual telehealth sessions conducted on a computer throughout"
-    ],
-    "nice": [
-     "Additional Bonuses for Working Weekend &amp; Evening Hours/Bilingual Sessions",
-     "Bilingual in English and Spanish is a plus.",
-     "LMSW, LMHC, LCAT or LMFT is a plus but not required."
-    ],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:171919",
-   "title": "Clinical Compliance Intern",
-   "company": "Athena",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "",
-   "hourly": null,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171919-clinical-compliance-intern",
-   "sourceUrl": "https://jobicy.com/jobs/171919-clinical-compliance-intern",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "AthenaPsych is a New York State mental health-approved provider of community mental health services for children, adults, and families with behavioral and emotional challenges. We specialize in individual and group psychotherapy for clients with a focus on trauma-informed care. W",
-   "type": "Internship",
-   "skills": [
-    "AWS",
-    "NIST",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "In collaboration with the Compliance Manager, coordinates tracking and reporting of clinical outcomes, proactive documentation auditing and follow up of corrective action plans.",
-     "Responsible for data collection for quality improvement projects as needed and reports findings to Compliance Manager and Senior Director of Compliance.",
-     "Completes Utilization Reviews to audit clinical documentation for key quality indicators.",
-     "Reviews QI tools/surveys and provides technical assistance to staff."
-    ],
-    "wants": [
-     "Assists with OMH and OMIG accreditation site visits as required.",
-     "Develops and maintains working knowledge of NYS Office of Mental Health, and Medicaid standards, policies, and procedures, as well as applicable federal, state, and local regulatio",
-     "Strong computer skills and proficiency with Word, Excel, Google Suite, and other software/applications.",
-     "Ability to organize, coordinate and evaluate client mental health services and programs to ensure quality client care and conformity with prescribed laws, regulations and standards",
-     "Ability to work cooperatively with administrators, auditors, mental health program staff and others to provide, obtain and evaluate information, and implement changes in QI and com"
-    ],
-    "nice": [],
-    "years": null,
-    "degree": true
-   }
-  },
-  {
-   "id": "jcy:171883",
-   "title": "Clinical Administrator (Part-Time)",
-   "company": "Charlie Health",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$20/yr",
-   "hourly": 20.0,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171883-clinical-administrator-part-time",
-   "sourceUrl": "https://jobicy.com/jobs/171883-clinical-administrator-part-time",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Why Charlie Health? Millions of people across the country are navigating mental health conditions, substance use disorders, and eating disorders, but too often, they\u2019re met with barriers to care. From limited local options and long wait times to treatment that lacks personalizati",
-   "type": "Part-Time",
-   "skills": [
-    "NIST",
-    "Scheduling",
-    "Microsoft Office",
-    "Excel"
-   ],
-   "flags": [],
-   "flagInfo": [],
-   "about": {
-    "does": [
-     "Virtual interaction with clients -- welcoming them to group, answering questions",
-     "Monitors group attendance and helps to contact any absent clients",
-     "Track and monitor alumni or family groups as needed",
-     "This candidate will play a critical role in maintaining the efficiency of our clinical team to deliver the best possible care to our clients."
-    ],
-    "wants": [
-     "Must be available for 10 hours/week minimum",
-     "Work authorized in the United States and native or bilingual English proficiency",
-     "High attention to detail and ability to work independently and efficiently",
-     "Proficiency with cloud-based communication and software\u2013Slack, Dropbox, Gmail, Zoom, Google Drive, EMR",
-     "Limited proficiency in Microsoft Office\u2013Excel, or Google Sheets"
-    ],
-    "nice": [
-     "Clinical Administrators must have availability: Monday - Thursday from 3-8pm MT (highly preferred) or",
-     "Friday/Saturday availability highly preferred",
-     "Previous expertise working with a wide range of ages, including children, teens, young adults, and adults clients in both individual and group settings is highly preferred"
-    ],
-    "years": null,
-    "degree": false
-   }
-  },
-  {
-   "id": "jcy:171875",
-   "title": "Community Outreach Specialist (Evergreen)",
-   "company": "Vynca",
-   "companySlug": "",
-   "location": "Remote (USA)",
-   "remote": "Remote",
-   "pay": "$72,384-$75,000/yr",
-   "hourly": 34.8,
-   "posted": "2026-12-26",
-   "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171875-community-outreach-specialist-evergreen",
-   "sourceUrl": "https://jobicy.com/jobs/171875-community-outreach-specialist-evergreen",
-   "source": "Jobicy",
-   "career": "other",
-   "summary": "Join the dynamic journey at Vynca, where we're passionate about transforming care for individuals with complex needs. We\u2019re more than just a team; we're a close-knit community. Our shared commitment to caring for each other and those we serve is what sets us apart. Guided by our ",
+   "summary": "Are you a former educator with business experience looking for your next challenge in the education space? At Goalbook, our mission is to empower teachers to transform instruction so that ALL students can succeed. We partner with 1,200 school districts in 48 states, working close",
    "type": "Full-Time",
    "skills": [
     "Salesforce",
-    "Customer service",
     "Excel",
     "Valid driver's license",
     "Sales"
@@ -12701,112 +11808,723 @@
    "flagInfo": [],
    "about": {
     "does": [
-     "Build and maintain relationships with community stakeholders, including resource centers, medical facilities, and advocacy groups.",
-     "Support community events and maintain high customer service standards.",
-     "Experience &amp; comfort using technologies such as a computer, telephone, and various types of electronic health record (EHR) platforms to document patient interactions and schedu",
-     "Job Description Scope: This job description is not exhaustive and may include additional activities, duties, and responsibilities not listed herein."
+     "As a sales account executive focused on Southern California and the Western US, you'll play a critical role in expanding our impact across the state by building strong partnerships"
     ],
     "wants": [
-     "Continuously expands knowledge and understanding of community services and resources; maintains frequent contact with community agencies serving vulnerable populations.",
-     "2 years of experience in healthcare sales or at a community-based organization required",
-     "Ideal candidates will have knowledge of the local healthcare landscape and/or community resources, although not required.",
-     "Must possess strong organizational skills",
-     "Ability to work independently"
+     "You are able to navigate complex discussions, form strong relationships with a diverse set of people, and be incredibly organized and detail oriented.",
+     "- 2+ years of previous experience in sales, SaaS sales or SaaS Services, with a proven track record of exceptional sales performance exceeding set quotas."
     ],
     "nice": [
-     "Experience working in a CRM, Salesforce experience preferred",
-     "Bilingual (English/Spanish, strongly preferred",
-     "The desired candidate will develop and execute strategic community outreach plans."
+     "This position is ideally based in the Greater Los Angeles Area within 45 minutes of a major airport."
     ],
     "years": 2,
     "degree": false
    }
   },
   {
-   "id": "jcy:171869",
-   "title": "SDR",
-   "company": "Enumerate",
+   "id": "jcy:171925",
+   "title": "Associate, Insurance Product Strategy & Innovation",
+   "company": "Oscar",
    "companySlug": "",
    "location": "Remote (USA)",
    "remote": "Remote",
-   "pay": "$70,000-$100,000/yr",
-   "hourly": 33.65,
-   "posted": "2026-12-26",
+   "pay": "$89,113-$163,374/yr",
+   "hourly": 42.84,
+   "posted": "2026-12-28",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171869-sdr",
-   "sourceUrl": "https://jobicy.com/jobs/171869-sdr",
+   "applyUrl": "https://jobicy.com/jobs/171925-associate-insurance-product-strategy-innovation",
+   "sourceUrl": "https://jobicy.com/jobs/171925-associate-insurance-product-strategy-innovation",
    "source": "Jobicy",
    "career": "other",
-   "summary": "We are hiring a Senior Sales Development Representative to help build Enumerate\u2019s outbound sales engine from the ground up. This is not a role where you sit back and wait for a playbook to be handed to you. You will be prospecting, qualifying, and booking meetings for our AE team",
+   "summary": "Oscar Health is hiring an Associate, Insurance Product Strategy &amp; Innovation team to join our Insurance Product Development &amp; Performance team. About the role: The Associate, Insurance Product Strategy &amp; Innovation supports the development and optimization of health s",
    "type": "Full-Time",
    "skills": [
-    "Salesforce",
-    "Sales"
+    "AWS"
    ],
    "flags": [],
    "flagInfo": [],
    "about": {
     "does": [
-     "Build and maintain a qualified pipeline of meetings for the AE team through multi-channel outreach including phone, email, LinkedIn, and video",
-     "Document what works so the playbook gets sharper every week",
-     "Self-starter who does not need a lot of direction. Give you a target, a territory, and a set of tools and you will find a way to produce results.",
-     "You will be prospecting, qualifying, and booking meetings for our AE team while helping shape the processes and strategies that define how we go to market."
+     "Support ongoing product lifecycle activities, including launch readiness, post-launch monitoring, optimization efforts, and remediation tracking",
+     "Help document assumptions, decisions, and important insights to support future planning and auditability of product portfolio",
+     "Other responsibilities as assigned",
+     "You will report into the Director of Insurance Product Innovation &amp; Emerging Solutions."
     ],
     "wants": [
-     "Some professional experience in a customer-facing, sales, or business development role (formal SDR experience is not required)",
-     "All applicants must be located in the United States."
+     "Help develop product artifacts and documentation required for filings, governance reviews, and operational readiness",
+     "Bachelor's degree in Business, Healthcare, Economics, Mathematics, Statistics, Finance, or related field (or equivalent experience)",
+     "3+ years of experience in product, analytics, strategy, consulting, or insurance-related roles",
+     "Experience with ACA marketplace, individual and family plan (IFP), and small group sponsored insurance products",
+     "Familiarity with QHP product filing processes and regulatory requirements"
     ],
     "nice": [
-     "Familiarity with CRM tools (Salesforce preferred) or a willingness to learn them quickly",
-     "The pay range is inclusive of base salary plus any applicable bonuses or commissions."
+     "MBA, MHA, MPH or advanced degree preferred",
+     "You are also eligible for employee benefits, participation in Oscar's unlimited vacation program, and annual performance bonuses."
     ],
-    "years": null,
+    "years": 3,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:172519",
+   "title": "Machine Learning Engineer, Robotics",
+   "company": "Path Robotics",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172519-machine-learning-engineer-robotics-2",
+   "sourceUrl": "https://jobicy.com/jobs/172519-machine-learning-engineer-robotics-2",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Build the Path Forward At Path Robotics, we\u2019re building the future of embodied intelligence. Our AI-driven systems enable robots to adapt, learn, and perform in the real world closing the skilled labor gap and transforming industries. We go beyond traditional methods, combining p",
+   "type": "Full-Time",
+   "skills": [
+    "Python"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Own your models end to end, from prototype to deployment on live robotic cells, with low-latency inference and monitoring.",
+     "You'll use machine learning to improve how our robots plan, scan, and act.",
+     "You'll frame real robot problems as well-defined ML problems, train models on data that a fleet of production robotic cells generates every day, and ship them into a production sta",
+     "We will respond to your request within 48 hours."
+    ],
+    "wants": [
+     "4+ years of applied machine learning for robotics or autonomy, in research or industry.",
+     "If you require a reasonable accommodation to participate in the application process or any part of the hiring process, please contact HR@path-robotics.com."
+    ],
+    "nice": [
+     "Generous employee referral bonuses\u2014help us grow our team!"
+    ],
+    "years": 4,
     "degree": false
    }
   },
   {
-   "id": "jcy:171865",
-   "title": "System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem",
-   "company": "Canonical",
+   "id": "jcy:172517",
+   "title": "Forward Deployed Software Engineer",
+   "company": "webAI",
    "companySlug": "",
-   "location": "Remote (LATAM,  Canada,  USA)",
+   "location": "Remote (USA)",
    "remote": "Remote",
    "pay": "",
    "hourly": null,
-   "posted": "2026-12-26",
+   "posted": "2026-12-28",
    "expires": "",
-   "applyUrl": "https://jobicy.com/jobs/171865-system-software-engineer-gcc-llvm-compiler-tooling-and-ecosystem-2",
-   "sourceUrl": "https://jobicy.com/jobs/171865-system-software-engineer-gcc-llvm-compiler-tooling-and-ecosystem-2",
+   "applyUrl": "https://jobicy.com/jobs/172517-forward-deployed-software-engineer",
+   "sourceUrl": "https://jobicy.com/jobs/172517-forward-deployed-software-engineer",
    "source": "Jobicy",
    "career": "other",
-   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. ",
+   "summary": "About Us: At webAI we firmly believe that the future of AI lies in distributed processing at the edge, bringing computation closer to the source of data generation. Our mission is to build a future where local and private is the default, servers and data centers are optional. Whe",
    "type": "Full-Time",
    "skills": [
-    "Linux",
+    "AWS"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Proven track record of building, deploying, and maintaining full-stack applications and backend services in production.",
+     "Ownership - the act, state or right of possessing something; we want you to fully own your responsibilities in this company, and continue to help define what fits in that purview a",
+     "You will be responsible for developing and productionizing our software solutions into scalable, efficient, and reliable systems that operate seamlessly across a spectrum of hardwa"
+    ],
+    "wants": [
+     "Translate customer needs into technical requirements and deliver working solutions.",
+     "Active U.S. Secret security clearance, or the ability to obtain one within six months of the start date.",
+     "5+ years of software engineering experience with strong hands-on coding and debugging skills.",
+     "Proven ability to solve complex, ambiguous technical problems and deliver practical solutions across application code, APIs, data pipelines, and networking/infrastructure in a cust",
+     "Strong systems troubleshooting skills, with the ability to diagnose issues across interconnected components on site."
+    ],
+    "nice": [],
+    "years": 5,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:172515",
+   "title": "Compliance Counsel",
+   "company": "Working Families Party",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$78,600-$132,000/yr",
+   "hourly": 37.79,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172515-compliance-counsel",
+   "sourceUrl": "https://jobicy.com/jobs/172515-compliance-counsel",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "About the Working Families Party The Working Families Party (WFP) is the progressive party for the multiracial working class, fighting for a nation that works for the many, not the few. We recruit, train, and support transformational candidates up and down the ballot \u2014 and run th",
+   "type": "Full-Time",
+   "skills": [
+    "AWS",
     "Excel"
    ],
    "flags": [],
    "flagInfo": [],
    "about": {
     "does": [
-     "Team Member Assistance Program &amp; Wellness Platform",
-     "You will have excellent competencies in modern C/C++, Linux distributions, software architectures and open source software.",
-     "Part of the Ubuntu Foundations team, you will work on one of the most critical toolchains involved in the making of Ubuntu and the pillars of the modern software ecosystem.",
-     "You will be passionate about the future of C, C++, of Ubuntu, mindful of the dynamics of the open-source ecosystem, and equally aware of the needs of large but innovative organizat"
+     "Policy Development: Assist the Director of Operations and General Counsel in the development and implementation of internal policies and procedures to ensure ongoing compliance wit",
+     "Sound judgment about which questions to answer directly and which to escalate to other members of the legal and compliance teams, or to outside counsel.",
+     "This role is crucial to maintaining the effectiveness of our state and national campaign operations and supporting our mission to drive progressive change across the country."
     ],
     "wants": [
-     "Select, integrate and package best-of-breed tooling with Ubuntu to improve developer and operator experience with GCC and LLVM",
-     "You have experience in packaging software for Debian and Ubuntu",
-     "Undergraduate degree in a technical subject or a compelling narrative about your alternative chosen path",
-     "Ability to travel internationally twice a year for company events up to two weeks long",
-     "Experience with Linux distributions and distribution engineering"
+     "Campaign Structure and Lifecycle: Advise compliance and state/ regional teams on the legal requirements for coordinated and independent expenditure campaigns, including coordinatio",
+     "Education: Juris Doctor (JD) degree from an accredited law school.",
+     "Ability to quickly research and apply an unfamiliar state\u2019s campaign finance, election, or lobbying rules to a specific fact pattern.",
+     "Excellent written and verbal communication skills, with a demonstrated ability to explain complex legal matters in plain language to non-lawyers.",
+     "Ability to give clear, actionable answers to time-sensitive questions, including identifying compliant alternatives when a proposed activity isn\u2019t permitted."
+    ],
+    "nice": [],
+    "years": null,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:172512",
+   "title": "Embedded Systems Engineer",
+   "company": "webAI",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172512-embedded-systems-engineer",
+   "sourceUrl": "https://jobicy.com/jobs/172512-embedded-systems-engineer",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "About Us: webAI is pioneering the future of artificial intelligence by establishing the first distributed AI infrastructure dedicated to personalized AI. We recognize the evolving demands of a data-driven society for scalability and flexibility, and we firmly believe that the fut",
+   "type": "Full-Time",
+   "skills": [
+    "AWS",
+    "Linux"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Develop and maintain embedded firmware, drivers, and board support components in low-level languages for bare-metal, RTOS, and embedded Linux targets.",
+     "Troubleshoot complex hardware, RF, and low-level software issues from bench integration through field testing.",
+     "Ownership - the act, state or right of possessing something; we want you to fully own your responsibilities in this company, and continue to help define what fits in that purview a",
+     "Working closely with our autonomy and AI engineering teams, you will own the hardware layer."
+    ],
+    "wants": [
+     "Active U.S. Secret security clearance, or the ability to obtain one within six months of the start date.",
+     "5+ years of hands-on embedded systems engineering experience including board bring-up and low-level hardware-software integration.",
+     "Strong proficiency in C/C++/Rust across embedded Linux, RTOS, or bare-metal environments.",
+     "Proven experience integrating software with real hardware: autopilots, sensors, buses, or radios.",
+     "Ability to operate independently in fast-paced, ambiguous environments and drive hardware integration through to field readiness."
+    ],
+    "nice": [],
+    "years": 5,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:172507",
+   "title": "Clinical Pharmacist (TX License Required)",
+   "company": "Shields Health Solutions",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172507-clinical-pharmacist-tx-license-required",
+   "sourceUrl": "https://jobicy.com/jobs/172507-clinical-pharmacist-tx-license-required",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Clinical Pharmacist Job Purpose: Provide integrated support to patients and physicians by providing a \"hands-on\" approach to improve the quality of patient care. This is accomplished by developing personalized relationships with patients and prescribers to improve medication adhe",
+   "type": "Full-Time",
+   "skills": [
+    "AWS",
+    "Data entry",
+    "Scheduling",
+    "Microsoft Office",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Monitor on-going patient adherence (PDC reports, patient assessment data, and mobile platform data) across all sites and disease categories with focus on oncology and other special",
+     "Monitor and evaluate therapies for side effects or other medication related issues, recommend drug therapy changes to prescribers as appropriate.",
+     "Medication therapy management (MTM): including reviewing and monitoring of medication regimens, advising clinicians on evidence based therapy as indicated, documenting intervention",
+     "Productivity monitoring and reporting weekly stats for growth development"
+    ],
+    "wants": [
+     "Must be computer literate with proficiency and working knowledge of database and reporting tools such as: Microsoft Word, Excel, and PowerPoint.",
+     "Must have the ability to identify barriers to medication adherence and implement and monitor plans to improve medication adherence.",
+     "The ability to motivate and coach patients to help them achieve better outcomes and identify goals of therapy.",
+     "Required Licensure/Certification: Applicant must hold a Doctor of Pharmacy (PharmD) or equivalent advanced degree and be a licensed Pharmacist .",
+     "Should additional licensure need to be obtained, the applicant will commit to obtaining the required licensure within a mutually agreed upon timeframe."
     ],
     "nice": [
-     "You have relevant GCC or LLVM experience, ideally in the world of cloud-native software and Linux",
-     "In addition to base pay, we offer a performance-driven annual bonus."
+     "Years of Experience: 1+ years' experience is strongly preferred but not required."
+    ],
+    "years": 1,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:172504",
+   "title": "Software Engineer",
+   "company": "Quest Analytics",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172504-software-engineer-23",
+   "sourceUrl": "https://jobicy.com/jobs/172504-software-engineer-23",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "At Quest Analytics\u00ae, we build technology that helps health plans navigate some of the most complex challenges in healthcare. We\u2019re searching for a Software Engineer to help us build and scale our platform. You\u2019ll own the features you build, from first requirements conversation th",
+   "type": "Full-Time",
+   "skills": [
+    "Azure",
+    "AWS",
+    "SQL",
+    "JavaScript",
+    "REST API"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Write clean, efficient, maintainable code built for performance and scalability.",
+     "Make day-to-day technical decisions within established patterns, and bring larger choices, like major frameworks or design patterns, to your manager.",
+     "Handle confidential information with care, especially protected health information (PHI), and follow Quest Analytics HIPAA Privacy and Security Practices.",
+     "After you apply, you will receive an email confirming receipt of your application."
+    ],
+    "wants": [
+     "Take part in the full development lifecycle, from requirements gathering and design through implementation, testing, and deployment.",
+     "Partner with product managers, designers, architects, and DevOps engineers to turn requirements into working software.",
+     "A bachelor's degree in Computer Science, Computer Engineering, Information Systems, or a related technical field, or equivalent work experience.",
+     "Proficiency in SQL Server and in designing, building, and consuming REST APIs.",
+     "Experience building on Azure cloud services, including Azure Functions, Event Grid, and Service Bus, plus familiarity with Blob Storage or AWS Lambda, EventBridge, SNS, or SQS."
+    ],
+    "nice": [
+     "Three to five years of backend development with Microsoft\u2019s .NET Framework and C# at a commercial SaaS company, ideally working with large data sets.",
+     "Familiarity with unit testing (XUnit preferred) and SOLID principles."
     ],
     "years": null,
     "degree": true
+   }
+  },
+  {
+   "id": "jcy:169499",
+   "title": "Associate, Payment Integrity",
+   "company": "Oscar",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$76,679-$111,823/yr",
+   "hourly": 36.86,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/169499-associate-payment-integrity",
+   "sourceUrl": "https://jobicy.com/jobs/169499-associate-payment-integrity",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Oscar Health is hiring an Associate to join our Payment Integrity team. About the role: This role acts as a bridge from tactical maintenance to cross-functional reconciliation, focusing heavily on the Pre Pay environment. This Associate role is responsible for providing Finance R",
+   "type": "Full-Time",
+   "skills": [
+    "AWS",
+    "SQL",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Execute ad hoc data pulls across all silos to maintain Payment Integrity operations and support prepay audit rights.",
+     "Respond to internal and external inquiries and disputes regarding policies and edits.",
+     "Document industry standard coding rules and provide recommendations on reimbursement policy language and scope.",
+     "This Associate role is responsible for providing Finance Recon and Pre Pay Support to ensure claims are paid accurately and with the highest quality."
+    ],
+    "wants": [
+     "Provide subject matter expertise and in-depth understanding of Payment Integrity internal claims processing edits, external vendor edits and Oscar reimbursement policies.",
+     "Ideate payment integrity opportunities, translate them into business requirements, and submit to and collaborate with internal partners to effectuate change.",
+     "A bachelor's degree or 4+ years of commensurate experience",
+     "4+ years of experience in claims processing, coding, auditing or health care operations",
+     "3+ years of experience working with large data sets using excel (can maintain complex spreadsheets) or a database language"
+    ],
+    "nice": [
+     "You are also eligible for employee benefits, participation in Oscar's unlimited vacation program and annual performance bonus."
+    ],
+    "years": 3,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:172488",
+   "title": "Field Customer/Tech Training Instructor",
+   "company": "Lightspeed DMS",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$72,817-$77,808/yr",
+   "hourly": 35.01,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172488-field-customer-tech-training-instructor-2",
+   "sourceUrl": "https://jobicy.com/jobs/172488-field-customer-tech-training-instructor-2",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Company Overview: Lightspeed is the leading provider of cloud-based software for dealerships, serving the Powersport, Marine, RV, Trailer, and Golf Car industries adding hundreds of dealerships to the Lightspeed community each year. Lightspeed\u2019s Dealer Management Solution (DMS) e",
+   "type": "Full-Time",
+   "skills": [
+    "Excel",
+    "Sales"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "The Field Customer/Tech Training Instructor is responsible to work as a key member of the installation team effectively and efficiently and to train all Powersports (Marine, ATV, R"
+    ],
+    "wants": [
+     "Ability to conduct and execute learning needs recommendations for clients and associates",
+     "Able to flex to the audience based on the solution you are teaching",
+     "Able to be on your feet for a work day while onsite with clients.",
+     "2+ years software training experience",
+     "Experience with executing customer-facing implementation or product delivery projects"
+    ],
+    "nice": [
+     "Dealership experience preferred \u2013 Marine, RV or Powersports",
+     "Bachelor\u2019s degree or equivalent experience preferred",
+     "Qualifications: Preferred Qualifications: In today\u2019s competitive job market, transparency and trust are more important than ever."
+    ],
+    "years": 2,
+    "degree": true
+   }
+  },
+  {
+   "id": "jcy:172482",
+   "title": "Business Analyst",
+   "company": "webAI",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172482-business-analyst-5",
+   "sourceUrl": "https://jobicy.com/jobs/172482-business-analyst-5",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "About Us: webAI is the first end-to-end private AI platform. Enterprises and Governments use webAI to bring AI to their data, powering specialized intelligence trained on their own knowledge and compounding in value with every use. Our approach is guided by a simple philosophy: A",
+   "type": "Full-Time",
+   "skills": [
+    "AWS",
+    "Sales"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "System Builder: Experience creating documentation frameworks and discovery methodologies from scratch or improving existing, \"broken\" systems.",
+     "Ownership - the act, state or right of possessing something; we want you to fully own your responsibilities in this company, and continue to help define what fits in that purview a",
+     "We are looking for a pragmatic, hands-on Business Analyst who can speak both \"business outcome\" and \"technical constraint.\" You will be our primary discovery engine, turning ambigu",
+     "Beyond client work, you will be a core contributor to our delivery organization, helping to formalize our discovery methodologies, documentation standards, and the hand-off protoco"
+    ],
+    "wants": [
+     "Process Definition: You will define the standards for how we document requirements. We need you to build the templates, knowledge base, and discovery frameworks that will allow our",
+     "Requirement Lifecycle: Maintain the \"source of truth\" for requirements, ensuring alignment as projects evolve.",
+     "3+ years of experience as a BA or Technical Consultant.",
+     "Exceptional synthesis skills\u2014the ability to take a messy, hour-long client conversation and turn it into a clean, actionable technical requirement document.",
+     "Strong communication skills\u2014able to navigate technical and non-technical discussions."
+    ],
+    "nice": [],
+    "years": 3,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:172481",
+   "title": "Brand Designer",
+   "company": "Phantom",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172481-brand-designer-3",
+   "sourceUrl": "https://jobicy.com/jobs/172481-brand-designer-3",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "Phantom is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, including perpetuals, prediction markets, tokenized assets, stablecoins and memes. Phantom users are a",
+   "type": "Full-Time",
+   "skills": [
+    "AWS",
+    "NIST",
+    "Scheduling",
+    "Sales"
+   ],
+   "flags": [
+    "Crypto payments mentioned"
+   ],
+   "flagInfo": [
+    {
+     "label": "Crypto payments mentioned",
+     "why": "Being paid in, or asked to move, crypto is a common scam and money-laundering setup for entry-level 'jobs'.",
+     "level": "red"
+    }
+   ],
+   "about": {
+    "does": [
+     "Adapt and resize existing creative across formats and placements while maintaining Phantom\u2019s visual standards at every size.",
+     "Build and maintain a library of reusable, modular design components that keep the team moving fast and the brand consistent.",
+     "Actively explore AI design tools and help document repeatable processes that the team can adopt and scale.",
+     "Phantom does not sell your information and your materials will be handled securely and in accordance with applicable data protection laws."
+    ],
+    "wants": [
+     "3+ years of experience in a brand, in-house, or production design role.",
+     "Comfortable managing multiple deliverables across overlapping timelines.",
+     "Phantom users are able to discover the markets that matter and the cultural moments that shape them, building conviction through real-time data and the verified performance of top"
+    ],
+    "nice": [
+     "Proficiency in Figma and Adobe Creative Suite (Illustrator, Photoshop required, After Effects a plus).",
+     "Curious about AI-powered design tools and motivated to build workflows around them. Experience with tools like Adobe Firefly, Midjourney, or Runway is a plus."
+    ],
+    "years": 3,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:172477",
+   "title": "Mission Integration Engineer, Platform",
+   "company": "webAI",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "",
+   "hourly": null,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172477-mission-integration-engineer-platform",
+   "sourceUrl": "https://jobicy.com/jobs/172477-mission-integration-engineer-platform",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "About Us: At webAI we firmly believe that the future of AI lies in distributed processing at the edge, bringing computation closer to the source of data generation. Our mission is to build a future where local and private is the default, servers and data centers are optional. Whe",
+   "type": "Full-Time",
+   "skills": [
+    "Azure",
+    "AWS",
+    "Excel"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Build and maintain delivery pipelines, environment promotion paths, and deployment patterns that meet public sector security, compliance, and accreditation expectations.",
+     "Contribute to architecture reviews, documentation, testing, and validation practices that keep the mission platform reliable and audit-ready.",
+     "Excellent technical documentation skills",
+     "Ownership - the act, state or right of possessing something; we want you to fully own your responsibilities in this company, and continue to help define what fits in that purview a"
+    ],
+    "wants": [
+     "Integrate webAI platforms with government cloud and DoW network pathways, including NIPR, SIPR, and other restricted or air-gapped environments as required by the program.",
+     "Active U.S. Secret security clearance, or the ability to obtain one within six months of the start date.",
+     "4+ years of experience in platform and infrastructure engineering across on-prem or cloud-native deployments",
+     "Deep proficiency with Kubernetes and CNCF/cloud-native technologies (for example container runtimes, GitOps, service mesh, observability, or related ecosystem projects)",
+     "Strong understanding of networking, identity, and security controls in regulated or classified-adjacent environments"
+    ],
+    "nice": [],
+    "years": 4,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:172467",
+   "title": "Designer (Temporary)",
+   "company": "The New York Times",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$40-$45/yr",
+   "hourly": 40.0,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172467-designer-temporary",
+   "sourceUrl": "https://jobicy.com/jobs/172467-designer-temporary",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 coun",
+   "type": "Part-Time",
+   "skills": [
+    "AWS"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "You will report to the Design Director.",
+     "You will provide reliable, high-volume design support across the broader marketing and advertising organization, helping the team deliver a range of work while maintaining a high s",
+     "You will work with the Design Director and Senior Designer, taking on a variety of projects across social channels, newsletters, presentations, and small event assets.",
+     "This is a hands-on role for a thoughtful, organized designer who can move efficiently between assignments, respond to feedback, and contribute strong design execution from brief th"
+    ],
+    "wants": [
+     "Demonstrate support and understanding of our value of journalistic independence and a strong commitment to our mission to seek the truth and help people understand the world.",
+     "3\u20135 years of professional design experience in an agency, in-house, media, marketing environment.",
+     "Strong proficiency in Figma and Adobe Creative Suite.",
+     "Working knowledge of basic motion design.",
+     "Ability to quickly understand a brief, identify priorities, and work independently with appropriate direction."
+    ],
+    "nice": [
+     "For roles in the U.S., dependent on your role, you may be eligible for variable pay, such as an annual bonus and restricted stock."
+    ],
+    "years": 5,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:172432",
+   "title": "Corporate Recruiter, Fixed-term Contract",
+   "company": "Huntress",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$75,000-$100,000/yr",
+   "hourly": 36.06,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172432-corporate-recruiter-fixed-term-contract",
+   "sourceUrl": "https://jobicy.com/jobs/172432-corporate-recruiter-fixed-term-contract",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Found",
+   "type": "Contract",
+   "skills": [
+    "Sales"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Maintain accurate recruiting data and provide clear, well-documented reporting on pipeline health, search progress, and outcomes.",
+     "Use AI tools to improve sourcing research, interview preparation, recruiting documentation, and workflow efficiency, applying sound judgment and verifying outputs.",
+     "Annual allowance for education and professional development assistance",
+     "We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all."
+    ],
+    "wants": [
+     "2+ years of full-cycle recruiting experience across corporate roles such as sales, go-to-market, operations, security operations, and marketing.",
+     "Experience with high-volume recruiting.",
+     "You are comfortable moving from an early-career hire to a senior specialist search, and you know that great recruiting means earning trust from candidates and hiring managers alike",
+     "If you require reasonable accommodation to complete this application, interview, or pre-employment testing or participate in the employee selection process, please direct your inqu"
+    ],
+    "nice": [
+     "Familiarity with modern applicant tracking systems, preferably Greenhouse.",
+     "Experience supporting inclusive recruiting initiatives and reaching underrepresented talent communities, with cybersecurity recruiting experience preferred."
+    ],
+    "years": 2,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:172398",
+   "title": "Customer Success Advisor - US Remote",
+   "company": "PerfectServe",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$70,000/yr",
+   "hourly": 33.65,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172398-customer-success-advisor-us-remote-3",
+   "sourceUrl": "https://jobicy.com/jobs/172398-customer-success-advisor-us-remote-3",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "What is PerfectServe? PerfectServe is a leading provider of clinical communication and physician scheduling solutions in the health IT space. The company was founded in 1997 and has grown steadily since then, with a notable jump after several major acquisitions were announced in ",
+   "type": "Full-Time",
+   "skills": [
+    "Zendesk",
+    "Salesforce",
+    "NIST",
+    "Ticketing",
+    "Scheduling",
+    "Excel",
+    "Sales"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "Build trusted day-to-day relationships with customer stakeholders, including executive sponsors, department and service line leaders, and key practice administrators.",
+     "Use Salesforce, Zendesk, Pendo, and Looker to monitor utilization, adoption trends, service request data, and account health; identify risks, resolve recurring issues, and improve",
+     "Own and resolve escalated service issues, coordinating with internal teams to ensure timely and effective outcomes",
+     "Maintain accurate customer documentation, meeting notes, and key account intelligence in Salesforce and Confluence."
+    ],
+    "wants": [
+     "Develop strong product and workflow expertise, including a clear understanding of scheduling processes and how Lightning Bolt Scheduling can help customers improve them.",
+     "Strong technical aptitude and the ability to apply Lightning Bolt Scheduling to solve complex customer challenges",
+     "A proactive, ownership-driven mindset with the ability to anticipate customer needs and act decisively",
+     "Ability to manage multiple priorities effectively in high-pressure environments",
+     "Proven ability to build and sustain strong professional relationships"
+    ],
+    "nice": [
+     "Partner with customers to ensure they are fully leveraging Lightning Bolt Scheduling to achieve desired business outcomes",
+     "2+ years of experience in supporting SaaS products; healthcare software experience strongly preferred",
+     "Experience with scheduling workflows, clinical operations, or healthcare operations preferred."
+    ],
+    "years": 2,
+    "degree": false
+   }
+  },
+  {
+   "id": "jcy:172393",
+   "title": "Social Media Specialist",
+   "company": "Pacific Legal Foundation",
+   "companySlug": "",
+   "location": "Remote (USA)",
+   "remote": "Remote",
+   "pay": "$60,000-$70,000/yr",
+   "hourly": 28.85,
+   "posted": "2026-12-28",
+   "expires": "",
+   "applyUrl": "https://jobicy.com/jobs/172393-social-media-specialist-2",
+   "sourceUrl": "https://jobicy.com/jobs/172393-social-media-specialist-2",
+   "source": "Jobicy",
+   "career": "other",
+   "summary": "You: The voice behind PLF's daily presence on social media. Every day, government officials trample someone's rights, and every day PLF's freedom fighters push back in court. Your job is to make sure people see it. You'll take a dense case filing or a new legislative initiative a",
+   "type": "Full-Time",
+   "skills": [
+    "Scheduling"
+   ],
+   "flags": [],
+   "flagInfo": [],
+   "about": {
+    "does": [
+     "You'll take a dense case filing or a new legislative initiative and turn it into a post that stops the scroll.",
+     "When you're nailing it, more Americans know PLF is a best-in-class public interest law firm, and donors, legislators, and journalists respond.",
+     "You'll report to our Social Media Manager who is responsible for increasing output while maintaining quality on PLF\u2019s social media channels.",
+     "You'll write, design, and schedule content every day."
+    ],
+    "wants": [
+     "A strong sense of storytelling and the ability to put the most interesting facts at the front to grab audience attention.",
+     "A portfolio that showcases your strengths as a communicator. We want to see your work, so this one is required (see below).",
+     "The ability to run a daily publishing calendar without dropping deadlines, even when news breaks and plans change.",
+     "Working knowledge of Canva and a scheduling tool like Sprout Social. If you haven't used them, we'll teach you. Just be ready to learn fast.",
+     "Your resume, including your experience in the liberty movement and relevant professional experience"
+    ],
+    "nice": [],
+    "years": 2,
+    "degree": false
    }
   }
  ]
